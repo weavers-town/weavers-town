@@ -65,6 +65,10 @@ Main sections:
 - References: https://weavers.town/references/
 - About: https://weavers.town/about/
 
+Full text of the book on one page:
+- HTML: https://weavers.town/book/full/
+- Plain Markdown: https://weavers.town/llms-full.txt
+
 All content is publicly available. There are no hidden or paywalled sections.
 
 # ===================================================================
