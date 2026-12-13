@@ -1,0 +1,57 @@
+---
+import BaseLayout from "./BaseLayout.astro";
+import type { CollectionEntry } from "astro:content";
+
+interface Link { href: string; title: string; chapter?: number }
+interface Props {
+  entry: CollectionEntry<"book">;
+  total: number;
+  prev?: Link;
+  next?: Link;
+}
+
+const { entry, total, prev, next } = Astro.props;
+const { title, chapter, summary } = entry.data;
+---
+
+<BaseLayout title={`Chapter ${chapter}: ${title} · Threads of Meaning`} description={summary}>
+  <div class="reading-progress" aria-hidden="true"><span id="reading-progress-bar"></span></div>
+  <article class="container-wide pb-20 pt-12">
+    <nav class="mx-auto mb-8 flex max-w-[68ch] items-center justify-between" aria-label="Book">
+      <a class="font-sans text-sm no-underline" href="/book/">← Threads of Meaning · Contents</a>
+      <span class="font-sans text-sm text-ink-light">Chapter {chapter} of {total}</span>
+    </nav>
+    <header class="mx-auto mb-12 max-w-[68ch] border-b border-rule-light pb-10">
+      <p class="eyebrow">Chapter {chapter}</p>
+      <h1 class="display mt-3 text-4xl text-ink md:text-6xl">{title}</h1>
+      <p class="mt-5 text-lg leading-relaxed text-ink-mid">{summary}</p>
+    </header>
+    <div class="prose">
+      <slot />
+    </div>
+    <nav class="mx-auto mt-16 grid max-w-[68ch] gap-4 border-t border-rule-light pt-8 sm:grid-cols-2" aria-label="Chapter navigation">
+      {prev ? (
+        <a class="card no-underline" href={prev.href}>
+          <span class="eyebrow">← Previous{prev.chapter ? ` · Chapter ${prev.chapter}` : ""}</span>
+          <span class="heading mt-1 block text-xl text-ink">{prev.title}</span>
+        </a>
+      ) : <span />}
+      {next && (
+        <a class="card no-underline sm:text-right" href={next.href}>
+          <span class="eyebrow">Next{next.chapter ? ` · Chapter ${next.chapter}` : ""} →</span>
+          <span class="heading mt-1 block text-xl text-ink">{next.title}</span>
+        </a>
+      )}
+    </nav>
+  </article>
+  <script>
+    const bar = document.getElementById("reading-progress-bar");
+    const update = () => {
+      const doc = document.documentElement;
+      const max = doc.scrollHeight - doc.clientHeight;
+      if (bar) bar.style.width = `${max > 0 ? (doc.scrollTop / max) * 100 : 0}%`;
+    };
+    document.addEventListener("scroll", update, { passive: true });
+    update();
+  </script>
+</BaseLayout>

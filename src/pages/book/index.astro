@@ -1,0 +1,31 @@
+---
+import { getCollection } from "astro:content";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import ChapterList from "../../components/ChapterList.astro";
+
+const chapters = (await getCollection("book")).sort((a, b) => a.data.chapter - b.data.chapter);
+const first = chapters[0];
+---
+
+<BaseLayout title="Threads of Meaning" description="Threads of Meaning by Arman Fatahi: a six-chapter book on how things hold together, how they change, and why they fall apart.">
+  <section class="container-wide grid gap-12 py-16 md:grid-cols-[1fr_1.6fr]">
+    <div>
+      <p class="eyebrow">The book</p>
+      <h1 class="display mt-4 text-5xl text-ink md:text-6xl">Threads of Meaning</h1>
+      <p class="mt-6 text-lg leading-relaxed text-ink-mid">
+        A short book about how things hold together, how they change, and why they fall apart, from atoms and cells to habits, families, and societies.
+      </p>
+      <p class="mt-4 text-lg leading-relaxed text-ink-mid">
+        It offers a map with four pillars, Regularity, Stability, Interaction capacity, and Feeding, and six chapters that put the map to work. Each chapter reads in one sitting.
+      </p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a class="button button--filled" href={`/book/${first.id}/`}>Start reading</a>
+        <a class="button" href="/model/">The model on one page</a>
+      </div>
+    </div>
+    <div>
+      <h2 class="heading mb-4 text-3xl text-ink">Contents</h2>
+      <ChapterList chapters={chapters} />
+    </div>
+  </section>
+</BaseLayout>

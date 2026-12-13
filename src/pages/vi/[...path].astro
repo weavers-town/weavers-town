@@ -1,0 +1,13 @@
+---
+// Old Vietnamese URLs redirect to their English equivalents.
+import RedirectLayout from "../../layouts/RedirectLayout.astro";
+import { redirectPaths } from "../../lib/redirects";
+
+export function getStaticPaths() {
+  return redirectPaths("/vi");
+}
+
+const { to } = Astro.props;
+---
+
+<RedirectLayout to={to} />

@@ -1,0 +1,35 @@
+---
+const links = [
+  { href: "/book/", label: "The Book" },
+  { href: "/model/", label: "The Model" },
+  { href: "/about/", label: "About" },
+];
+const path = Astro.url.pathname;
+const isActive = (href: string) => path.startsWith(href);
+---
+
+<header class="sticky top-0 z-20 border-b border-rule-light bg-paper/95 backdrop-blur">
+  <nav class="container-wide flex min-h-[4.25rem] items-center justify-between gap-6" aria-label="Main">
+    <a href="/" class="flex items-center gap-2.5 text-ink no-underline hover:text-ink">
+      <img src="/images/tom-logo.png" alt="" width="30" height="30" class="h-[1.85rem] w-[1.85rem]" />
+      <span class="heading text-xl">Weaver's Town</span>
+    </a>
+    <ul class="hidden items-center gap-6 font-sans text-[0.92rem] md:flex">
+      {links.map((l) => (
+        <li>
+          <a
+            href={l.href}
+            class:list={["no-underline transition-colors", isActive(l.href) ? "text-accent font-semibold" : "text-ink-mid hover:text-accent"]}
+            aria-current={isActive(l.href) ? "page" : undefined}
+          >{l.label}</a>
+        </li>
+      ))}
+    </ul>
+    <details class="relative md:hidden">
+      <summary class="cursor-pointer list-none font-sans text-sm font-semibold text-ink-mid">Menu</summary>
+      <ul class="absolute right-0 mt-3 w-48 rounded-xl border border-rule-light bg-paper p-3 font-sans text-sm shadow-lg">
+        {links.map((l) => <li><a href={l.href} class="block rounded-md px-3 py-2 text-ink-mid no-underline hover:bg-bg-alt">{l.label}</a></li>)}
+      </ul>
+    </details>
+  </nav>
+</header>

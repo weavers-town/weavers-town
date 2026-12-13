@@ -1,0 +1,13 @@
+---
+// Pillar pages were folded into Chapter 2 of the book; each redirects to its section.
+import RedirectLayout from "../../layouts/RedirectLayout.astro";
+import { redirectSegments } from "../../lib/redirects";
+
+export function getStaticPaths() {
+  return redirectSegments("/model", "pillar");
+}
+
+const { to } = Astro.props;
+---
+
+<RedirectLayout to={to} />

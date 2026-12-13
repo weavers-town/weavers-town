@@ -1,0 +1,19 @@
+---
+import type { CollectionEntry } from "astro:content";
+interface Props { chapters: CollectionEntry<"book">[] }
+const { chapters } = Astro.props;
+---
+
+<ol class="divide-y divide-rule-light border-y border-rule-light">
+  {chapters.map((c) => (
+    <li>
+      <a class="group grid gap-1 py-5 no-underline sm:grid-cols-[7rem_1fr] sm:gap-6" href={`/book/${c.id}/`}>
+        <span class="eyebrow pt-1">Chapter {c.data.chapter}</span>
+        <span>
+          <span class="heading block text-2xl text-ink group-hover:text-accent md:text-[1.75rem]">{c.data.title}</span>
+          <span class="mt-1 block text-[0.97rem] leading-relaxed text-ink-mid">{c.data.summary}</span>
+        </span>
+      </a>
+    </li>
+  ))}
+</ol>

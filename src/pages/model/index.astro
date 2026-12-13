@@ -1,0 +1,21 @@
+---
+import { getEntry, render } from "astro:content";
+import ArticleLayout from "../../layouts/ArticleLayout.astro";
+import PillarCard from "../../components/PillarCard.astro";
+import { pillarHref, pillars } from "../../data/pillars";
+
+const entry = await getEntry("model", "canon");
+if (!entry) throw new Error("Missing src/content/model/canon.md");
+const { Content } = await render(entry);
+---
+
+<ArticleLayout title={entry.data.title} description={entry.data.description} eyebrow="Threads of Meaning · One-page reference" eyebrowHref="/book/">
+  <Content />
+  <section slot="after" class="mx-auto mt-16 max-w-[1040px]">
+    <h2 class="heading mb-2 text-3xl text-ink">Go deeper</h2>
+    <p class="mb-6 text-ink-mid">Each pillar has a full section in <a href="/book/02-the-four-pillars/">Chapter 2: The Four Pillars</a>.</p>
+    <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+      {pillars.map((p) => <PillarCard number={p.number} title={p.title} summary={p.summary} href={pillarHref(p.slug)} />)}
+    </div>
+  </section>
+</ArticleLayout>

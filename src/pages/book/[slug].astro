@@ -1,0 +1,25 @@
+---
+import { getCollection, render } from "astro:content";
+import BookLayout from "../../layouts/BookLayout.astro";
+
+export async function getStaticPaths() {
+  const all = (await getCollection("book")).sort((a, b) => a.data.chapter - b.data.chapter);
+  const link = (e: (typeof all)[number]) => ({ href: `/book/${e.id}/`, title: e.data.title, chapter: e.data.chapter });
+  return all.map((entry, i) => ({
+    params: { slug: entry.id },
+    props: {
+      entry,
+      total: all.length,
+      prev: i > 0 ? link(all[i - 1]) : { href: "/book/", title: "Contents" },
+      next: i < all.length - 1 ? link(all[i + 1]) : { href: "/model/", title: "The model on one page" },
+    },
+  }));
+}
+
+const { entry, total, prev, next } = Astro.props;
+const { Content } = await render(entry);
+---
+
+<BookLayout entry={entry} total={total} prev={prev} next={next}>
+  <Content />
+</BookLayout>

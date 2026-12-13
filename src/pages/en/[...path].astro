@@ -1,0 +1,13 @@
+---
+// Old Hugo /en/ alias redirects home.
+import RedirectLayout from "../../layouts/RedirectLayout.astro";
+import { redirectPaths } from "../../lib/redirects";
+
+export function getStaticPaths() {
+  return redirectPaths("/en");
+}
+
+const { to } = Astro.props;
+---
+
+<RedirectLayout to={to} />

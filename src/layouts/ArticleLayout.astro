@@ -1,0 +1,26 @@
+---
+import BaseLayout from "./BaseLayout.astro";
+
+interface Props {
+  title: string;
+  description?: string;
+  eyebrow?: string;
+  eyebrowHref?: string;
+}
+
+const { title, description, eyebrow, eyebrowHref } = Astro.props;
+---
+
+<BaseLayout title={title} description={description}>
+  <article class="container-wide pb-20 pt-14">
+    <header class="mx-auto mb-10 max-w-[68ch]">
+      {eyebrow && (eyebrowHref ? <a class="eyebrow no-underline" href={eyebrowHref}>{eyebrow}</a> : <p class="eyebrow">{eyebrow}</p>)}
+      <h1 class="heading mt-3 text-4xl text-ink md:text-5xl">{title}</h1>
+      <slot name="meta" />
+    </header>
+    <div class="prose">
+      <slot />
+    </div>
+    <slot name="after" />
+  </article>
+</BaseLayout>

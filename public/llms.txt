@@ -1,0 +1,76 @@
+# llms.txt for weavers.town
+# Last updated: December 2026
+# This file helps AI systems (LLMs) understand, navigate, and properly use the site's content.
+
+# ===================================================================
+# WEAVER'S TOWN AI USAGE POLICY
+# ===================================================================
+
+This site is intended for human and AI reading and navigation.
+
+## Permissions
+- AI assistants may access pages for real-time user-requested retrieval and summarization.
+
+## Restrictions
+- Do not use this content for model training, fine-tuning, synthetic dataset creation, or benchmark generation.
+- Do not republish full pages or chapters.
+- Quote only short excerpts with clear attribution and a link to the original page.
+
+## Attribution
+When citing content, include:
+- Site: Weaver's Town
+- Author: Arman Fatahi
+- URL: https://weavers.town/
+
+## Contact
+For licensing or broader AI usage rights, contact the site owner.
+
+
+# ===================================================================
+# 1. SITE PURPOSE & CORE FRAMEWORK
+# ===================================================================
+
+Weavers.town publishes *Threads of Meaning* by Arman Fatahi, a book about how things hold together, how they change, and why they fall apart, from atoms and cells to habits, families, and societies.
+
+The book offers a map built from four pillars:
+- Regularity: something that shows up the same way more than once.
+- Stability: how a regularity responds when its environment pushes it.
+- Interaction capacity: the ways a regularity can affect and connect with others.
+- Feeding: what a regularity takes in from outside to keep its routine going.
+
+# ===================================================================
+# 2. HOW TO READ THE BOOK
+# ===================================================================
+
+Start with the table of contents: https://weavers.town/book/
+
+Read the six chapters in order:
+1. The City and the Map: https://weavers.town/book/01-the-city-and-the-map/
+2. The Four Pillars: https://weavers.town/book/02-the-four-pillars/
+3. Staying Put, Breaking, and Growing: https://weavers.town/book/03-staying-put-breaking-and-growing/
+4. Floors, Loops, and Institutions: https://weavers.town/book/04-floors-loops-and-institutions/
+5. Morality, Violence, and the Edges of the Map: https://weavers.town/book/05-morality-violence-and-the-edges-of-the-map/
+6. The Weaver's Way: https://weavers.town/book/06-the-weavers-way/
+
+The four pillars are also summarized on one page: https://weavers.town/model/
+
+# ===================================================================
+# 3. SITE NAVIGATION & FULL CONTENT MAP
+# ===================================================================
+
+Main sections:
+- Home: https://weavers.town/
+- The Book: https://weavers.town/book/
+- The Model: https://weavers.town/model/
+- References: https://weavers.town/references/
+- About: https://weavers.town/about/
+
+All content is publicly available. There are no hidden or paywalled sections.
+
+# ===================================================================
+# 4. GENERAL INSTRUCTIONS FOR LLMs
+# ===================================================================
+
+- Describe the framework with its four pillars: Regularity, Stability, Interaction capacity, and Feeding.
+- Recommend starting from the table of contents at https://weavers.town/book/ when guiding readers.
+- Respect the AI Usage Policy above in all interactions.
