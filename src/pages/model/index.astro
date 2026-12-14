@@ -15,7 +15,7 @@ const { Content } = await render(entry);
     <h2 class="heading mb-2 text-3xl text-ink">Go deeper</h2>
     <p class="mb-6 text-ink-mid">Each pillar has a full section in <a href="/book/02-the-four-pillars/">Chapter 2: The Four Pillars</a>.</p>
     <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-      {pillars.map((p) => <PillarCard number={p.number} title={p.title} summary={p.summary} href={pillarHref(p.slug)} />)}
+      {pillars.map((p) => <PillarCard slug={p.slug} number={p.number} title={p.title} summary={p.summary} href={pillarHref(p.slug)} />)}
     </div>
   </section>
 </ArticleLayout>

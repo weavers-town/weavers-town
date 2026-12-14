@@ -1,0 +1,22 @@
+---
+import type { PillarSlug } from "../data/pillars";
+import { pillarIconMarkup } from "../lib/pillar-icons";
+
+interface Props {
+  name: PillarSlug;
+  size?: number;
+  class?: string;
+}
+const { name, size = 40, class: className } = Astro.props;
+---
+
+<svg
+  class:list={["pillar-icon", className]}
+  width={size}
+  height={size}
+  viewBox="0 0 48 48"
+  fill="none"
+  aria-hidden="true"
+  focusable="false"
+  set:html={pillarIconMarkup[name]}
+/>

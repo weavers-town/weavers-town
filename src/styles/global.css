@@ -77,6 +77,10 @@
   /* Long-form reading */
   .prose { max-width: 68ch; margin-inline: auto; }
   .prose > * + * { margin-top: 1.15em; }
+  .pillar-icon { display: block; color: var(--color-accent); }
+  .prose h2.pillar-heading { display: flex; align-items: center; gap: 0.6rem; }
+  .prose h2.pillar-heading .pillar-icon--heading { flex: none; width: 0.95em; height: 0.95em; }
+
   .prose h1, .prose h2, .prose h3 { font-family: var(--font-heading); font-weight: 600; line-height: 1.2; color: var(--color-ink); }
   .prose h1 { font-size: 2.4rem; margin-top: 1.6em; }
   .prose h2 { font-size: 1.9rem; margin-top: 1.8em; }

@@ -2,6 +2,7 @@
 import { getCollection } from "astro:content";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import ChapterList from "../components/ChapterList.astro";
+import PillarIcon from "../components/PillarIcon.astro";
 import { pillars } from "../data/pillars";
 
 const chapters = (await getCollection("book")).sort((a, b) => a.data.chapter - b.data.chapter);
@@ -51,7 +52,10 @@ const chapters = (await getCollection("book")).sort((a, b) => a.data.chapter - b
       <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {pillars.map((p) => (
           <a class="card" href="/model/">
-            <span class="eyebrow">Pillar {p.number}</span>
+            <span class="flex items-start justify-between gap-3">
+              <span class="eyebrow mt-1">Pillar {p.number}</span>
+              <PillarIcon name={p.slug} size={44} class="shrink-0" />
+            </span>
             <h3 class="heading mt-2 text-2xl text-ink">{p.title}</h3>
             <p class="mt-2 text-[0.95rem] leading-relaxed text-ink-mid">{p.summary}</p>
           </a>
