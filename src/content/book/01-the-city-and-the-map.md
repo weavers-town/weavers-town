@@ -1,7 +1,7 @@
 ---
 title: "The City and the Map"
 chapter: 1
-summary: "The world is complex, and a map that leaves out the details can still guide you through it."
+summary: "The world is complex, and a map that leaves out the details can still guide you through it. Meaning is a regularity one has learned to meet."
 ---
 
 The world is complex. Think of a big city. Someone hands you a map. You look at it and you can see the city. You may miss the details. The map is good enough to show you how to get where you need to go. You do not need to know every tile of the city to find an address.
@@ -27,22 +27,35 @@ People learn most of what matters to them the same way. Long before anyone gives
 
 This is the starting point of the book. Meaning begins when something in the world starts behaving in a reliable way through repeated contact. A morning walk that began as exercise can, after many repetitions, become a reliable rhythm the rest of the day can lean against. Words arrive later to name what we know.
 
+Brains evolved to handle complexity by building an internal model of regularities, and those learned regularities become meaning. [Chapter 5](/book/05-minds-and-maps/) follows that story.
+
+## What meaning is
+
+A small child is fed, held, and soothed by the same person: the same face, voice, and arms present through hunger, sleep, and fear. The pattern recurs enough for contact to teach. **Meaning**, in the sense used in this book, is a regularity one has learned to meet. Long before anyone says "mom," the child orients toward that person. Family members point, smile, and repeat the word while the familiar face is there. The label lands on a regularity thick with care. The word arrives later; the meaning is the regularity made usable.
+
+The word is a *handle* attached later to that regularity. It travels easily from person to person, and the regularity underneath may stay behind. The same limit appears when meaning is handed to a machine: a stored definition of "chair" remains a handle, and without contact with a stable pattern of use the word carries no lived weight.
+
+In that sense a person is a meaning: a body and mind others learn to meet across time, with habits, moods, skills, and ways of relating that hold well enough to count on. A marriage is a meaning, two lives grown into a shared regularity with its own memory, demands, and powers. So are a family, a career, a craft, a team, a company, a friendship, a weekly ritual, and a reputation. Some arrive with a public name early. Some run for years with a private nickname or with no stable name at all. What matters is whether a regularity has formed that people can meet, count on, and feed.
+
+A stable label leaves the meaning underneath free to move. Friends still say "Sara" for someone they have known since childhood, and the person they meet today is the Sara of this year, with skills, burdens, humor, and ways of relating that a five-year-old did not carry. The name held; the living regularity moved.
+
 ## What the map keeps
 
-This map sets aside the detailed science of each field. It aims to be accurate enough to guide you.
+This map sets aside the detailed science of each field. It aims to be accurate enough to guide you. What any mind can hold is always a model: the map is not the hill.
 
-The map has a real edge. We can only map what interacts with us. We know dark matter exists because it interacts with us through gravity, and anything that shares no interaction with us lies beyond any map we can draw. [Chapter 5](/book/05-morality-violence-and-the-edges-of-the-map/) walks out to that edge.
+The map has a real edge. We can only map what interacts with us. We know dark matter exists because it interacts with us through gravity, and anything that shares no interaction with us lies beyond any map we can draw. [Chapter 6](/book/06-morality-violence-and-the-edges-of-the-map/) walks out to that edge.
 
 ## How the book is laid out
 
-The book has six chapters.
+The book has seven chapters.
 
-1. **The City and the Map**: this chapter, on what the map is for.
-2. **The Four Pillars**: Regularity, Stability, Interaction capacity, and Feeding, each defined.
-3. **Staying Put, Breaking, and Growing**: why regularities stay on their peaks, how new regularities appear, and what growth takes.
-4. **Floors, Spirals, and Institutions**: how each floor rests on the floors below it, from physics to biology to society to the mind, and how support runs one way, from lower floors to higher ones.
-5. **Morality, Violence, and the Edges of the Map**: what the pillars say about morality and violence, and where our knowledge ends.
-6. **The Weaver's Way**: how to use the map day to day.
+1. **The City and the Map**: this chapter, on what the map is for and what meaning is.
+2. **The Four Pillars**: Regularity, Stability, Interaction capacity, and Feeding, each defined, with the stability threshold.
+3. **Staying Put, Breaking, and Growing**: why regularities stay on their peaks, how new regularities appear, what growth takes, and how to step off a peak.
+4. **Floors, Spirals, and Institutions**: how each floor rests on the floors below it, how humans learned to sustain regularities, and how support runs one way, from lower floors to higher ones.
+5. **Minds and Maps**: how brains evolved to detect, remember, and predict regularities, and how private maps become shared.
+6. **Morality, Violence, and the Edges of the Map**: what the pillars say about morality and violence, and where our knowledge ends.
+7. **The Weaver's Way**: how to read a stack and use the map day to day.
 
 ## The weaver
 

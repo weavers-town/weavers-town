@@ -12,7 +12,7 @@ When something shows up the same way more than once, we call it a *regularity*: 
 
 ## 2. Stability
 
-Every regularity lives in an environment full of disturbances. *Stability* describes how it responds when pushed. A stable regularity pulls itself back to its routine. A neutral one stays wherever it was nudged until something else moves it. An unstable one drifts further away from its state. Stability is always relative to the environment: a stable regularity is a local maximum, a working answer to "how to be" under the pressures around it.
+Every regularity lives in an environment full of disturbances. *Stability* describes how it responds when pushed. A stable regularity pulls itself back to its routine. A neutral one stays wherever it was nudged until something else moves it. An unstable one drifts further away from its state. Stability is always relative to the environment: a stable regularity is a local maximum, a working answer to "how to be" under the pressures around it. Only configurations that cross a stability threshold hold long enough to be built on.
 
 ## 3. Interaction capacity
 

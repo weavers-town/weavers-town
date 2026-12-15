@@ -7,7 +7,7 @@ const chapters = (await getCollection("book")).sort((a, b) => a.data.chapter - b
 const first = chapters[0];
 ---
 
-<BaseLayout title="Threads of Meaning" description="Threads of Meaning by Arman Fatahi: a six-chapter book on how things hold together, how they change, and why they fall apart.">
+<BaseLayout title="Threads of Meaning" description="Threads of Meaning by Arman Fatahi: a seven-chapter book on how things hold together, how they change, and why they fall apart.">
   <section class="container-wide grid gap-12 py-16 md:grid-cols-[1fr_1.6fr]">
     <div>
       <p class="eyebrow">The book</p>
@@ -16,7 +16,7 @@ const first = chapters[0];
         A short book about how things hold together, how they change, and why they fall apart, from atoms and cells to habits, families, and societies.
       </p>
       <p class="mt-4 text-lg leading-relaxed text-ink-mid">
-        It offers a map with four pillars, Regularity, Stability, Interaction capacity, and Feeding, and six chapters that put the map to work. Each chapter reads in one sitting.
+        It offers a map with four pillars, Regularity, Stability, Interaction capacity, and Feeding, and seven chapters that put the map to work.
       </p>
       <div class="mt-8 flex flex-wrap gap-3">
         <a class="button button--filled" href={`/book/${first.id}/`}>Start reading</a>

@@ -1,9 +1,9 @@
 {
   "/applications/": "/book/",
   "/applications/floors-loops-and-institutions/": "/book/04-floors-spirals-and-institutions/",
-  "/applications/morality-violence-and-edges/": "/book/",
+  "/applications/morality-violence-and-edges/": "/book/06-morality-violence-and-the-edges-of-the-map/",
   "/applications/staying-put-breaking-and-growing/": "/book/",
-  "/applications/the-weavers-way/": "/book/",
+  "/applications/the-weavers-way/": "/book/07-the-weavers-way/",
   "/archive/edition-1/": "/book/",
   "/archive/edition-1/a-hierarchy-of-meaning/": "/book/",
   "/archive/edition-1/about-the-author/": "/book/",
@@ -104,5 +104,7 @@
   "/vi/explorations/what-do-atoms-eat-why-nothing-persists-without-feeding/": "/book/",
   "/vi/explorations/what-do-companies-eat-reservoirs-funding-and-the-need-to-digest/": "/book/",
   "/vi/explorations/why-your-gym-membership-collects-dust/": "/book/",
-  "/book/04-floors-loops-and-institutions/": "/book/04-floors-spirals-and-institutions/"
+  "/book/04-floors-loops-and-institutions/": "/book/04-floors-spirals-and-institutions/",
+  "/book/05-morality-violence-and-the-edges-of-the-map/": "/book/06-morality-violence-and-the-edges-of-the-map/",
+  "/book/06-the-weavers-way/": "/book/07-the-weavers-way/"
 }

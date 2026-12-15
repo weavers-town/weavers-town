@@ -44,13 +44,14 @@ The book offers a map built from four pillars:
 
 Start with the table of contents: https://weavers.town/book/
 
-Read the six chapters in order:
+Read the seven chapters in order:
 1. The City and the Map: https://weavers.town/book/01-the-city-and-the-map/
 2. The Four Pillars: https://weavers.town/book/02-the-four-pillars/
 3. Staying Put, Breaking, and Growing: https://weavers.town/book/03-staying-put-breaking-and-growing/
 4. Floors, Spirals, and Institutions: https://weavers.town/book/04-floors-spirals-and-institutions/
-5. Morality, Violence, and the Edges of the Map: https://weavers.town/book/05-morality-violence-and-the-edges-of-the-map/
-6. The Weaver's Way: https://weavers.town/book/06-the-weavers-way/
+5. Minds and Maps: https://weavers.town/book/05-minds-and-maps/
+6. Morality, Violence, and the Edges of the Map: https://weavers.town/book/06-morality-violence-and-the-edges-of-the-map/
+7. The Weaver's Way: https://weavers.town/book/07-the-weavers-way/
 
 The four pillars are also summarized on one page: https://weavers.town/model/
 

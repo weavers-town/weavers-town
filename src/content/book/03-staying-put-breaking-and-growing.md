@@ -30,7 +30,7 @@ At every level, most possible configurations do not hold. Only those that reach 
 
 ### 2. Mutation and shocks beyond tolerance
 
-A stable regularity can still mutate. Something can change by mistake, or the regularity can receive an external trigger beyond its tolerance. Then it leaves its peak, and the pieces can settle into something new. [Chapter 5](/book/05-morality-violence-and-the-edges-of-the-map/) returns to this when it looks at violence.
+A stable regularity can still mutate. Something can change by mistake, or the regularity can receive an external trigger beyond its tolerance. Then it leaves its peak, and the pieces can settle into something new. [Chapter 6](/book/06-morality-violence-and-the-edges-of-the-map/) returns to this when it looks at violence.
 
 ### 3. Another path from the same origin
 
@@ -44,6 +44,16 @@ Growth happens when a regularity takes in more than its upkeep requires. In a mo
 
 Leaving a local maximum on purpose is hard. The old peak still works. The doctrine may have thinned while the morning alarm has not. Leaving often costs the whole package, rhythm, role, and company, as much as the story. People who exit high-structure worlds frequently face identity and loneliness work alongside intellectual change.
 
-People who make the crossing well build a reserve first: a surplus of sleep, a little saved money, one person who answers. They change in steps when they can, the way a hospital moving to new software can move one ward at a time. And they keep feeding the new regularity through the stretch where it costs comfort and gives little back.
+People who make the crossing well build a reserve first: a surplus of sleep, a little saved money, one person who answers. They change in steps when they can. And they keep feeding the new regularity through the stretch where it costs comfort and gives little back.
 
-[Chapter 6](/book/06-the-weavers-way/) turns this into a practice.
+### Changing a load-bearing map
+
+Change should be proportional to the depth of what is being touched. A surface preference can update quickly. A worldview that structures identity, belonging, and moral orientation cannot be replaced in a weekend workshop. Whatever is redesigned should leave people able to live. A practical approach:
+
+1. **Name what the existing regularity is holding up.** What community depends on it? What sense of self does it anchor? What daily rhythms does it organise?
+2. **Test the replacement quietly before declaring it.** A new practice earns credibility by holding what the old one held.
+3. **Keep the change gradual and anchored.** Keep two or three old stabilisers through any major shift, so there is something stable to return to while the new pattern takes hold. Do not redesign five things at once.
+
+A hospital that moves from paper charts to a new digital system in a single weekend learns this the hard way. The old map held more than data entry: nurse handoff rituals, mental checklists, who to call at 2 a.m. On Monday the screens are live and the floor is chaos. A gentler upgrade would have run both systems in parallel, kept the night-shift verbal handoff, and moved one ward at a time. The software was a rewrite of a load-bearing shared map.
+
+[Chapter 7](/book/07-the-weavers-way/) turns this into a practice.

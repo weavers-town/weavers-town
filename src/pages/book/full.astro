@@ -7,13 +7,13 @@ const chapters = (await getCollection("book")).sort((a, b) => a.data.chapter - b
 const rendered = await Promise.all(chapters.map(async (entry) => ({ entry, Content: (await render(entry)).Content })));
 ---
 
-<BaseLayout title="Threads of Meaning · Full text" description="The full text of Threads of Meaning by Arman Fatahi, all six chapters on one page.">
+<BaseLayout title="Threads of Meaning · Full text" description="The full text of Threads of Meaning by Arman Fatahi, all seven chapters on one page.">
   <article class="container-wide pb-20 pt-14">
     <header class="mx-auto mb-12 max-w-[68ch] border-b border-rule-light pb-10">
       <p class="eyebrow">Weaver's Town · Full text</p>
       <h1 class="display mt-3 text-5xl text-ink md:text-6xl">Threads of Meaning</h1>
       <p class="mt-5 text-lg leading-relaxed text-ink-mid">
-        A four-part map of how things hold together, how they change, and why they fall apart. All six chapters are on this page, in reading order.
+        A four-part map of how things hold together, how they change, and why they fall apart. All seven chapters are on this page, in reading order.
       </p>
       <nav aria-label="Chapters on this page" class="mt-6">
         <ol class="space-y-1">

@@ -1,6 +1,6 @@
 ---
 title: "Morality, Violence, and the Edges of the Map"
-chapter: 5
+chapter: 6
 summary: "Morality as protecting the quality of what matters to us, violence as a force that can break a system or help it reach a more stable form, and where our map ends."
 ---
 

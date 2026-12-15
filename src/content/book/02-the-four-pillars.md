@@ -40,6 +40,12 @@ A stable regularity in an environment is an answer to "how to be." It is a *loca
 
 The word *local* matters. Higher points can exist elsewhere. A stable regularity will not change its state enough to try out other states and see if they hold better, so reaching a higher point means things get worse before they get better. [Chapter 3](/book/03-staying-put-breaking-and-growing/) looks at what that means.
 
+### Stability thresholds
+
+Not every arrangement lasts. At every level, possible configurations are tested by the conditions around them, and most do not hold. Only those that reach enough internal coherence and endurance become building blocks for what comes next. Below that point, the *stability threshold*, the regularity breaks down. Above it, the arrangement can be relied on and can support further organisation, for as long as conditions allow and feeding still arrives.
+
+The filter shows up in the body as the difference between sustainable sleep and chronic sleep debt, and between a workable heart rhythm and arrhythmia. It shows up in relationships, teams, and institutions. A marriage may need protected time and the skill to repair conflict. A team may need clear roles and psychological safety. Regularities that fall below threshold gradually lose their ability to support higher activity. The threshold is the practical point at which a regularity becomes reliable enough to build on.
+
 ## Interaction capacity
 
 Every regularity has an *interaction capacity*: the ways it can affect or connect with other regularities. A regularity can obtain something from others, give something away, or share it. Some interactions run one way: one regularity provides and another receives.
