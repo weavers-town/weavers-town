@@ -7,27 +7,27 @@ const chapters = (await getCollection("book")).sort((a, b) => a.data.chapter - b
 const rendered = await Promise.all(chapters.map(async (entry) => ({ entry, Content: (await render(entry)).Content })));
 ---
 
-<BaseLayout title="Threads of Meaning · Full text" description="The full text of Threads of Meaning by Arman Fatahi, all six chapters on one page.">
+<BaseLayout title="Threads of Meaning · Full text" description="The full text of Threads of Meaning by Arman Fatahi, the whole book on one page.">
   <article class="container-wide pb-20 pt-14">
     <header class="mx-auto mb-12 max-w-[68ch] border-b border-rule-light pb-10">
       <p class="eyebrow">Weaver's Town · Full text</p>
       <h1 class="display mt-3 text-5xl text-ink md:text-6xl">Threads of Meaning</h1>
       <p class="mt-5 text-lg leading-relaxed text-ink-mid">
-        A four-part map of how things hold together, how they change, and why they fall apart. All six chapters are on this page, in reading order.
+        A practical framework for understanding how meaning emerges from repeated patterns and stable structures. The whole book is on this page, in reading order.
       </p>
       <nav aria-label="Chapters on this page" class="mt-6">
         <ol class="space-y-1">
           {chapters.map((c) => (
-            <li><a href={"#chapter-" + c.data.chapter}>Chapter {c.data.chapter}: {c.data.title}</a></li>
+            <li><a href={"#" + c.id}>{c.data.label}: {c.data.title}</a></li>
           ))}
         </ol>
       </nav>
     </header>
     {rendered.map(({ entry, Content }) => (
-      <section id={"chapter-" + entry.data.chapter} class="mt-16" aria-labelledby={"chapter-" + entry.data.chapter + "-title"}>
+      <section id={entry.id} class="mt-16" aria-labelledby={entry.id + "-title"}>
         <header class="prose mb-8 border-b border-rule-light pb-6">
-          <p class="eyebrow">Chapter {entry.data.chapter}</p>
-          <h2 id={"chapter-" + entry.data.chapter + "-title"} class="display mt-2 text-4xl text-ink">{entry.data.title}</h2>
+          <p class="eyebrow">{entry.data.label}</p>
+          <h2 id={entry.id + "-title"} class="display mt-2 text-4xl text-ink">{entry.data.title}</h2>
           <p class="mt-3 text-lg leading-relaxed text-ink-mid">{entry.data.summary}</p>
         </header>
         <div class="prose">

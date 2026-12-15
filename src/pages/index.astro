@@ -8,20 +8,20 @@ import { pillars } from "../data/pillars";
 const chapters = (await getCollection("book")).sort((a, b) => a.data.chapter - b.data.chapter);
 ---
 
-<BaseLayout title="Threads of Meaning" description="Threads of Meaning by Arman Fatahi: a four-pillar map of how things hold together, how they change, and why they fall apart.">
+<BaseLayout title="Threads of Meaning" description="Threads of Meaning by Arman Fatahi. A practical framework for understanding how meaning emerges from repeated patterns and stable structures.">
   <section class="border-b border-rule-light bg-paper">
     <div class="container-wide grid items-center gap-10 py-20 md:grid-cols-[1.5fr_1fr] md:py-24">
       <div>
         <p class="eyebrow">Weaver's Town</p>
         <h1 class="display mt-4 text-5xl text-ink md:text-7xl">Threads of Meaning</h1>
         <p class="mt-6 max-w-[54ch] text-xl leading-relaxed text-ink">
-          A four-part map of how things hold together, how they change, and why they fall apart.
+          How Are They Woven?
         </p>
         <p class="mt-5 max-w-[58ch] text-lg leading-relaxed text-ink-mid">
-          A map of a city leaves out the brick, the weather, and the voices on the street, yet it still gets you where you need to go. This book is a map of that kind for meaning, from atoms and cells to habits, families, and societies.
+          A practical framework for understanding how meaning emerges from repeated patterns and stable structures. The model rests on four pillars: regularity, stability, interaction capability, and feeding.
         </p>
         <div class="mt-9 flex flex-wrap gap-3">
-          <a class="button button--filled" href="/book/01-the-city-and-the-map/">Read the book</a>
+          <a class="button button--filled" href="/book/introduction/">Read the book</a>
           <a class="button" href="/book/">Table of contents</a>
         </div>
       </div>
@@ -33,7 +33,7 @@ const chapters = (await getCollection("book")).sort((a, b) => a.data.chapter - b
     <div class="mb-6 flex flex-wrap items-end justify-between gap-4">
       <div>
         <p class="eyebrow">The book</p>
-        <h2 class="heading mt-2 text-4xl text-ink">Six chapters</h2>
+        <h2 class="heading mt-2 text-4xl text-ink">Contents</h2>
       </div>
       <a class="font-sans text-sm font-semibold no-underline" href="/book/">Full contents →</a>
     </div>

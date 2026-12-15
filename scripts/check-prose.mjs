@@ -22,7 +22,7 @@ const banned = [
   ["banned word", /\bhonest(y|ly)?\b/i],
   ["banned word", /\bgaps?\b(?!-)/i],
   ["banned phrase", /reality is made of/i],
-  ["banned word (use interaction capacity)", /\bcommunication\b/i],
+  ["banned word (use interaction capability)", /\bcommunication\b/i],
   ["banned word (use output)", /\bbyproducts?\b/i],
   ["banned metaphor (the thread is a vertical chain of regularities)", /\b(cloth|clothing|fabric|loom|garment|textile)s?\b/i],
 ];
@@ -63,7 +63,31 @@ const scan = (f, lines, offset = 0) => {
   });
 };
 
-for (const f of files) scan(f, readFileSync(f, "utf8").split("\n"));
+// Book entries and the reference list are imported from the manuscript (scripts/import-manuscript.py).
+// The author keeps his own style there, so only the hard rules apply: banned words, the pillar term,
+// and cloth or weave imagery ("Weaver" names and the subtitle "How Are They Woven?" are names).
+const imported = (f) => f.startsWith("src/content/book/") || f === "src/content/pages/references.md";
+const manuscriptRules = [
+  ["banned word", /\bhonest(y|ly)?\b/i],
+  ["banned word", /\bgaps?\b(?!-)/i],
+  ["banned phrase", /reality is made of/i],
+  ["banned word (use output)", /\bbyproducts?\b/i],
+  ["pillar term is interaction capability", /\binteraction capacit(y|ies)\b/i],
+  ["banned metaphor", /\b(cloth|clothing|fabric|loom|garment|textile)s?\b/i],
+  ["weave imagery", /\b(weave|weaves|weaving|wove|woven|reweaving)\b(?! \?)/i],
+];
+const scanManuscript = (f, lines) => {
+  lines.forEach((line, i) => {
+    if (f === "src/content/pages/references.md") return; // bibliography titles are quoted works
+    const text = line.replace(/How Are They Woven\?/g, "");
+    for (const [label, re] of manuscriptRules) if (re.test(text)) { hits++; console.error(f + ":" + (i + 1) + ": " + label + " " + re + " -> " + line.trim().slice(0, 140)); }
+  });
+};
+for (const f of files) {
+  const lines = readFileSync(f, "utf8").split("\n");
+  if (imported(f)) scanManuscript(f, lines);
+  else scan(f, lines);
+}
 const total = files.length;
 console.log(`${total} files checked, ${hits} hits, ${notes} review notes`);
 process.exit(hits || notes ? 1 : 0);

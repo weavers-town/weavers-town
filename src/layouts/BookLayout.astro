@@ -2,27 +2,28 @@
 import BaseLayout from "./BaseLayout.astro";
 import type { CollectionEntry } from "astro:content";
 
-interface Link { href: string; title: string; chapter?: number }
+interface Link { href: string; title: string; label?: string }
 interface Props {
   entry: CollectionEntry<"book">;
   total: number;
+  position: number;
   prev?: Link;
   next?: Link;
 }
 
-const { entry, total, prev, next } = Astro.props;
-const { title, chapter, summary } = entry.data;
+const { entry, total, position, prev, next } = Astro.props;
+const { title, label, summary } = entry.data;
 ---
 
-<BaseLayout title={`Chapter ${chapter}: ${title} · Threads of Meaning`} description={summary}>
+<BaseLayout title={`${label}: ${title} · Threads of Meaning`} description={summary}>
   <div class="reading-progress" aria-hidden="true"><span id="reading-progress-bar"></span></div>
   <article class="container-wide pb-20 pt-12">
     <nav class="mx-auto mb-8 flex max-w-[68ch] items-center justify-between" aria-label="Book">
       <a class="font-sans text-sm no-underline" href="/book/">← Threads of Meaning · Contents</a>
-      <span class="font-sans text-sm text-ink-light">Chapter {chapter} of {total}</span>
+      <span class="font-sans text-sm text-ink-light">{position} of {total}</span>
     </nav>
     <header class="mx-auto mb-12 max-w-[68ch] border-b border-rule-light pb-10">
-      <p class="eyebrow">Chapter {chapter}</p>
+      <p class="eyebrow">{label}</p>
       <h1 class="display mt-3 text-4xl text-ink md:text-6xl">{title}</h1>
       <p class="mt-5 text-lg leading-relaxed text-ink-mid">{summary}</p>
     </header>
@@ -32,13 +33,13 @@ const { title, chapter, summary } = entry.data;
     <nav class="mx-auto mt-16 grid max-w-[68ch] gap-4 border-t border-rule-light pt-8 sm:grid-cols-2" aria-label="Chapter navigation">
       {prev ? (
         <a class="card no-underline" href={prev.href}>
-          <span class="eyebrow">← Previous{prev.chapter ? ` · Chapter ${prev.chapter}` : ""}</span>
+          <span class="eyebrow">← Previous{prev.label ? ` · ${prev.label}` : ""}</span>
           <span class="heading mt-1 block text-xl text-ink">{prev.title}</span>
         </a>
       ) : <span />}
       {next && (
         <a class="card no-underline sm:text-right" href={next.href}>
-          <span class="eyebrow">Next{next.chapter ? ` · Chapter ${next.chapter}` : ""} →</span>
+          <span class="eyebrow">Next{next.label ? ` · ${next.label}` : ""} →</span>
           <span class="heading mt-1 block text-xl text-ink">{next.title}</span>
         </a>
       )}

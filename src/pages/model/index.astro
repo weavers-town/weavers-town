@@ -13,7 +13,7 @@ const { Content } = await render(entry);
   <Content />
   <section slot="after" class="mx-auto mt-16 max-w-[1040px]">
     <h2 class="heading mb-2 text-3xl text-ink">Go deeper</h2>
-    <p class="mb-6 text-ink-mid">Each pillar has a full section in <a href="/book/02-the-four-pillars/">Chapter 2: The Four Pillars</a>.</p>
+    <p class="mb-6 text-ink-mid">The pillars are introduced in <a href="/book/02-hierarchy-of-meaning/#the-four-pillars">Chapter 2: A Hierarchy of Meaning</a>.</p>
     <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
       {pillars.map((p) => <PillarCard slug={p.slug} number={p.number} title={p.title} summary={p.summary} href={pillarHref(p.slug)} />)}
     </div>

@@ -1,4 +1,4 @@
-export type PillarSlug = "regularity" | "stability" | "interaction-capacity" | "feeding";
+export type PillarSlug = "regularity" | "stability" | "interaction-capability" | "feeding";
 
 export interface Pillar {
   slug: PillarSlug;
@@ -13,21 +13,21 @@ export const pillars: Pillar[] = [
     number: 1,
     title: "Regularity",
     summary:
-      "Something that shows up the same way more than once: a dynamic configuration of smaller regularities that keeps its shape and can join larger ones.",
+      "When something shows up the same way more than once, we call it a regularity: a dynamic configuration of underlying regularities that keeps holding its shape.",
   },
   {
     slug: "stability",
     number: 2,
     title: "Stability",
     summary:
-      "How a regularity responds when its environment pushes it: it returns to its routine, stays where it was pushed, or drifts away.",
+      "How a regularity responds when pushed: it pulls itself back to its routine, stays wherever it was nudged, or drifts further away.",
   },
   {
-    slug: "interaction-capacity",
+    slug: "interaction-capability",
     number: 3,
-    title: "Interaction capacity",
+    title: "Interaction capability",
     summary:
-      "The ways a regularity can affect and connect with others, building larger regularities, nudging them, or breaking them apart.",
+      "The ways a regularity can affect or connect with other regularities, whether two-way or one-way. That capability is limited.",
   },
   {
     slug: "feeding",
@@ -38,7 +38,7 @@ export const pillars: Pillar[] = [
   },
 ];
 
-/** Full treatment of each pillar lives in Chapter 2 of the book. */
-export const pillarHref = (slug: PillarSlug) => `/book/02-the-four-pillars/#${slug}`;
+/** The four pillars are introduced in Chapter 2 of the book, section "The Four Pillars". */
+export const pillarHref = (_slug: PillarSlug) => "/book/02-hierarchy-of-meaning/#the-four-pillars";
 
 export const pillarTitle = (slug: PillarSlug) => pillars.find((p) => p.slug === slug)?.title ?? slug;

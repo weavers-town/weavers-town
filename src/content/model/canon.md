@@ -1,10 +1,10 @@
 ---
 title: "The Four-Pillar Model"
-description: "Regularity, Stability, Interaction capacity, and Feeding: a four-part tool for reading how things hold together, change, and fall apart."
+description: "Regularity, Stability, Interaction capability, and Feeding: the four pillars of the Threads of Meaning model."
 order: 0
 ---
 
-A map of a city leaves out the brick, the weather, and the voices on the street, yet it still gets you where you need to go. This model works the same way. It is a four-part tool for reading how things hold together, how they change, and why they fall apart, from physical matter to human habits and societies.
+The model rests on four pillars: regularity, stability, interaction capability, and feeding. Chapter 2 of the book gives the full treatment.
 
 ## 1. Regularity
 
@@ -14,9 +14,9 @@ When something shows up the same way more than once, we call it a *regularity*: 
 
 Every regularity lives in an environment full of disturbances. *Stability* describes how it responds when pushed. A stable regularity pulls itself back to its routine. A neutral one stays wherever it was nudged until something else moves it. An unstable one drifts further away from its state. Stability is always relative to the environment: a stable regularity is a local maximum, a working answer to "how to be" under the pressures around it.
 
-## 3. Interaction capacity
+## 3. Interaction capability
 
-Every regularity has an *interaction capacity*: the ways it can affect or connect with other regularities, whether two-way or one-way. Through interaction, regularities can lock into larger ones, nudge each other, or knock each other out of their routine. Shared interaction capacity also sets the edge of our map. Our visible world sits on one branch of regularities; other branches can exist beside us, visible only where they share an interaction capacity with ours (as dark matter does through gravity), and invisible where they share none.
+Every regularity has an *interaction capability*: the ways it can affect or connect with other regularities, whether two-way or one-way. That capability is limited. Through interaction, regularities can lock into larger ones, nudge each other, or knock each other out of their routine. Shared interaction capability also sets the edge of our map. Our visible world sits on one branch of regularities; other branches can exist beside us, visible only where they share an interaction capability with ours (as dark matter does through gravity), and invisible where they share none.
 
 ## 4. Feeding
 

@@ -10,7 +10,7 @@ const model = defineCollection({
 
 const book = defineCollection({
   loader: glob({ pattern: "**/*.{md,mdx}", base: "./src/content/book" }),
-  schema: z.object({ title: z.string(), chapter: z.number(), summary: z.string() }),
+  schema: z.object({ title: z.string(), chapter: z.number(), label: z.string(), summary: z.string() }),
 });
 
 const pages = defineCollection({

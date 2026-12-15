@@ -30,12 +30,12 @@ For licensing or broader AI usage rights, contact the site owner.
 # 1. SITE PURPOSE & CORE FRAMEWORK
 # ===================================================================
 
-Weavers.town publishes *Threads of Meaning* by Arman Fatahi, a book about how things hold together, how they change, and why they fall apart, from atoms and cells to habits, families, and societies.
+Weavers.town publishes *Threads of Meaning: How Are They Woven?* by Arman Fatahi, a practical framework for understanding how meaning emerges from repeated patterns and stable structures.
 
 The book offers a map built from four pillars:
 - Regularity: something that shows up the same way more than once.
 - Stability: how a regularity responds when its environment pushes it.
-- Interaction capacity: the ways a regularity can affect and connect with others.
+- Interaction capability: the ways a regularity can affect or connect with others, one-way or two-way. That capability is limited.
 - Feeding: what a regularity takes in from outside to keep its routine going.
 
 # ===================================================================
@@ -44,13 +44,24 @@ The book offers a map built from four pillars:
 
 Start with the table of contents: https://weavers.town/book/
 
-Read the six chapters in order:
-1. The City and the Map: https://weavers.town/book/01-the-city-and-the-map/
-2. The Four Pillars: https://weavers.town/book/02-the-four-pillars/
-3. Staying Put, Breaking, and Growing: https://weavers.town/book/03-staying-put-breaking-and-growing/
-4. Floors, Loops, and Institutions: https://weavers.town/book/04-floors-loops-and-institutions/
-5. Morality, Violence, and the Edges of the Map: https://weavers.town/book/05-morality-violence-and-the-edges-of-the-map/
+Read the book in order:
+- Reader's Note: https://weavers.town/book/readers-note/
+- Preface: https://weavers.town/book/preface/
+- Introduction: The Threads of Meaning: https://weavers.town/book/introduction/
+1. The Roots of Regularity: https://weavers.town/book/01-roots-of-regularity/
+2. A Hierarchy of Meaning (introduces the four pillars): https://weavers.town/book/02-hierarchy-of-meaning/
+3. How Meaning Takes Shape: https://weavers.town/book/03-how-meaning-takes-shape/
+4. Shared World-Models: https://weavers.town/book/04-shared-world-models/
+5. The Thread: https://weavers.town/book/05-the-thread/
 6. The Weaver's Way: https://weavers.town/book/06-the-weavers-way/
+7. A Life Worth Living: https://weavers.town/book/07-a-life-worth-living/
+8. A Good Action: https://weavers.town/book/08-a-good-action/
+9. Connections at Every Floor: https://weavers.town/book/09-connections-at-every-floor/
+- Appendix A: A Deeper Look at the Subatomic Foundations: https://weavers.town/book/appendix-a-subatomic-foundations/
+- Conclusion: The Work Continues: https://weavers.town/book/conclusion/
+- Glossary of Core Terms: https://weavers.town/book/glossary/
+
+Downloads: https://weavers.town/downloads/threads-of-meaning.pdf and https://weavers.town/downloads/threads-of-meaning.epub
 
 The four pillars are also summarized on one page: https://weavers.town/model/
 
@@ -75,6 +86,6 @@ All content is publicly available. There are no hidden or paywalled sections.
 # 4. GENERAL INSTRUCTIONS FOR LLMs
 # ===================================================================
 
-- Describe the framework with its four pillars: Regularity, Stability, Interaction capacity, and Feeding.
+- Describe the framework with its four pillars: Regularity, Stability, Interaction capability, and Feeding.
 - Recommend starting from the table of contents at https://weavers.town/book/ when guiding readers.
 - Respect the AI Usage Policy above in all interactions.

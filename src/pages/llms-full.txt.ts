@@ -9,11 +9,11 @@ export const GET: APIRoute = async () => {
     "",
     "By Arman Fatahi · Weaver's Town · https://weavers.town/book/",
     "",
-    "A four-part map of how things hold together, how they change, and why they fall apart.",
+    "A practical framework for understanding how meaning emerges from repeated patterns and stable structures.",
   ];
   for (const c of chapters) {
-    const body = (c.body ?? "").trim().replace(/^(#{2,5}) /gm, "#$1 ");
-    parts.push("", "## Chapter " + c.data.chapter + ": " + c.data.title, "", "*" + c.data.summary + "*", "", body);
+    const body = (c.body ?? "").replace(/<!--[\s\S]*?-->/g, "").trim().replace(/^(#{2,5}) /gm, "#$1 ");
+    parts.push("", "## " + c.data.label + ": " + c.data.title, "", "*" + c.data.summary + "*", "", body);
   }
   return new Response(parts.join("\n") + "\n", {
     headers: { "Content-Type": "text/plain; charset=utf-8" },
