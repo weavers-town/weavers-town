@@ -118,7 +118,7 @@ No one can live through every regularity a culture needs them to understand. Som
 
 Once people can hand their simulations to one another through story, symbol, and agreement, imagined regularities can take on binding force. Myth, religion, ideology, law, money, and nationality begin as concepts held in minds. When enough people treat them as binding, they become maintained social regularities, and they still need records, enforcement, and material arrangements if payments are to clear and courts are to decide.
 
-First come the regularities we discover in the physical world. Then come the regularities we create and maintain together. People build these regularities and feed them. They are another floor of the same picture, one floor above the people who hold them and still dependent on the minds and bodies below. Both kinds shape behaviour, both constrain what people can do next, and both are constantly built, rebuilt, and contested.
+First come the regularities we discover in the physical world. Then come the regularities we create and maintain together in shared minds. Both kinds shape behaviour, both constrain what people can do next, and both are constantly built, rebuilt, and contested. Culture is fed by bodies, attention, surplus, and trust. It is another floor of the same picture, still dependent on the minds and bodies below it.
 
 Sharing also multiplies mind-reading. We model the world, and we model other minds modeling the world: what others think, what they think about us, and what they expect us to do next. That layered awareness is one reason humans can live in large groups of non-kin. Storytelling is its portable form, internal simulations made transferable, carrying values and orientation across generations.
 
