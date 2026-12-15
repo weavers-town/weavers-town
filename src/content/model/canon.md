@@ -4,7 +4,7 @@ description: "Regularity, Stability, Interaction capacity, and Feeding: a four-p
 order: 0
 ---
 
-A map of a city leaves out the brick, the weather, and the voices on the street, yet it still gets you where you need to go. This model works the same way. It is a four-part tool for reading how things hold together, how they change, and why they fall apart, from physical matter to human habits and societies.
+A map of a big city leaves out the details, yet it is good enough to show you how to get where you need to go. This model works the same way. It is a four-part tool for reading how things hold together, how they change, and why they fall apart, from physical matter to human habits and societies.
 
 ## 1. Regularity
 
@@ -20,4 +20,4 @@ Every regularity has an *interaction capacity*: the ways it can affect or connec
 
 ## 4. Feeding
 
-*Feeding* is what a regularity takes in from outside to compensate for instability and keep its routine going. Simple regularities sitting at the bottom of an energy valley, like a proton or a water molecule, hold their shape passively without outside intake. Higher-level regularities, from a flame or a living cell to a habit, a family, or a belief, sit above where entropy pulls them. They buy stability through steady feeding, and unwind when feeding stops.
+*Feeding* is what a regularity takes in from outside to compensate for instability and keep its routine going. Simple regularities sitting at the bottom of an energy valley, like a proton or a water molecule, hold their shape passively without outside intake. Higher-level regularities, from a living cell to a family, are seldom stable on their own. They buy stability through steady feeding, and unwind when feeding stops.

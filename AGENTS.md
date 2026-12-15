@@ -64,6 +64,9 @@ Write in a natural human voice. State what something is and stop.
 
 ## Working rules
 
+- Provenance: nothing in the book or site may originate from an assistant. Every idea, story, example, analogy, framing, and claim must trace to Arman's own writing (the manuscript in the threads-of-meaning repo, Edition 1, or his own messages). Edit his material for clarity and the prose rules; ask him instead of filling holes.
+- Direction of support runs one way: lower floors support higher ones. Growth is an upward spiral, floor by floor; decline decays floor by floor.
+
 - Keep the site English only.
 - Add a `legacy-redirects.json` entry whenever a public URL moves, then run `npm test`.
 - Leave `edition-1` untouched.

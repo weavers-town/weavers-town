@@ -1,18 +1,16 @@
 ---
 title: "The City and the Map"
 chapter: 1
-summary: "Why a useful map leaves out almost everything, and what a map of meaning needs to keep."
+summary: "The world is complex, and a map that leaves out the details can still guide you through it."
 ---
 
-In 1931 an engineering draughtsman named Harry Beck sketched a new map of the London Underground. He straightened the tunnels into horizontal, vertical, and diagonal lines, spaced the stations evenly, and shrank the outer suburbs so the whole network fit on a pocket card. Distances on his map bear little resemblance to distances on the ground. Two stations that look far apart can sit a short walk from each other on the street above. The Underground issued the map in 1933, and passengers have used versions of it ever since, because it shows the one thing a traveller below ground needs: which line goes where, and where to change.
+The world is complex. Think of a big city. Someone hands you a map. You look at it and you can see the city. You may miss the details. The map is good enough to show you how to get where you need to go. You do not need to know every tile of the city to find an address.
 
-A map of a city leaves out the brick, the weather, and the voices on the street, yet it still gets you where you need to go. Every useful map works this way. It keeps a small set of features that stay put long enough to steer by, and it drops the rest. The streets stay where they are from one year to the next. The traffic, the shop signs, and the crowds change by the minute. A good map is built from what holds.
+This book gives you a map of that kind. It is enough to guide you through, and it is a map, a model that can explain the world without being the world. That is what our brains need.
 
 ## A map for meaning
 
-This book offers a map of that kind for a larger territory: how things hold together, how they change, and why they fall apart. The territory runs from particles and stars to cells, bodies, habits, families, companies, and beliefs. Nobody can hold all of it in mind at once, and a map that tried to show everything would be as large and as confusing as the territory itself.
-
-So the map keeps four features, and they work at every scale:
+The map keeps four features, and they work at every scale:
 
 - **Regularity**: something that shows up the same way more than once.
 - **Stability**: how a regularity responds when its environment pushes it.
@@ -23,48 +21,33 @@ These are the four pillars of the model. [Chapter 2](/book/02-the-four-pillars/)
 
 ## Where meaning starts
 
-Watch a cat in a new home. For the first few days it moves carefully, sniffing corners and testing surfaces. Within a few weeks it has a map of its own. It knows which chair holds steady when it jumps, which one rocks, and which one gets dragged across the floor every evening. It knows the patch of carpet where the afternoon sun lands and the windowsill high enough to watch the street. Nobody taught the cat the word "chair." It learned chairs through repeated contact, by meeting the same shapes in the same places until it could count on them.
+A cat that has never heard the word "chair" can come to know what one is. After enough time in a room, it learns which raised surfaces are reliable and which are not. It jumps onto some chairs and not others. It settles into the ones that are warm in a patch of sun or high enough to see out a window. It may avoid the one that wobbles or the one that gets moved constantly. None of this requires language or a definition. The cat has learned, through repeated contact, that certain shapes in certain places afford certain possibilities.
 
 People learn most of what matters to them the same way. Long before anyone gives us a definition, our bodies know how close to stand when pulling out a chair, how to sit down without looking, and when a seat feels slightly wrong. The definition comes later and sits on top of thousands of small contacts with real chairs in real rooms.
 
-This is the starting point of the book. Meaning begins with things that repeat. A chair becomes meaningful to the cat when it keeps behaving the same way. A friendship becomes meaningful when the same person keeps showing up. A morning walk becomes meaningful when it keeps arriving at the start of the day and leaves you steadier for whatever follows. Words arrive later to name what we know.
-
-## Four questions to carry
-
-Each pillar turns into a question you can ask wherever you stand:
-
-- What here keeps repeating?
-- When something pushes it, does it come back, stay where it was pushed, or drift away?
-- What is it connected to, and what can it affect?
-- What does it need to take in to keep going, and where does that come from?
-
-Ask these questions about a campfire and you learn why it goes out. Ask them about a habit and you learn why it fades in a busy month. Ask them about a company, a marriage, a religion, or a city, and the same four answers explain a surprising amount of what you see.
-
-A small map also travels well. You can carry four questions into a hospital waiting room, a board meeting, or an argument at the dinner table. You can turn them on yourself.
+This is the starting point of the book. Meaning begins when something in the world starts behaving in a reliable way through repeated contact. A morning walk that began as exercise can, after many repetitions, become a reliable rhythm the rest of the day can lean against. Words arrive later to name what we know.
 
 ## What the map keeps
 
-Like Beck's diagram, this map makes choices. It sets aside the detailed mechanics of each field: the chemistry of a cell, the accounting of a company, the neuroscience of a habit. Specialists spend their lives on those details, and they matter. The map shows the routes between the fields, the shared pattern that runs through all of them.
+This map sets aside the detailed science of each field. It aims to be accurate enough to guide you.
 
-The map also has a real edge. We can only map what interacts with us. Most of the matter in the universe reaches us through gravity alone, and anything that shares no interaction with us lies beyond any map we can draw. [Chapter 5](/book/05-morality-violence-and-the-edges-of-the-map/) walks out to that edge.
+The map has a real edge. We can only map what interacts with us. We know dark matter exists because it interacts with us through gravity, and anything that shares no interaction with us lies beyond any map we can draw. [Chapter 5](/book/05-morality-violence-and-the-edges-of-the-map/) walks out to that edge.
 
 ## How the book is laid out
 
 The book has six chapters.
 
 1. **The City and the Map**: this chapter, on what the map is for.
-2. **The Four Pillars**: Regularity, Stability, Interaction capacity, and Feeding, each defined and shown at work.
-3. **Staying Put, Breaking, and Growing**: why bad habits and old institutions last, how new regularities appear, and what growth takes.
-4. **Floors, Loops, and Institutions**: how the pillars run from physics to biology to society to the mind, and how institutions and beliefs feed the people who build them.
-5. **Morality, Violence, and the Edges of the Map**: what the pillars say about cooperation and harm, and where our knowledge ends.
+2. **The Four Pillars**: Regularity, Stability, Interaction capacity, and Feeding, each defined.
+3. **Staying Put, Breaking, and Growing**: why regularities stay on their peaks, how new regularities appear, and what growth takes.
+4. **Floors, Spirals, and Institutions**: how each floor rests on the floors below it, from physics to biology to society to the mind, and how support runs one way, from lower floors to higher ones.
+5. **Morality, Violence, and the Edges of the Map**: what the pillars say about morality and violence, and where our knowledge ends.
 6. **The Weaver's Way**: how to use the map day to day.
-
-Each chapter builds on the last. The four pillars return in every chapter, so the map gets easier to read the more you use it.
 
 ## The weaver
 
 The image that runs through the book is the thread. A thread is a continuous chain of regularities stacked on one another. Follow it downward and it runs through cells, molecules, and atoms, down through protons, and deeper still. Follow it upward and it runs into minds, habits, families, and societies. The same thread connects everything from the deepest floor to the highest.
 
-A weaver is someone who sees those threads of regularity and works with them directly. Every habit, relationship, and routine is part of a thread. Some hold for decades. Some fray in a season. Many of them are threads we inherited or picked up along the way.
+A weaver is someone who sees those threads of regularity and works with them directly. Every habit, relationship, and routine is part of a thread. Many of them formed without our full participation.
 
-The map lets you see the threads. Once you can see them, you can strengthen them, connect them, redirect them, or let them go. That work is what the rest of this book is for.
+The map lets you see the threads. Once you can see them, you can strengthen them, connect them, or let them go. That work is what the rest of this book is for.

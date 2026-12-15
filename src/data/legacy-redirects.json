@@ -1,6 +1,6 @@
 {
   "/applications/": "/book/",
-  "/applications/floors-loops-and-institutions/": "/book/",
+  "/applications/floors-loops-and-institutions/": "/book/04-floors-spirals-and-institutions/",
   "/applications/morality-violence-and-edges/": "/book/",
   "/applications/staying-put-breaking-and-growing/": "/book/",
   "/applications/the-weavers-way/": "/book/",
@@ -103,5 +103,6 @@
   "/vi/explorations/the-week-rhythm-we-wove/": "/book/",
   "/vi/explorations/what-do-atoms-eat-why-nothing-persists-without-feeding/": "/book/",
   "/vi/explorations/what-do-companies-eat-reservoirs-funding-and-the-need-to-digest/": "/book/",
-  "/vi/explorations/why-your-gym-membership-collects-dust/": "/book/"
+  "/vi/explorations/why-your-gym-membership-collects-dust/": "/book/",
+  "/book/04-floors-loops-and-institutions/": "/book/04-floors-spirals-and-institutions/"
 }
