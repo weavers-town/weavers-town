@@ -24,7 +24,7 @@ When a thread is good, reinforce it. Valuable patterns last only when they are p
 
 When it is time to leave a peak, prepare to step off. First build a small *reservoir*: a surplus of sleep, a little saved money, one person who answers. Then move in steps: test the new practice before declaring it, keep two or three old stabilizers through the change, and avoid redesigning five things at once. Expect the first stretch to cost comfort. Difficulty is often the price of a new regularity, and ease follows once the pattern holds.
 
-## Weaving with others
+## Threads shared with others
 
 Most threads in a life are shared. When people's maps differ, coordinate on the lower regularities that can still be shared: sleep windows, money rules, the child's pickup, a meeting that decides. Let the higher maps differ without requiring a conversion.
 
