@@ -24,8 +24,10 @@ ENTRIES = [
     ("frontmatter/04-preface.md", "preface", "Preface"),
     ("chapters/introduction.md", "introduction", "Introduction"),
 ] + [
+    # Chapters 7-9 are unfinished drafts kept in the manuscript repo; they stay unpublished.
     (f"chapters/{p.name}", re.sub(r"^chapter-(\d)-", lambda m: m.group(1).zfill(2) + "-", p.stem), f"Chapter {re.match(r'chapter-(\d)', p.name).group(1)}")
     for p in sorted((M / "chapters").glob("chapter-*.md"), key=lambda p: int(re.match(r"chapter-(\d+)", p.name).group(1)))
+    if not re.match(r"chapter-[789]-", p.name)
 ] + [
     ("backmatter/70-appendix-a-deeper-look-at-the-subatomic-foundations.md", "appendix-a-subatomic-foundations", "Appendix A"),
     ("backmatter/86-conclusion.md", "conclusion", "Conclusion"),

@@ -1,6 +1,6 @@
 ---
 title: "A Deeper Look at the Subatomic Foundations"
-chapter: 12
+chapter: 9
 label: "Appendix A"
 summary: "How to read this appendix"
 ---

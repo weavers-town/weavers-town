@@ -1,6 +1,6 @@
 ---
 title: "Glossary of Core Terms"
-chapter: 14
+chapter: 11
 label: "Glossary"
 summary: "This short glossary is designed for reading flow, not technical completeness."
 ---

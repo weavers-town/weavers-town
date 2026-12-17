@@ -54,9 +54,6 @@ Read the book in order:
 4. Shared World-Models: https://weavers.town/book/04-shared-world-models/
 5. The Thread: https://weavers.town/book/05-the-thread/
 6. The Weaver's Way: https://weavers.town/book/06-the-weavers-way/
-7. A Life Worth Living: https://weavers.town/book/07-a-life-worth-living/
-8. A Good Action: https://weavers.town/book/08-a-good-action/
-9. Connections at Every Floor: https://weavers.town/book/09-connections-at-every-floor/
 - Appendix A: A Deeper Look at the Subatomic Foundations: https://weavers.town/book/appendix-a-subatomic-foundations/
 - Conclusion: The Work Continues: https://weavers.town/book/conclusion/
 - Glossary of Core Terms: https://weavers.town/book/glossary/

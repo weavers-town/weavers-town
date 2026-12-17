@@ -1,6 +1,6 @@
 ---
 title: "The Work Continues"
-chapter: 13
+chapter: 10
 label: "Conclusion"
 summary: "Meaning grows from regularities, and regularities last only while the interactions that sustain them continue within real limits of capacity."
 ---
