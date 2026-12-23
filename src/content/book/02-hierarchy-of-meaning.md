@@ -215,11 +215,11 @@ Mind rests on the living body and unlocks forms of organisation the body alone d
 
 One further step up the tree is the level at which groups of people form shared regularities. A family meal, a working agreement, a ritual, or an institution is capacity committed among people on a schedule. When those patterns hold, the group gains leftover capacities that isolated individuals do not have. Culture is fed by bodies, attention, surplus, and trust. It emits coordination. When those arrivals stop, or when people are spent faster than they can be renewed, the group thins. Culture is another floor of the same picture, still dependent on the minds and bodies below it. Public accounts of this wider arc include Carl Sagan’s telling of the story from cosmos to human curiosity, and Bobby Azarian’s more recent continuous history of how complexity builds (Sagan 1980; Azarian 2022).
 
-## The Continuous Tree
+## What Rests on What
 
 From the tight binding of quarks into protons, through atoms, molecules, cells, organs and physiological systems, the living body, mind, and shared human practices, the same picture repeats. Parts interact with limited capacity; that capacity is committed among them again and again; a more reliable regularity forms and holds; leftover capacity at the whole may allow participation at the next scale; and, unless the inside is already closed, feeding must keep arriving. Each level rests on what holds below it and unlocks possibilities the lower level did not possess.
 
-That direction of support is the load-bearing fact of the tree. Lower regularities support higher ones; higher ones do not, in the same sense, support the existence of the lower. It often looks as though a higher layer such as culture supports the people who live inside it, because those people eat, work, and raise children under its arrangements. The nuance that is easy to miss runs the other way: people support the culture. Their bodies, attention, surplus, and trust keep it above threshold. What the culture supports in return is a quality of life — a standard of living, a coordinated form of shared life — and the person-as-meaning others learn to meet: language, roles, maps. A newborn lands inside that envelope. The organism underneath still has to be fed from below. If the culture thins, the standard of living thins with it, and only then may bodies, households, or population regularities weaken as a secondary consequence. Chapter 5 returns to this sorting with a practical criterion for deciding what supports what.
+That direction of support is the load-bearing fact of the hierarchy. Lower regularities support higher ones; higher ones do not, in the same sense, support the existence of the lower. It often looks as though a higher layer such as culture supports the people who live inside it, because those people eat, work, and raise children under its arrangements. The nuance that is easy to miss runs the other way: people support the culture. Their bodies, attention, surplus, and trust keep it above threshold. What the culture supports in return is a quality of life — a standard of living, a coordinated form of shared life — and the person-as-meaning others learn to meet: language, roles, maps. A newborn lands inside that envelope. The organism underneath still has to be fed from below. If the culture thins, the standard of living thins with it, and only then may bodies, households, or population regularities weaken as a secondary consequence. Chapter 5 returns to this sorting with a practical criterion for deciding what supports what.
 
 Herbert Simon showed how complex systems become workable when they are organised in levels — hierarchies in which the parts hold together more tightly inside than across, so that the whole can be understood and sustained in stages (Simon 1962). George Ellis has developed related arguments about how higher levels can shape what happens below while remaining consistent with the physics underneath (Ellis 2012). Both lines of work develop the same hierarchical picture: upward dependence for existence, with higher organisation able to constrain and select among lower interactions without floating free of the levels underneath.
 
@@ -235,11 +235,27 @@ Herbert Simon showed how complex systems become workable when they are organised
 
 *Figure 14: What rests above the break weakens. What lies below it remains.*
 
-## Stability Thresholds
+## The Tree of Answers
 
-Not every arrangement lasts. At every level, possible configurations are tested by the conditions around them, and most do not hold. The threshold is the flat surface between the bowl and the dome. An arrangement below it is carried away by the first push. An arrangement above it returns, so it can be relied upon and can support further organisation, for as long as conditions allow and feeding still arrives.
+Everything in this chapter can now be put into one picture.
 
-This filtering process is continuous. It appears in the body as the difference between sustainable sleep and chronic sleep debt, between a workable heart rhythm and arrhythmia, between a cell whose metabolism and membrane integrity hold and one that does not. The same filtering appears in relationships, teams, and institutions: regularities that fall below threshold gradually lose their ability to support higher activity. Seen from the next floor up, crossing the threshold is the point at which a regularity becomes reliable enough to build on.
+At the bottom are protons. Early in the universe, particles met in countless ways, and very few arrangements held. The proton was one of them: a stable answer to “how to be”. It lasted, it gathered in large numbers, and it was there when the next meetings took place.
+
+Those meetings gave atoms, about a hundred kinds. Atoms met and gave molecules, in many millions of kinds. Some molecules met in a way that could feed and copy itself, and life began to branch. Each answer rests on the answers below it, which only had to hold long enough to meet the right ingredients.
+
+**Figure 15: The Tree of Answers**
+
+![The Tree of Answers](/images/book/figure-the-tree-of-answers.jpg)
+
+*Figure 15: Every solid dot is an answer that held. Around each stand the meetings that led nowhere and the arrangements that did not last.*
+
+Two things change on the way up. The kinds become more numerous, because there are more ways to combine. And there is less of each, because each has more steps behind it.
+
+The picture shows something else. There is a graveyard behind every right answer. Most meetings led nowhere, and most of what formed did not last. What we see around us is what held.
+
+This book calls the whole process *the Grand Search*. Matter searches by meeting. Life searches by copying itself with small changes. A mind can search in imagination, where a wrong answer costs little. Science and art let many minds search together: a chemist mixes, a physicist makes particles collide, a painter adds a line and takes it away.
+
+We ourselves grew on one branch, and it gave us our ways of meeting the world. What shares few of them is hard for us to notice. The neutrino passes through us almost without a trace, and it was found because some energy seemed to be missing. Other branches may have grown from the same root and share almost nothing with ours.
 
 Ilya Prigogine’s work on order under flow and fluctuation, and Stuart Kauffman’s on self-organisation and selection, both speak to how durable structure can arise and hold as complexity builds (Prigogine 1978; Kauffman 1993). Ludwig von Bertalanffy’s general system theory likewise frames living and social patterns as open systems, sustained through continuous exchange with what feeds them (Bertalanffy 1968).
 
@@ -258,5 +274,6 @@ The hierarchy is that picture, repeated: reliable regularities depending on lowe
 - Interaction capability is a potential that a meeting brings to light. Connections that last take four forms: eat, use, share, and fuse.
 - Capacity committed among parts again and again is what lets a regularity hold and support further organisation.
 - Higher levels depend on lower regularities; when feeding fails, the stack thins. Support runs from lower to higher: people feed culture; culture forms persons as meanings and sustains a quality of life.
+- The Grand Search is the endless meeting and testing of arrangements. Few answers hold, and each one that holds becomes ground for the next.
 - The body is a mid-level expression of this hierarchy. Its regularities make higher psychological and social regularities possible.
 - The same architecture that builds a proton or a cell also builds the shared practices that sustain human life.
