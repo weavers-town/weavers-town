@@ -61,15 +61,17 @@ That package may have rested on weekly gathering, shared roles, food rules, stat
 
 In each case the move is the same. Begin with what the warm word stands on. Look up at what the stack enables. Check whether effort still arrives. A structure that still receives that effort is alive; one that runs on memory and labels is thinning. The same three depths reach ordinary objects as well. A dictionary line never explains how a chair becomes meaningful in a life. A museum piece and the kitchen chair one actually uses may share a shape and a word while differing in how much living stack — body, room, habit, shared use — remains active.
 
-**Figure 10: The Chair as a Stack of Regularities**
+**Figure 14: The Chair as a Stack of Regularities**
 
 ![The Chair as a Stack of Regularities](/images/book/figure-chair-meaning-stack.jpg)
 
-*Figure 10: Even an ordinary object stacks from material and place to learned map and shared name — and only the full stack does the work.*
+*Figure 14: Even an ordinary object stacks from material and place to learned map and shared name — and only the full stack does the work.*
 
 A structural reading is ready when one can say what the thing rests on, what it holds up, and whether people are still putting in what it needs. If those are real, the structure is worth protecting. If the story is warm while the effort has gone, the stack deserves another look. If many people still depend on it for belonging or livelihood, it should not be torn down until something else can take the load. If it costs more harm than it holds, it becomes a candidate for redesign or release.
 
 Load-bearing and harmful can be the same stack. A night shift may still pay the rent, gather a crew, and give the week a shape, while sleep, judgment, and the household hour are being spent faster than they return. A congregation may still mark births and hold the lonely, while leaving costs the floor — family cut off, a name made unspeakable. In both cases the three depths still apply: something real sits underneath, something real is held up, and effort is still arriving. That further look is the **keep-test**. A regularity is a candidate to release or redesign when it systematically undermines the body or clear judgment of the people inside it, when exit or revision is priced as ruin, or when what it damages outweighs what it holds. Then the move is change with a path for the loads that were real — the wage, the Sunday company. That the stack still holds is why a path is needed; it is not a reason to keep the harm. Stability alone never decides the question.
+
+One regularity can also heal and trap. What carried a person through a thin season can keep its hold after the season ends, and it can do both at once. The name and the hour stay the same while what it gives and what it takes change. The keep-test reads what it does now.
 
 One further skill makes that reading reliable: sorting which layer supports which, so that the direction of dependence is not inverted by the surface drama of the week.
 

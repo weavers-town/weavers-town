@@ -27,11 +27,11 @@ There is no perpetual-motion week. A slogan, a round of funding, a new identity,
 
 Rumination, a feed that never stops, a meeting that only performs, leftover anger at the table — if they occupy the hour, everything else costs more. Feeding asks whether time and attention are still arriving where they need to.
 
-**Figure 11: The Weaver’s Way Practice**
+**Figure 15: The Weaver’s Way Practice**
 
 ![The Weaver’s Way Practice](/images/book/figure-weavers-way-practice.jpg)
 
-*Figure 11: Notice the stack, check feeding and capacity, strengthen what feeds life, redesign with a path.*
+*Figure 15: Notice the stack, check feeding and capacity, strengthen what feeds life, redesign with a path.*
 
 ## One Week on One Stack
 

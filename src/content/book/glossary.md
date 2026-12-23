@@ -17,13 +17,13 @@ This short glossary is designed for reading flow, not technical completeness. Th
 
 **Leftover capacity**: Interaction capability that remains after parts have committed what they need to one another. Leftover capacity is what lets a whole engage further wholes. When almost none remains, the regularity exists and mixes little.
 
-**Stability**: How a regularity responds when pushed. A stable regularity pulls itself back to its routine; a neutral one stays wherever it was nudged; an unstable one drifts further away. Stability is always relative to the environment: a stable regularity is a local maximum.
+**Stability**: How a regularity responds when pushed. A stable regularity pulls itself back to its routine; a neutral one stays wherever it was nudged; an unstable one drifts further away. Stability is always relative to the environment: a stable regularity is a maximum, and a local maximum when a more stable state exists elsewhere.
 
 **Feeding (re-supply)**: The ongoing arrival a higher regularity needs from what sits below it — time, attention, care, energy, materials, money, presence. Living and social regularities need this arrival continuously; some physical regularities need almost none on human timescales. When feeding thins, the regularity thins.
 
 **Dependency stack**: Higher regularities depend on lower ones. A family meal depends on schedules and bodies; a company on cashflow and coordination; a mind on sleep and metabolism. The hierarchy is a stack of dependencies.
 
-**Stability Threshold** (also viability threshold): The minimum internal coherence, saturation, and endurance a configuration must reach to hold rather than dissolve. Reality continuously tests arrangements; only those that stay above threshold become reliable parts at the next scale. Examples: quark color-charge saturation in a proton; positive cash flow; vital organ function; a weekly practice that still happens.
+**Stability Threshold** (also viability threshold): The point between returning and moving away. Above it, a push is corrected; below it, a push grows. In the picture of Chapter 2 it is the flat surface between a bowl and a dome. Reality continuously tests arrangements; only those that stay above threshold become reliable parts at the next scale. Examples: quark color-charge saturation in a proton; positive cash flow; vital organ function; a weekly practice that still happens.
 
 **Emergent Capabilities**: New modes of interaction available to a reliable regularity that the separate parts did not have — and that depend on the whole continuing to hold. Examples: atoms bonding chemically; a team deciding faster than any member alone; money coordinating strangers.
 

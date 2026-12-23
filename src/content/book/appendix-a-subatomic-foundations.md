@@ -9,7 +9,7 @@ summary: "How to read this appendix"
 
 **How to read this appendix**
 
-This appendix gives the full scientific detail behind the subatomic section of Chapter 2. The main text carries the conceptual model in plain language; the pages that follow are the rigorous physics of the same Thread at the smallest scales we know. The technical terms are used precisely. The core insight remains the same: finite interaction capability, when committed among parts, produces reliable regularities.
+This appendix gives the full scientific detail behind the subatomic section of Chapter 2. The main text carries the conceptual model in plain language; the pages that follow are the rigorous physics of the same Thread at the smallest scales we know. The physics terms carry their standard meaning. *Interaction capability* is this book’s own term for the ways a part can affect or connect with others. The core insight remains the same: finite interaction capability, when committed among parts, produces reliable regularities.
 
 Start at the deepest layer we can currently describe and the same lesson appears immediately. The universe does not begin with solid objects but with restless particles and fields. Yet even there, not everything flies apart. Some relationships hold.
 
@@ -27,11 +27,11 @@ Take the quarks. Each quark has a limited capacity to interact with others throu
 
 This is capacity commitment arising directly from the parts themselves. What we call a proton is a reliable regularity: quark interactions that hold together so thoroughly they behave as a single, dependable unit. The proton is one of the most stable objects known: searches have found no decay down to lifetimes longer than 10^34 years, vastly longer than the current age of the universe (Particle Data Group, Navas, et al. 2024). A free neutron decays in roughly fifteen minutes, yet inside a nucleus that is itself stable it can last for geological time. These are the first reliable regularities that can be handed upward.
 
-**Figure 12: Subatomic Regularities**
+**Figure 16: Subatomic Regularities**
 
 ![Subatomic Regularities](/images/book/figure-subatomic-regularities.jpg)
 
-*Figure 12: Quarks saturate color charge among themselves, forming extraordinarily stable protons with interaction modes unavailable to isolated quarks — the first emergence of capabilities at a higher scale.*
+*Figure 16: Quarks saturate color charge among themselves, forming extraordinarily stable protons with interaction modes unavailable to isolated quarks — the first emergence of capabilities at a higher scale.*
 
 Over immense stretches of time, these stable particles build up in the hearts of stars. There they come together in fusion, forging heavier atoms while releasing a steady flow of energy that radiates outward, the very energy that will one day power chemistry on planets and the rhythms of life itself. The subatomic regularity thus becomes the first store of order whose surplus helps supercharge every higher level.
 
