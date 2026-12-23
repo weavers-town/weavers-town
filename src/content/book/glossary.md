@@ -11,9 +11,11 @@ This short glossary is designed for reading flow, not technical completeness. Th
 
 **Regularity**: Something that happens again or holds again under some conditions. How often it returns can vary; it may change over time. Enough recurrence to be noticed, learned from, acted on, or built upon. Talk, sleep, a shared hour, a heartbeat, a proton: regularities that maintain lives, worlds, and meaning. It is a dynamic configuration of underlying regularities that keeps holding its shape and can take part in larger ones. *Meaning*, in this book: a regularity once learned well enough to act on.
 
-**Interaction Capability**: The ways a part or whole can affect or connect with others, the kinds of interaction it can perform (bonding, signaling, coordination, exchange), within the quantitative limits (energy, bandwidth, attention, coordination resources) available at a given level. Finite at every scale, as a result of how the internal regularities of each part run. Nothing can couple deeply to everything at once. New capabilities often appear when lower-level parts form a reliable regularity.
+**Interaction Capability**: A potential that a meeting brings to light. The ways a part or whole can affect or connect with others, the kinds of interaction it can perform (bonding, signaling, coordination, exchange), within the quantitative limits (energy, bandwidth, attention, coordination resources) available at a given level. Finite at every scale, as a result of how the internal regularities of each part run. Nothing can couple deeply to everything at once. New capabilities often appear when lower-level parts form a reliable regularity.
 
 **Capacity commitment (mutual saturation)**: When parts repeatedly devote limited capacity to each other so that interaction needs are largely met *among* them. The resulting arrangement often costs less free capacity toward arbitrary outsiders and can endure as a reliable regularity. Apparent “inside/outside” is often this self-containment through committed capacity.
+
+**Eat, use, share, fuse**: Four ways to connect. To eat is to break the other down and keep the parts that fit; to use is to let it stay whole; to share is to be held together by something in common; to fuse is to become one new thing.
 
 **Leftover capacity**: Interaction capability that remains after parts have committed what they need to one another. Leftover capacity is what lets a whole engage further wholes. When almost none remains, the regularity exists and mixes little.
 

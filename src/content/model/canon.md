@@ -16,7 +16,7 @@ Every regularity lives in an environment full of disturbances. *Stability* descr
 
 ## 3. Interaction capability
 
-Every regularity has an *interaction capability*: the ways it can affect or connect with other regularities, whether two-way or one-way. That capability is limited. Through interaction, regularities can lock into larger ones, nudge each other, or knock each other out of their routine. Shared interaction capability also sets the edge of our map. Our visible world sits on one branch of regularities; other branches can exist beside us, visible only where they share an interaction capability with ours (as dark matter does through gravity), and invisible where they share none.
+What a regularity can connect with is its *interaction capability*. It is a potential, and a meeting brings it to light. The possible connections are many, and the ones that can be held at the same time are few. Connections that last take four forms. To *eat* is to break the other down and keep the parts that fit. To *use* is to let the other stay whole. To *share* is to be held together by something in common. To *fuse* is to become one new thing. Some connections stay hidden because we cannot meet them directly: dark matter is known only by its gravity.
 
 ## 4. Feeding
 

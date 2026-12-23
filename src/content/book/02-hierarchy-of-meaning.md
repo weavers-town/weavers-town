@@ -33,7 +33,7 @@ There are degrees between these. The higher the sides of the bowl rise around th
 
 This is why a regularity returns. Disturbances never stop, so an unstable thing is soon gone, and a neutral one drifts until it has become something else. What is stable is still there to be met again. It has found a working answer to “how to be” in its surroundings. In other surroundings the answer may fail: a bowl that keeps a ball on a quiet table can lose it on a ship at sea.
 
-**Interaction capability.** Every regularity has an *interaction capability*: the ways it can affect or connect with other regularities, whether two-way or one-way. That capability is limited; the section “The Picture” says why. Through interaction, regularities can lock into larger ones, nudge each other, or knock each other out of their routine. Shared interaction capability also sets the edge of our map. Our visible world sits on one branch of regularities; other branches can exist beside us, visible only where they still share an interaction capability with ours (as dark matter does through gravity), and invisible where they share none.
+**Interaction capability.** Take two people who have never met. One runs a small company that keeps losing track of its orders. The other has spent years putting such things in order. They get talking at a friend’s table, and by the end of the evening there is a plan. The possibility was there before they met. The meeting brought it to light. What a regularity can connect with is its *interaction capability*. It is a potential, and much of it stays unknown until a meeting shows it. The possible connections are many. The ones that can be held at the same time are few, as a person has two hands. That limit is *capacity*.
 
 **Feeding.** Many regularities last only while something keeps arriving from outside. A flame lasts while wood and air arrive. A family lasts while its people keep giving it time and care. Taking in what one needs to go on is *feeding*, and what is taken in is *food*. Some regularities need none: a proton holds by itself.
 
@@ -117,6 +117,34 @@ In each case the old state was stable, someone saw its limit, and the middle was
 
 A crossing can also fail. The other peak may turn out lower than it looked, or the money, strength, or patience may run out before the climb begins. So it needs a path, and enough to live on along the way.
 
+## Eat, Use, Share, Fuse
+
+Meetings happen all the time, and most leave no trace. The ones that help a regularity hold tend to be repeated, so they last. They take four forms.
+
+To *eat* is to break the other down and keep the parts that fit. A body does this with bread.
+
+To *use* is to let the other stay whole. A hermit crab lives in a shell it did not make, and leaves it when it grows too large. Knowledge is used in this way too. Using it does not use it up, so many can use it at once.
+
+To *share* is to be held together by something in common. Two hydrogen atoms share their electrons, and each keeps its own nucleus. Part them, and each is a hydrogen atom again.
+
+To *fuse* is to become one new thing. In the heart of a star, hydrogen nuclei fuse into helium, which is very hard to take apart. Fusing needs far greater heat than sharing, and it releases millions of times more energy. Both are stable places. Sharing is a hill, and fusing is a peak in a much larger range.
+
+**Figure 10: Eat, Use, Share, Fuse**
+
+![Eat, Use, Share, Fuse](/images/book/figure-eat-use-share-fuse.jpg)
+
+*Figure 10: Four ways to connect, told apart by what is left after the two have met.*
+
+One ordinary life holds all four. A company eats a person’s focus, time, and energy, and the person lives on what the company pays. The same person uses a bicycle to get to work, shares a project with colleagues, and shares a home and its costs with a roommate. When the project ends or the roommate moves out, each goes on much as before.
+
+A husband and wife fuse to a certain degree. Every talk, quarrel, and repair asks one of them to move a little, and over the years each is shaped to fit the other. What they form is stable enough to be the bedrock a family grows on: children, relatives, and friends come to rest on it.
+
+The same meeting can differ from each side. A bee eats the flower’s nectar, while the flower uses the bee to carry its pollen.
+
+Finding a new connection takes free hands. A regularity that spends everything on holding together meets nothing new. Stability leaves hands free, free hands explore, and exploring sometimes shows a higher hill.
+
+Some connections stay hidden because we cannot meet them directly. Radio waves cross the room all day, and we notice nothing until a receiver turns them into sound. Dark matter is known only by its gravity. There may be more that shares no connection with us at all, and we would have no way to tell.
+
 ## The Picture
 
 Leave the insides closed for a moment. Imagine parts.
@@ -129,11 +157,11 @@ When a few parts organise so that they spend their capacity on one another, a ne
 
 There is no perpetual-motion machine. Any structure whose inside is still being held together against dispersal needs **feeding**: lower regularities that keep arriving so the inside can repair, renew, and continue. Organisation lowers the cost of holding. Arrival without organisation spends itself. Some physical regularities need almost none of that arrival on human timescales. Living and social ones need it continuously.
 
-**Figure 10: How Parts Become a Whole**
+**Figure 11: How Parts Become a Whole**
 
 ![How Parts Become a Whole](/images/book/figure-parts-become-a-whole.jpg)
 
-*Figure 10: The open hands are leftover capacity. The parts spend it on one another, and what appears acts as one, sometimes with free hands of its own.*
+*Figure 11: The open hands are leftover capacity. The parts spend it on one another, and what appears acts as one, sometimes with free hands of its own.*
 
 The rest of this chapter is that picture, floor by floor. The names change. The design does not. At the smallest scales the language of engaging is analogical: particles do not choose. At the scale of a body or a household it is literal. The motif is the same.
 
@@ -147,11 +175,11 @@ This is the first clear step in the upward sequence. Parts commit interaction ca
 
 Same picture, next floor. Protons and neutrons, together with electrons, form atoms. Electrons settle into arrangements around the nucleus that satisfy electromagnetic constraints, and only certain arrangements persist as reliable units. An atom is a reliable regularity that can form chemical bonds — leftover capacity the free particles did not have in the same way. An atom with a full outer shell mixes little. Carbon has leftover capacity and becomes the great joiner of chemistry. The atom inherits stability from below and gains the ability to participate at the next scale.
 
-**Figure 11: Free Hands**
+**Figure 12: Free Hands**
 
 ![Free Hands](/images/book/figure-free-hands.jpg)
 
-*Figure 11: Each open hand is a bond an atom can still make. An atom with none stays alone. An atom with several becomes a builder.*
+*Figure 12: Each open hand is a bond an atom can still make. An atom with none stays alone. An atom with several becomes a builder.*
 
 ## Molecules
 
@@ -195,17 +223,17 @@ That direction of support is the load-bearing fact of the tree. Lower regulariti
 
 Herbert Simon showed how complex systems become workable when they are organised in levels — hierarchies in which the parts hold together more tightly inside than across, so that the whole can be understood and sustained in stages (Simon 1962). George Ellis has developed related arguments about how higher levels can shape what happens below while remaining consistent with the physics underneath (Ellis 2012). Both lines of work develop the same hierarchical picture: upward dependence for existence, with higher organisation able to constrain and select among lower interactions without floating free of the levels underneath.
 
-**Figure 12: The Floors**
+**Figure 13: The Floors**
 
 ![The Floors](/images/book/figure-the-floors.jpg)
 
-*Figure 12: Each floor rests on the one below it and can do something the lower floor could not.*
+*Figure 13: Each floor rests on the one below it and can do something the lower floor could not.*
 
-**Figure 13: When a Lower Floor Fails**
+**Figure 14: When a Lower Floor Fails**
 
 ![When a Lower Floor Fails](/images/book/figure-when-a-lower-floor-fails.jpg)
 
-*Figure 13: What rests above the break weakens. What lies below it remains.*
+*Figure 14: What rests above the break weakens. What lies below it remains.*
 
 ## Stability Thresholds
 
@@ -227,6 +255,7 @@ The hierarchy is that picture, repeated: reliable regularities depending on lowe
 - Leftover capacity is variable: a proton or a full-shell atom mixes little and needs little further input; a cell, a body, or a group can do more and must be fed.
 - Cells leap beyond simple chemistry through proteins: folded shapes that recognise, bind, and respond with high specificity — and through ongoing exchange with what sits around them.
 - Food is a regularity that something else can break down and fit into its own structure. Food from lower down is usually more plentiful and harder to gather; food from higher up is easier to use and scarcer.
+- Interaction capability is a potential that a meeting brings to light. Connections that last take four forms: eat, use, share, and fuse.
 - Capacity committed among parts again and again is what lets a regularity hold and support further organisation.
 - Higher levels depend on lower regularities; when feeding fails, the stack thins. Support runs from lower to higher: people feed culture; culture forms persons as meanings and sustains a quality of life.
 - The body is a mid-level expression of this hierarchy. Its regularities make higher psychological and social regularities possible.

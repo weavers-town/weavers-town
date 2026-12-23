@@ -27,11 +27,11 @@ Take the quarks. Each quark has a limited capacity to interact with others throu
 
 This is capacity commitment arising directly from the parts themselves. What we call a proton is a reliable regularity: quark interactions that hold together so thoroughly they behave as a single, dependable unit. The proton is one of the most stable objects known: searches have found no decay down to lifetimes longer than 10^34 years, vastly longer than the current age of the universe (Particle Data Group, Navas, et al. 2024). A free neutron decays in roughly fifteen minutes, yet inside a nucleus that is itself stable it can last for geological time. These are the first reliable regularities that can be handed upward.
 
-**Figure 17: Subatomic Regularities**
+**Figure 18: Subatomic Regularities**
 
 ![Subatomic Regularities](/images/book/figure-subatomic-regularities.jpg)
 
-*Figure 17: Quarks saturate color charge among themselves, forming extraordinarily stable protons with interaction modes unavailable to isolated quarks — the first emergence of capabilities at a higher scale.*
+*Figure 18: Quarks saturate color charge among themselves, forming extraordinarily stable protons with interaction modes unavailable to isolated quarks — the first emergence of capabilities at a higher scale.*
 
 Over immense stretches of time, these stable particles build up in the hearts of stars. There they come together in fusion, forging heavier atoms while releasing a steady flow of energy that radiates outward, the very energy that will one day power chemistry on planets and the rhythms of life itself. The subatomic regularity thus becomes the first store of order whose surplus helps supercharge every higher level.
 
