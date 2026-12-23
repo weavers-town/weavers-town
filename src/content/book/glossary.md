@@ -21,6 +21,8 @@ This short glossary is designed for reading flow, not technical completeness. Th
 
 **Feeding (re-supply)**: The ongoing arrival a higher regularity needs from what sits below it — time, attention, care, energy, materials, money, presence. Living and social regularities need this arrival continuously; some physical regularities need almost none on human timescales. When feeding thins, the regularity thins.
 
+**Food**: A regularity that something else can take in, break down, and fit into its own structure. Breaking it down and making it one’s own is *digestion*. Food is always food for someone.
+
 **Dependency stack**: Higher regularities depend on lower ones. A family meal depends on schedules and bodies; a company on cashflow and coordination; a mind on sleep and metabolism. The hierarchy is a stack of dependencies.
 
 **Stability Threshold** (also viability threshold): The point between returning and moving away. Above it, a push is corrected; below it, a push grows. In the picture of Chapter 2 it is the flat surface between a bowl and a dome. Reality continuously tests arrangements; only those that stay above threshold become reliable parts at the next scale. Examples: quark color-charge saturation in a proton; positive cash flow; vital organ function; a weekly practice that still happens.

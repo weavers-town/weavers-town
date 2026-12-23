@@ -35,23 +35,49 @@ This is why a regularity returns. Disturbances never stop, so an unstable thing 
 
 **Interaction capability.** Every regularity has an *interaction capability*: the ways it can affect or connect with other regularities, whether two-way or one-way. That capability is limited; the next section says why. Through interaction, regularities can lock into larger ones, nudge each other, or knock each other out of their routine. Shared interaction capability also sets the edge of our map. Our visible world sits on one branch of regularities; other branches can exist beside us, visible only where they still share an interaction capability with ours (as dark matter does through gravity), and invisible where they share none.
 
-**Feeding.** *Feeding* is what a regularity takes in from outside to keep its routine going. Some regularities need none. A proton or a water molecule rests in a bowl that keeps its shape by itself. A flame, a living cell, a habit, a family, or a belief rests in a bowl whose sides have to be held up, and feeding is what holds them.
+**Feeding.** Many regularities last only while something keeps arriving from outside. A flame lasts while wood and air arrive. A family lasts while its people keep giving it time and care. Taking in what one needs to go on is *feeding*, and what is taken in is *food*. Some regularities need none: a proton holds by itself.
 
-When feeding falls, the sides sink slowly. For a while the ball lies where it always lay, and from outside nothing looks different. The change shows in the recovery: each push takes longer to undo. When the surface has become flat, an ordinary push is enough to end it.
+## Food
 
-**Figure 5: When Feeding Stops**
+Food is a regularity too. Wood is one, and so is sugar. They become food when something else can take them in, break them down, and fit the parts into its own structure.
 
-![When Feeding Stops](/images/book/figure-when-feeding-stops.jpg)
+So food is always food for someone. Wood feeds a flame and is useless to a hungry person. Oil lay in the ground for millions of years before anyone built an engine that could feed on it. Breaking food down and making it one’s own is *digestion*. A thing can starve beside a supply that it cannot digest.
 
-*Figure 5: Feeding holds up the sides of the bowl. As it falls, recovery slows, and then stops.*
+Food also has to be there in quantity, and this is where stable regularities matter. What is stable lasts, and what lasts can gather. Conditions that allow one hydrogen atom allow many, and because each one lasts, they pile up into a large, uniform pool. Then something larger can form and feed on the pool. Gravity pulled clouds of hydrogen together, and stars formed and fed on the hydrogen.
 
-Feeding needs a supply, and stable, closed regularities build it. Each is a working answer to “how to be,” so once conditions allow one, many appear, and because they last, they gather into a large, uniform pool. Then something larger can form and feed on the pool. Hydrogen atoms gathered into clouds, gravity pulled the clouds together, and stars formed and fed on the hydrogen. Ancient life sank, was buried, and slowly turned into oil, and now our machines feed on that.
-
-**Figure 6: From Pool to Food**
+**Figure 5: From Pool to Food**
 
 ![From Pool to Food](/images/book/figure-from-pool-to-food.jpg)
 
-*Figure 6: Hydrogen atoms lasted, gathered into clouds, and became the food of stars.*
+*Figure 5: Hydrogen atoms lasted, gathered into clouds, and became the food of stars.*
+
+Something similar happened on Earth. Tiny living things fed on sunlight, died, sank, and were buried. Over a very long time they turned into oil, and now our machines feed on that.
+
+Whatever is built on a food depends on it, and on everything the food itself came from. An engine depends on oil. The oil depended on living things, and they depended on sunlight. When one thing had to be there before another could exist, this book calls the first one *lower*. Sunlight is lower than living things, and living things are lower than oil.
+
+**Figure 6: From Sunlight to Oil**
+
+![From Sunlight to Oil](/images/book/figure-from-sunlight-to-oil.jpg)
+
+*Figure 6: Each step rests on the one below it. The more steps a food has behind it, the less of it there usually is.*
+
+A food from high up has many steps behind it. It is often rich, easy to use, and scarce. A food from low down is often plentiful and harder to gather. Oil burns easily, and the amount is limited. Sunlight is spread thin and stops at night, so feeding on it takes panels and batteries, and it will keep arriving for billions of years. Moving from oil to sunlight costs more work at the start and gives a supply that lasts far longer.
+
+A company faces the same choice. Money is easy to use, and it sits high, because it keeps its value only while many people and institutions keep it working. A young company can live on investors’ money for a while. If that is its only food, the company stops when the money stops. A company that serves a need people have is feeding lower down, because the need was there before the company and before the money.
+
+## How Feeding Keeps Things Stable
+
+Stability and feeding can now be put together. Some bowls keep their shape by themselves. A proton rests in a bowl like that, and so does a water molecule. Other bowls have sides that must be held up. A flame, a living cell, a habit, a family, and a belief all rest in bowls of this second kind, and feeding is what holds up the sides.
+
+When feeding falls, the sides sink slowly. For a while the ball lies where it always lay, and from outside nothing looks different. The change shows in the recovery: each push takes longer to undo. When the surface has become flat, an ordinary push is enough to end it.
+
+**Figure 7: When Feeding Stops**
+
+![When Feeding Stops](/images/book/figure-when-feeding-stops.jpg)
+
+*Figure 7: Feeding holds up the sides of the bowl. As it falls, recovery slows, and then stops.*
+
+Feeding can fail in two ways. The food can stop arriving, or it can arrive and no longer be digested. A company with plenty of money can fail in the second way, and so can a couple who spend every evening in the same room.
 
 ## Hills and Higher Hills
 
@@ -59,11 +85,11 @@ The bowl shows why a thing stays where it is. A second question needs another dr
 
 For that, turn the picture upside down. In the bowl, height stands for energy, which is how scientists usually draw it, and the stable place is the lowest. From here on, height stands for stability, so the stable place is the highest. The ball in the bowl becomes a person on a hilltop. Both drawings say the same thing: every step away leads somewhere less stable.
 
-**Figure 7: The Same Stable State, Drawn Two Ways**
+**Figure 8: The Same Stable State, Drawn Two Ways**
 
 ![The Same Stable State, Drawn Two Ways](/images/book/figure-valley-and-hill.jpg)
 
-*Figure 7: Scientists let height stand for energy. This book lets it stand for stability.*
+*Figure 8: Scientists let height stand for energy. This book lets it stand for stability.*
 
 The hill also shows how a settled position feels from the inside. A person who has reached one stands high, and any way to somewhere else begins with losing height. That loss is the price of change.
 
@@ -71,11 +97,11 @@ Mathematics calls such a hilltop a *maximum*: the highest place compared with ev
 
 From a hilltop, small improvements do not lead to the higher peak, because every small step goes down. The way there begins with a descent, crosses a stretch that is less stable than the hill, and only then climbs.
 
-**Figure 8: Crossing to a Higher Hill**
+**Figure 9: Crossing to a Higher Hill**
 
 ![Crossing to a Higher Hill](/images/book/figure-crossing-to-a-higher-hill.jpg)
 
-*Figure 8: From a local maximum, every way to a higher peak begins by going down. The descent is the price of change.*
+*Figure 9: From a local maximum, every way to a higher peak begins by going down. The descent is the price of change.*
 
 A campfire makes this crossing. Dry wood can lie in the open air for years, so it stands on a hill. The heat of a flame pushes it off: it breaks the first bonds, and for a moment the wood is less stable than it was. Then the atoms settle into ash, water vapour, and carbon dioxide, which hold together more firmly than the wood did. That is the higher peak, and the heat of the fire is what was released on the way to it.
 
@@ -103,11 +129,11 @@ When a few parts organise so that they spend their capacity on one another, a ne
 
 There is no perpetual-motion machine. Any structure whose inside is still being held together against dispersal needs **feeding**: lower regularities that keep arriving so the inside can repair, renew, and continue. Organisation lowers the cost of holding. Arrival without organisation spends itself. Some physical regularities need almost none of that arrival on human timescales. Living and social ones need it continuously.
 
-**Figure 9: How Parts Become a Whole**
+**Figure 10: How Parts Become a Whole**
 
 ![How Parts Become a Whole](/images/book/figure-parts-become-a-whole.jpg)
 
-*Figure 9: The open hands are leftover capacity. The parts spend it on one another, and what appears acts as one, sometimes with free hands of its own.*
+*Figure 10: The open hands are leftover capacity. The parts spend it on one another, and what appears acts as one, sometimes with free hands of its own.*
 
 The rest of this chapter is that picture, floor by floor. The names change. The design does not. At the smallest scales the language of engaging is analogical: particles do not choose. At the scale of a body or a household it is literal. The motif is the same.
 
@@ -121,11 +147,11 @@ This is the first clear step in the upward sequence. Parts commit interaction ca
 
 Same picture, next floor. Protons and neutrons, together with electrons, form atoms. Electrons settle into arrangements around the nucleus that satisfy electromagnetic constraints, and only certain arrangements persist as reliable units. An atom is a reliable regularity that can form chemical bonds — leftover capacity the free particles did not have in the same way. An atom with a full outer shell mixes little. Carbon has leftover capacity and becomes the great joiner of chemistry. The atom inherits stability from below and gains the ability to participate at the next scale.
 
-**Figure 10: Free Hands**
+**Figure 11: Free Hands**
 
 ![Free Hands](/images/book/figure-free-hands.jpg)
 
-*Figure 10: Each open hand is a bond an atom can still make. An atom with none stays alone. An atom with several becomes a builder.*
+*Figure 11: Each open hand is a bond an atom can still make. An atom with none stays alone. An atom with several becomes a builder.*
 
 ## Molecules
 
@@ -169,17 +195,17 @@ That direction of support is the load-bearing fact of the tree. Lower regulariti
 
 Herbert Simon showed how complex systems become workable when they are organised in levels — hierarchies in which the parts hold together more tightly inside than across, so that the whole can be understood and sustained in stages (Simon 1962). George Ellis has developed related arguments about how higher levels can shape what happens below while remaining consistent with the physics underneath (Ellis 2012). Both lines of work develop the same hierarchical picture: upward dependence for existence, with higher organisation able to constrain and select among lower interactions without floating free of the levels underneath.
 
-**Figure 11: The Floors**
+**Figure 12: The Floors**
 
 ![The Floors](/images/book/figure-the-floors.jpg)
 
-*Figure 11: Each floor rests on the one below it and can do something the lower floor could not.*
+*Figure 12: Each floor rests on the one below it and can do something the lower floor could not.*
 
-**Figure 12: When a Lower Floor Fails**
+**Figure 13: When a Lower Floor Fails**
 
 ![When a Lower Floor Fails](/images/book/figure-when-a-lower-floor-fails.jpg)
 
-*Figure 12: What rests above the break weakens. What lies below it remains.*
+*Figure 13: What rests above the break weakens. What lies below it remains.*
 
 ## Stability Thresholds
 
@@ -200,6 +226,7 @@ The hierarchy is that picture, repeated: reliable regularities depending on lowe
 - The floors — proton, atom, molecule, cell, body, mind, culture — are examples of that picture, not a separate physics lesson.
 - Leftover capacity is variable: a proton or a full-shell atom mixes little and needs little further input; a cell, a body, or a group can do more and must be fed.
 - Cells leap beyond simple chemistry through proteins: folded shapes that recognise, bind, and respond with high specificity — and through ongoing exchange with what sits around them.
+- Food is a regularity that something else can break down and fit into its own structure. Food from lower down is usually more plentiful and harder to gather; food from higher up is easier to use and scarcer.
 - Capacity committed among parts again and again is what lets a regularity hold and support further organisation.
 - Higher levels depend on lower regularities; when feeding fails, the stack thins. Support runs from lower to higher: people feed culture; culture forms persons as meanings and sustains a quality of life.
 - The body is a mid-level expression of this hierarchy. Its regularities make higher psychological and social regularities possible.

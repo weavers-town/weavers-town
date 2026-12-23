@@ -83,11 +83,11 @@ By adulthood most people carry a detailed internal map of what holds, what is po
 
 The loop so far is driven largely by the stream of the outside world: input arrives, the model sorts, a learned reaction goes out. That supports ordinary action. Human brains add another arena. The human brain can run the loop *offline*. It can generate its own inputs — images, scenes, conversations, futures that have not happened — and treat those internal signals much as it treats sensory data from outside. On the basis of those self-generated stimulations it can rehearse actions, test outcomes, revise expectations, and refine the map it holds without waiting for the next event in the room. Ordinary language names this cluster of capacities planning, imagination, daydreaming, worrying, hope, counterfactual thought, and creative design.
 
-**Figure 13: Brain as Simulator**
+**Figure 14: Brain as Simulator**
 
 ![Brain as Simulator](/images/book/figure-brain-as-simulator.jpg)
 
-*Figure 13: The brain decouples input from action, creating space for mental simulation, prediction, and rehearsal.*
+*Figure 14: The brain decouples input from action, creating space for mental simulation, prediction, and rehearsal.*
 
 Neuroscience describes the same capacity as mental simulation and mental time travel: the ability to decouple from the immediate present, reconstruct past experience, and project possible futures in order to guide present choice (Schacter, Addis, and Buckner 2007; Suddendorf and Corballis 2007). Hierarchical predictive models make this natural: once a generative model exists, it can be run forward without new external evidence, then updated when the imagined path is compared with what later occurs (Clark 2013; Pezzulo, Parr, and Friston 2022). The brain is a simulator that can *feed itself* provisional worlds and learn from the results.
 
