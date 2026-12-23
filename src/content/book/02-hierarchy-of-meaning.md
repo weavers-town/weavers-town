@@ -155,7 +155,9 @@ When a few parts organise so that they spend their capacity on one another, a ne
 
 **Leftover capacity** is what lets a whole mix. If almost none remains, the thing exists and joins little. It is efficient. On human timescales it needs almost no further input — a proton is the clean case. If leftover capacity remains, the new part can join further groupings, and it is also more exposed: more ways to couple means more ways to be pulled apart.
 
-There is no perpetual-motion machine. Any structure whose inside is still being held together against dispersal needs **feeding**: lower regularities that keep arriving so the inside can repair, renew, and continue. Organisation lowers the cost of holding. Arrival without organisation spends itself. Some physical regularities need almost none of that arrival on human timescales. Living and social ones need it continuously.
+There are two ways to last. A proton lasts by being closed: it needs nothing and gives almost nothing. Life lasts by being renewed: its parts are replaced, the pattern goes on, and it has to be fed. The more closed a thing is, the less it needs, and the less it can take part in. What is open can grow, learn, and give, and feeding is the price of that.
+
+Any structure whose inside is still being held together against dispersal needs **feeding**: lower regularities that keep arriving so the inside can repair, renew, and continue. Organisation lowers the cost of holding. Arrival without organisation spends itself. Some physical regularities need almost none of that arrival on human timescales. Living and social ones need it continuously.
 
 **Figure 11: How Parts Become a Whole**
 
@@ -213,7 +215,7 @@ Mind rests on the living body and unlocks forms of organisation the body alone d
 
 ## Shared Practices and Culture
 
-One further step up the tree is the level at which groups of people form shared regularities. A family meal, a working agreement, a ritual, or an institution is capacity committed among people on a schedule. When those patterns hold, the group gains leftover capacities that isolated individuals do not have. Culture is fed by bodies, attention, surplus, and trust. It emits coordination. When those arrivals stop, or when people are spent faster than they can be renewed, the group thins. Culture is another floor of the same picture, still dependent on the minds and bodies below it. Public accounts of this wider arc include Carl Sagan’s telling of the story from cosmos to human curiosity, and Bobby Azarian’s more recent continuous history of how complexity builds (Sagan 1980; Azarian 2022).
+One further step up the hierarchy is the level at which groups of people form shared regularities. A family meal, a working agreement, a ritual, or an institution is capacity committed among people on a schedule. When those patterns hold, the group gains leftover capacities that isolated individuals do not have. Culture is fed by bodies, attention, surplus, and trust. It emits coordination. When those arrivals stop, or when people are spent faster than they can be renewed, the group thins. Culture is another floor of the same picture, still dependent on the minds and bodies below it. Public accounts of this wider arc include Carl Sagan’s telling of the story from cosmos to human curiosity, and Bobby Azarian’s more recent continuous history of how complexity builds (Sagan 1980; Azarian 2022).
 
 ## What Rests on What
 
