@@ -8,7 +8,7 @@ The model rests on four pillars: regularity, stability, interaction capability, 
 
 ## 1. Regularity
 
-When something shows up the same way more than once, we call it a *regularity*: a dynamic configuration of underlying regularities that keeps holding its shape, and that can itself take part in larger ones. Saying "more than once" brings in time, because time appears for a regularity as the difference between one occurrence and the next. The steadier a regularity is, the less changes from one moment to the next, and the less time it experiences.
+When something shows up the same way more than once, we call it a *regularity*: a dynamic configuration of underlying regularities that keeps holding its shape, and that can itself take part in larger ones.
 
 ## 2. Stability
 

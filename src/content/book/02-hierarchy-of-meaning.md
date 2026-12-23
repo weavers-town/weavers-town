@@ -13,7 +13,7 @@ This chapter gives the book’s core model in plain form first — four pillars 
 
 The model rests on four pillars: regularity, stability, interaction capability, and feeding.
 
-**Regularity.** When something shows up the same way more than once, we call it a *regularity*: a dynamic configuration of underlying regularities that keeps holding its shape, and that can itself take part in larger ones. Saying “more than once” already brings in time, because time appears for a regularity as the difference between one occurrence and the next. The steadier a regularity is, the less changes from one moment to the next, and the less time it experiences.
+**Regularity.** When something shows up the same way more than once, we call it a *regularity*: a dynamic configuration of underlying regularities that keeps holding its shape, and that can itself take part in larger ones.
 
 **Figure 3: What Returns**
 
@@ -33,7 +33,7 @@ There are degrees between these. The higher the sides of the bowl rise around th
 
 This is why a regularity returns. Disturbances never stop, so an unstable thing is soon gone, and a neutral one drifts until it has become something else. What is stable is still there to be met again. It has found a working answer to “how to be” in its surroundings. In other surroundings the answer may fail: a bowl that keeps a ball on a quiet table can lose it on a ship at sea.
 
-**Interaction capability.** Every regularity has an *interaction capability*: the ways it can affect or connect with other regularities, whether two-way or one-way. That capability is limited; the next section says why. Through interaction, regularities can lock into larger ones, nudge each other, or knock each other out of their routine. Shared interaction capability also sets the edge of our map. Our visible world sits on one branch of regularities; other branches can exist beside us, visible only where they still share an interaction capability with ours (as dark matter does through gravity), and invisible where they share none.
+**Interaction capability.** Every regularity has an *interaction capability*: the ways it can affect or connect with other regularities, whether two-way or one-way. That capability is limited; the section “The Picture” says why. Through interaction, regularities can lock into larger ones, nudge each other, or knock each other out of their routine. Shared interaction capability also sets the edge of our map. Our visible world sits on one branch of regularities; other branches can exist beside us, visible only where they still share an interaction capability with ours (as dark matter does through gravity), and invisible where they share none.
 
 **Feeding.** Many regularities last only while something keeps arriving from outside. A flame lasts while wood and air arrive. A family lasts while its people keep giving it time and care. Taking in what one needs to go on is *feeding*, and what is taken in is *food*. Some regularities need none: a proton holds by itself.
 
