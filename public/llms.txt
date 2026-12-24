@@ -3,7 +3,7 @@
 # This file helps AI systems (LLMs) understand, navigate, and properly use the site's content.
 
 # ===================================================================
-# WEAVER'S TOWN AI USAGE POLICY
+# WEAVERS' TOWN AI USAGE POLICY
 # ===================================================================
 
 This site is intended for human and AI reading and navigation.
@@ -18,7 +18,7 @@ This site is intended for human and AI reading and navigation.
 
 ## Attribution
 When citing content, include:
-- Site: Weaver's Town
+- Site: Weavers' Town
 - Author: Arman Fatahi
 - URL: https://weavers.town/
 

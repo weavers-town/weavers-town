@@ -7,7 +7,7 @@ export const GET: APIRoute = async () => {
   const parts = [
     "# Threads of Meaning",
     "",
-    "By Arman Fatahi · Weaver's Town · https://weavers.town/book/",
+    "By Arman Fatahi · Weavers' Town · https://weavers.town/book/",
     "",
     "A practical framework for understanding how meaning emerges from repeated patterns and stable structures.",
   ];
