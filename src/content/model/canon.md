@@ -12,7 +12,7 @@ When something shows up the same way more than once, we call it a *regularity*: 
 
 ## 2. Stability
 
-Every regularity lives in an environment full of disturbances. *Stability* describes how it responds when pushed. A stable regularity pulls itself back to its routine. A neutral one stays wherever it was nudged until something else moves it. An unstable one drifts further away from its state. Stability is always relative to the environment: a stable regularity is a local maximum, a working answer to "how to be" under the pressures around it.
+Every regularity lives in an environment full of disturbances. *Stability* describes how it responds when pushed. A stable regularity pulls itself back to its routine. A neutral one stays wherever it was nudged until something else moves it. An unstable one drifts further away from its state. Stability is always relative to the environment: a stable regularity has found a working answer to "how to be" under the pressures around it.
 
 ## 3. Interaction capability
 
@@ -20,6 +20,6 @@ What a regularity can connect with is its *interaction capability*. It is a pote
 
 ## 4. Feeding
 
-*Feeding* is what a regularity takes in from outside to compensate for instability and keep its routine going. Simple regularities sitting at the bottom of an energy valley, like a proton or a water molecule, hold their shape passively without outside intake. Higher-level regularities, from a flame or a living cell to a habit, a family, or a belief, sit above where entropy pulls them. They buy stability through steady feeding, and unwind when feeding stops.
+*Feeding* is what a regularity takes in from outside to compensate for instability and keep its routine going. Some regularities, like a proton or a water molecule, hold their shape by themselves. Others, from a flame or a living cell to a habit, a family, or a belief, hold only while food arrives.
 
 What is taken in is *food*. Food is a regularity that something else can break down and fit into its own structure. Stable regularities build the supply: they last, so they gather into a pool, and then something larger can form and feed on it. Food from lower down is usually more plentiful and harder to gather. Food from higher up is easier to use and scarcer.

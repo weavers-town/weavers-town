@@ -13,9 +13,11 @@ interface Props {
 
 const { entry, total, position, prev, next } = Astro.props;
 const { title, label, summary } = entry.data;
+const sameName = label === title;
+const pageTitle = sameName ? title : `${label}: ${title}`;
 ---
 
-<BaseLayout title={`${label}: ${title} · Threads of Meaning`} description={summary}>
+<BaseLayout title={`${pageTitle} · Threads of Meaning`} description={summary}>
   <div class="reading-progress" aria-hidden="true"><span id="reading-progress-bar"></span></div>
   <article class="container-wide pb-20 pt-12">
     <nav class="mx-auto mb-8 flex max-w-[68ch] items-center justify-between" aria-label="Book">
@@ -23,9 +25,8 @@ const { title, label, summary } = entry.data;
       <span class="font-sans text-sm text-ink-light">{position} of {total}</span>
     </nav>
     <header class="mx-auto mb-12 max-w-[68ch] border-b border-rule-light pb-10">
-      <p class="eyebrow">{label}</p>
+      {!sameName && <p class="eyebrow">{label}</p>}
       <h1 class="display mt-3 text-4xl text-ink md:text-6xl">{title}</h1>
-      <p class="mt-5 text-lg leading-relaxed text-ink-mid">{summary}</p>
     </header>
     <div class="prose">
       <slot />
