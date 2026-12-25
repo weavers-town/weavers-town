@@ -85,7 +85,7 @@ The criterion is structural. Of any pair of regularities, three questions decide
 - Which one fails first, or fails more completely, when feeding is interrupted?
 - Which new capabilities appear only while the lower regularity continues to hold?
 
-The answers reveal the stack. Higher regularities inherit stability from below and gain new interaction capabilities only while the lower ones remain above threshold. When the lower feeding thins, the higher meanings thin with it. Existence does not run the other way: lower regularities do not require higher ones in order to exist. The rule of the stack, for meaning, runs one way: support flows from lower to higher. People feed culture with bodies, attention, surplus, and trust. Culture, in return, forms persons as meanings — language, roles, shared maps — and carries a quality of life, a standard of living that can fail when the culture fails. After that failure, bodies, households, or population regularities may weaken as a secondary effect.
+The answers reveal the stack. Higher regularities inherit stability from below and gain new interaction capabilities only while the lower ones remain above threshold. When the lower feeding thins, the higher meanings thin with it. Lower regularities came first, and they did not require higher ones in order to exist. What is formed later, inside a higher one, can come to need it, as the staircase below shows. The rule of the stack, for meaning, runs one way: support flows from lower to higher. People feed culture with bodies, attention, surplus, and trust. Culture, in return, forms persons as meanings — language, roles, shared maps — and carries a quality of life, a standard of living that can fail when the culture fails. After that failure, bodies, households, or population regularities may weaken as a secondary effect.
 
 The same order appears at the scale of a single life. A person’s **identity** — the story of who they are, what they stand for, what they are building — sits high in the stack. It rides on lower regularities that can hold when the story thins: a living body, sleep and recovery, bonds that still answer, and often **family** — the people whose care made a life possible and whose presence still orients the days. Family, in that structural sense, is a meaning other people and a shared history keep feeding; identity draws stability from it. When doctrine, career story, or a polished self-map fails, grip often finds family first, because that layer was already carrying weight. The order is easy to invert by mistake: treating identity as the foundation and family as an accessory to the self-story. The dependency runs the other way. Identity can be revised, emptied, or rebuilt; the lower bonds and the body still have to be fed if any new self-story is to stand.
 
@@ -101,6 +101,18 @@ lower biological and ecological regularities
 → higher quality-of-life meanings that rest on those institutions.
 
 Each new layer depends on what lies beneath it and may unlock capabilities the previous layer did not possess, yet none of the higher layers can float free of the foundations that carry them. People create and feed culture. Culture forms who a person can be met as, and it sustains the standard of living those persons inhabit. When the culture thins, that standard thins with it.
+
+People and culture can look like a circle, each holding up the other. Followed through time, they are a staircase. The first people made simple customs. Children who grew up with those customs could do more than their parents could, and they made richer ones. Each step stands on the step before it.
+
+**Figure 18: The Staircase of People and Culture**
+
+![The Staircase of People and Culture](/images/book/figure-the-staircase-of-people-and-culture.jpg)
+
+*Figure 18: Culture forms people, and those people build the next culture. Each step rests on the one before it.*
+
+Something happens to people on the way up. The first of them could leave their customs behind and live much as before. Later ones cannot. Few people in a city could grow their own food or make their own tools, and there are too many of them to live without farms, roads, and power. The body went through this long ago. Single cells lived on their own for billions of years. A liver cell cannot. It was formed inside the body, and it gave up what it would need to live alone.
+
+What is formed inside a bond can lose the ability to live without it. In the words of Chapter 2, the first people shared a culture, and we have fused with ours. When such a culture weakens, people and culture go down together, step by step, and what was once common skill has to be learned again.
 
 A week in a city where the shops are full makes the order concrete. A person has a working body, two feet, and a rented room. Meals sit behind glass a short walk away. What fails is the institutional regularity that was supposed to turn those lower facts into a meal: a wage that arrives, a price that can be met, a rule that lets a stranger take bread and leave a mark on a ledger. When that layer falls below threshold for someone — the shift cut, the benefit delayed, the cash gone before Friday — the body thins afterward. The shops did not become the foundation of the meal. The quality-of-life stack that organised access fell, while still depending, for its own existence, on bodies, surplus, trust, and the grain that had to be grown and moved.
 

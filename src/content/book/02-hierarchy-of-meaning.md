@@ -53,17 +53,19 @@ Food also has to be there in quantity, and this is where stable regularities mat
 
 Something similar happened on Earth. Tiny living things fed on sunlight, died, sank, and were buried. Over a very long time they turned into oil, and now our machines feed on that.
 
-Whatever is built on a food depends on it, and on everything the food itself came from. An engine depends on oil. The oil depended on living things, and they depended on sunlight. When one thing had to be there before another could exist, this book calls the first one *lower*. Sunlight is lower than living things, and living things are lower than oil.
+When one thing stands on another, this book calls the one underneath *lower*. Lower means what holds a thing up now. An engine runs only while oil arrives, so oil is lower than the running engine. Oil stands on its molecules, on the bonds inside them, and on surroundings that leave it in peace. Take these away and the oil is gone.
+
+How a thing came to be is another question. The oil came from living things, and they lived on sunlight. Sunlight was lower for them while they lived. It is not lower for the oil, which lasts without it. For the oil, sunlight and living things are steps *behind* it.
 
 **Figure 6: From Sunlight to Oil**
 
 ![From Sunlight to Oil](/images/book/figure-from-sunlight-to-oil.jpg)
 
-*Figure 6: Each step rests on the one below it. The more steps a food has behind it, the less of it there usually is.*
+*Figure 6: Each step came from the one before it. The more steps a food has behind it, the less of it there usually is.*
 
-A food from high up has many steps behind it. It is often rich, easy to use, and scarce. A food from low down is often plentiful and harder to gather. Oil burns easily, and the amount is limited. Sunlight is spread thin and stops at night, so feeding on it takes panels and batteries, and it will keep arriving for billions of years. Moving from oil to sunlight costs more work at the start and gives a supply that lasts far longer.
+A food with many steps behind it is often rich, easy to use, and scarce. A food with few steps behind it is often plentiful and harder to gather. Oil burns easily, and the amount is limited. Sunlight is spread thin and stops at night, so feeding on it takes panels and batteries, and it will keep arriving for billions of years. Moving from oil to sunlight costs more work at the start and gives a supply that lasts far longer.
 
-A company faces the same choice. Money is easy to use, and it sits high, because it keeps its value only while many people and institutions keep it working. A young company can live on investors’ money for a while. If that is its only food, the company stops when the money stops. A company that serves a need people have is feeding lower down, because the need was there before the company and before the money.
+A company faces the same choice. Money is easy to use, and a great deal stands under it, because it keeps its value only while many people and institutions keep it working. A young company can live on investors’ money for a while. If that is its only food, the company stops when the money stops. A company that serves a need people have stands on something steadier, because the need was there before the company and before the money.
 
 ## How Feeding Keeps Things Stable
 
@@ -135,6 +137,8 @@ To *fuse* is to become one new thing. In the heart of a star, hydrogen nuclei fu
 
 *Figure 10: Four ways to connect, told apart by what is left after the two have met.*
 
+When a meeting of any of these kinds keeps being repeated, this book calls it a *bond*. The two spend part of their capacity on each other, and something larger can stand on what they share. A bond is itself a regularity. Some bonds hold by themselves, like those in a water molecule. Others hold only while they are fed.
+
 One ordinary life holds all four. A company eats a person’s focus, time, and energy, and the person lives on what the company pays. The same person uses a bicycle to get to work, shares a project with colleagues, and shares a home and its costs with a roommate. When the project ends or the roommate moves out, each goes on much as before.
 
 A husband and wife fuse to a certain degree. Every talk, quarrel, and repair asks one of them to move a little, and over the years each is shaped to fit the other. What they form is stable enough to be the bedrock a family grows on: children, relatives, and friends come to rest on it.
@@ -171,7 +175,7 @@ The rest of this chapter is that picture, floor by floor. The names change. The 
 
 This is the picture at the smallest floor we can currently name. At the scale that present physics can clearly describe, matter consists of particles that interact through fundamental forces. Under ordinary conditions, quarks are never observed alone. They interact so intensely through the strong force that they form tightly bound groups. Three quarks of complementary properties form a proton, which is extraordinarily stable — its lifetime is longer than the current age of the universe. Once formed, the proton is a new unit with interaction capabilities the individual quarks did not possess: it can participate in the building of atomic nuclei. Almost all of its interaction capability is spent inside. Leftover is tiny. On human timescales it needs almost no further input.
 
-This is the first clear step in the upward sequence. Parts commit interaction capability so intensely that a reliable regularity forms, and that whole gains new interaction capabilities the free parts did not have. Appendix A develops this layer further. Richard Feynman’s lectures treat the physics that underlies ordinary matter in public form (R. P. Feynman, Leighton, and Sands 1963; R. Feynman 1965).
+This is the first clear step in the upward sequence. Parts commit interaction capability so intensely that a reliable regularity forms, and that whole gains new interaction capabilities the free parts did not have. Richard Feynman’s lectures treat the physics that underlies ordinary matter in public form (R. P. Feynman, Leighton, and Sands 1963; R. Feynman 1965).
 
 ## Atoms
 
@@ -272,8 +276,9 @@ The hierarchy is that picture, repeated: reliable regularities depending on lowe
 - The floors — proton, atom, molecule, cell, body, mind, culture — are examples of that picture, not a separate physics lesson.
 - Leftover capacity is variable: a proton or a full-shell atom mixes little and needs little further input; a cell, a body, or a group can do more and must be fed.
 - Cells leap beyond simple chemistry through proteins: folded shapes that recognise, bind, and respond with high specificity — and through ongoing exchange with what sits around them.
-- Food is a regularity that something else can break down and fit into its own structure. Food from lower down is usually more plentiful and harder to gather; food from higher up is easier to use and scarcer.
+- Food is a regularity that something else can break down and fit into its own structure. Food with few steps behind it is usually more plentiful and harder to gather; food with many steps behind it is easier to use and scarcer.
 - Interaction capability is a potential that a meeting brings to light. Connections that last take four forms: eat, use, share, and fuse.
+- Lower means what holds a thing up now. How the thing came to be is a separate question.
 - Capacity committed among parts again and again is what lets a regularity hold and support further organisation.
 - Higher levels depend on lower regularities; when feeding fails, the stack thins. Support runs from lower to higher: people feed culture; culture forms persons as meanings and sustains a quality of life.
 - The Grand Search is the endless meeting and testing of arrangements. Few answers hold, and each one that holds becomes ground for the next.

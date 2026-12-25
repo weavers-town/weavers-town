@@ -3,7 +3,7 @@ title: "References"
 description: "Works cited in Threads of Meaning."
 ---
 
-<div id="refs" class="references csl-bib-body hanging-indent" entry-spacing="0">
+<div id="refs" class="references csl-bib-body hanging-indent">
 
 <div id="ref-aldersonday2015" class="csl-entry">
 
@@ -83,6 +83,12 @@ Bratman, Michael E. 1993. “Shared Intention.” *Ethics* 104 (1): 97–113. <h
 
 </div>
 
+<div id="ref-carroll1871" class="csl-entry">
+
+Carroll, Lewis. 1871. *Through the Looking-Glass, and What Alice Found There*. London: Macmillan.
+
+</div>
+
 <div id="ref-choi2007" class="csl-entry">
 
 Choi, Jung-Kyoo, and Samuel Bowles. 2007. “The Coevolution of Parochial Altruism and War.” *Science* 318 (5850): 636–40. <https://doi.org/10.1126/science.1144237>.
@@ -95,6 +101,12 @@ Clark, Andy. 2013. “Whatever Next? Predictive Brains, Situated Agents, and the
 
 </div>
 
+<div id="ref-clegg2026" class="csl-entry">
+
+Clegg, Andrew J., James E. Hill, Donncha S. Mullin, Catherine Harris, Chris J. Smith, C. Elizabeth Lightbody, Kerry Dwan, Gary M. Cooney, Gillian E. Mead, and Caroline L. Watkins. 2026. “Exercise for Depression.” *Cochrane Database of Systematic Reviews*. <https://doi.org/10.1002/14651858.CD004366.pub7>.
+
+</div>
+
 <div id="ref-conantAshby1970" class="csl-entry">
 
 Conant, Roger C., and W. Ross Ashby. 1970. “Every Good Regulator of a System Must Be a Model of That System.” *International Journal of Systems Science* 1 (2): 89–97. <https://doi.org/10.1080/00207727008920220>.
@@ -104,6 +116,12 @@ Conant, Roger C., and W. Ross Ashby. 1970. “Every Good Regulator of a System M
 <div id="ref-deacon2012" class="csl-entry">
 
 Deacon, Terrence W. 2012. *Incomplete Nature: How Mind Emerged from Matter*. W. W. Norton.
+
+</div>
+
+<div id="ref-delgado2022" class="csl-entry">
+
+Delgado, Mikel M., Brandon Sang Gyu Han, and Melissa J. Bain. 2022. “Domestic Cats (Felis Catus) Prefer Freely Available Food over Food That Requires Effort.” *Animal Cognition* 25. <https://doi.org/10.1007/s10071-021-01530-3>.
 
 </div>
 
@@ -131,6 +149,12 @@ Epstein, Brian. 2015. *The Ant Trap: Rebuilding the Foundations of the Social Sc
 
 </div>
 
+<div id="ref-fenge2017" class="csl-entry">
+
+Fenge, Robert, and Beatrice Scheubel. 2017. “Pensions and Fertility: Back to the Roots.” *Journal of Population Economics* 30. <https://doi.org/10.1007/s00148-016-0608-x>.
+
+</div>
+
 <div id="ref-feynman1965" class="csl-entry">
 
 Feynman, Richard. 1965. *The Character of Physical Law*. MIT Press.
@@ -140,6 +164,12 @@ Feynman, Richard. 1965. *The Character of Physical Law*. MIT Press.
 <div id="ref-feynman1963" class="csl-entry">
 
 Feynman, Richard P., Robert B. Leighton, and Matthew Sands. 1963. *The Feynman Lectures on Physics*. Addison-Wesley.
+
+</div>
+
+<div id="ref-fitzroy2021" class="csl-entry">
+
+FitzRoy, Felix R., and Michael A. Nolan. 2021. “Income Status and Life Satisfaction.” *Journal of Happiness Studies*. <https://doi.org/10.1007/s10902-021-00397-y>.
 
 </div>
 
@@ -239,6 +269,12 @@ Kauffman, Stuart A. 1993. *The Origins of Order: Self-Organization and Selection
 
 </div>
 
+<div id="ref-kauppi2017" class="csl-entry">
+
+Kauppi, Maarit, Ichiro Kawachi, George David Batty, Tuula Oksanen, Marko Elovainio, Jaana Pentti, Ville Aalto, et al. 2017. “Characteristics of Social Networks and Mortality Risk: Evidence from Two Prospective Cohort Studies.” *American Journal of Epidemiology*. <https://doi.org/10.1093/aje/kwx301>.
+
+</div>
+
 <div id="ref-koestler1967" class="csl-entry">
 
 Koestler, Arthur. 1967. *The Ghost in the Machine*. Macmillan.
@@ -302,6 +338,12 @@ Nurse, Paul. 2021. *What Is Life? Five Great Ideas in Biology*. W. W. Norton & C
 <div id="ref-oregannoe2001" class="csl-entry">
 
 O’Regan, J. Kevin, and Alva Noe. 2001. “A Sensorimotor Account of Vision and Visual Consciousness.” *Behavioral and Brain Sciences* 24 (5): 939–73. <https://doi.org/10.1017/S0140525X01000115>.
+
+</div>
+
+<div id="ref-oishi2014" class="csl-entry">
+
+Oishi, Shigehiro, and Ed Diener. 2014. “Residents of Poor Nations Have a Greater Sense of Meaning in Life Than Residents of Wealthy Nations.” *Psychological Science* 25. <https://doi.org/10.1177/0956797613507286>.
 
 </div>
 
@@ -401,6 +443,12 @@ Schrödinger, Erwin. 1944. *What Is Life? The Physical Aspect of the Living Cell
 
 </div>
 
+<div id="ref-scott2021" class="csl-entry">
+
+Scott, Alexander J., Thomas L. Webb, Marrissa Martyn-St James, Georgina Rowse, and Scott Weich. 2021. “Improving Sleep Quality Leads to Better Mental Health: A Meta-Analysis of Randomised Controlled Trials.” *Sleep Medicine Reviews* 60: 101556. <https://doi.org/10.1016/j.smrv.2021.101556>.
+
+</div>
+
 <div id="ref-scott2014" class="csl-entry">
 
 Scott, W. Richard. 2014. *Institutions and Organizations: Ideas, Interests, and Identities*. 4th ed. SAGE Publications.
@@ -425,9 +473,21 @@ Simon, Herbert A. 1962. “The Architecture of Complexity.” *Proceedings of th
 
 </div>
 
+<div id="ref-singh2024" class="csl-entry">
+
+Singh, Ben, Andrew Murphy, Carol Maher, and Ashleigh E. Smith. 2024. “Time to Form a Habit: A Systematic Review and Meta-Analysis of Health Behaviour Habit Formation and Its Determinants.” *Healthcare* 12 (23): 2488. <https://doi.org/10.3390/healthcare12232488>.
+
+</div>
+
 <div id="ref-spinoza1677" class="csl-entry">
 
 Spinoza, Baruch. 1677. *Ethics*.
+
+</div>
+
+<div id="ref-stein2016" class="csl-entry">
+
+Stein, Michelle M., Cara L. Hrusch, Justyna Gozdz, et al. 2016. “Innate Immunity and Asthma Risk in Amish and Hutterite Farm Children.” *New England Journal of Medicine* 375 (5): 411–21. <https://doi.org/10.1056/NEJMoa1508749>.
 
 </div>
 
@@ -467,9 +527,21 @@ Tomasello, Michael. 2014. *A Natural History of Human Thinking*. Harvard Univers
 
 </div>
 
+<div id="ref-uphoff2020" class="csl-entry">
+
+Uphoff, Eleonora, David Ekers, Lindsay Robertson, Sarah Dawson, Emily Sanger, Emily South, Zainab Samaan, David Richards, Nicholas Meader, and Rachel Churchill. 2020. “Behavioural Activation Therapy for Depression in Adults.” *Cochrane Database of Systematic Reviews*, no. 7: CD013305. <https://doi.org/10.1002/14651858.CD013305.pub2>.
+
+</div>
+
 <div id="ref-volkowKoobMcLellan2016" class="csl-entry">
 
 Volkow, Nora D., George F. Koob, and A. Thomas McLellan. 2016. “Neurobiologic Advances from the Brain Disease Model of Addiction.” *The New England Journal of Medicine* 374 (4): 363–71. <https://doi.org/10.1056/NEJMra1511480>.
+
+</div>
+
+<div id="ref-wang2023" class="csl-entry">
+
+Wang, Fan, Yu Gao, Zhen Han, Yue Yu, Zhiping Long, Xianchen Jiang, Yi Wu, et al. 2023. “A Systematic Review and Meta-Analysis of 90 Cohort Studies of Social Isolation, Loneliness and Mortality.” *Nature Human Behaviour* 7 (8): 1307–19. <https://doi.org/10.1038/s41562-023-01617-6>.
 
 </div>
 

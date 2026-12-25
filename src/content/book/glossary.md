@@ -17,6 +17,8 @@ This short glossary is designed for reading flow, not technical completeness. Th
 
 **Eat, use, share, fuse**: Four ways to connect. To eat is to break the other down and keep the parts that fit; to use is to let it stay whole; to share is to be held together by something in common; to fuse is to become one new thing.
 
+**Bond**: A meeting that keeps being repeated, in which two regularities spend part of their capacity on each other. A bond is itself a regularity, and something larger can stand on it. Eat, use, share, and fuse are its kinds.
+
 **Leftover capacity**: Interaction capability that remains after parts have committed what they need to one another. Leftover capacity is what lets a whole engage further wholes. When almost none remains, the regularity exists and mixes little.
 
 **Stability**: How a regularity responds when pushed. A stable regularity pulls itself back to its routine; a neutral one stays wherever it was nudged; an unstable one drifts further away. Stability is always relative to the environment: a stable regularity is a maximum, and a local maximum when a more stable state exists elsewhere.
@@ -49,7 +51,7 @@ This short glossary is designed for reading flow, not technical completeness. Th
 
 **Weavers**: People who use The Thread consciously — noticing regularities, what lower regularities feed them, where capacity is overcommitted, and how to strengthen, redesign, or release them with care for finite limits.
 
-**Being**: A regularity that lasts only while it is fed — a person, household, team, city, country, or firm. Chapter 7 uses beings as what a life can live for; Chapter 8 uses them as the units a good action moves.
+**Being**: A regularity that lasts only while it is fed — a person, household, team, city, country, or firm. Chapter 8 uses them as the units a good action moves.
 
 **Field (of beings)**: The set of beings one depends on and that depend on one. Chapter 8 begins by naming this field.
 

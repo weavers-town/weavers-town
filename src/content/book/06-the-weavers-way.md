@@ -27,11 +27,11 @@ There is no perpetual-motion week. A slogan, a round of funding, a new identity,
 
 Rumination, a feed that never stops, a meeting that only performs, leftover anger at the table — if they occupy the hour, everything else costs more. Feeding asks whether time and attention are still arriving where they need to.
 
-**Figure 18: The Weaver’s Way Practice**
+**Figure 19: The Weaver’s Way Practice**
 
 ![The Weaver’s Way Practice](/images/book/figure-weavers-way-practice.jpg)
 
-*Figure 18: Notice the stack, check feeding and capacity, strengthen what feeds life, redesign with a path.*
+*Figure 19: Notice the stack, check feeding and capacity, strengthen what feeds life, redesign with a path.*
 
 ## One Week on One Stack
 
@@ -55,19 +55,19 @@ Across the domains that follow, one level-rule holds. Lower regularities that fo
 
 ### Mental wellbeing
 
-Consider a person who has spent months trying to think a way out of fog — journals, lectures, better philosophies — while sleep remains short, the body remains idle, and every demanding hour is postponed until motivation arrives. The map may be sophisticated. The platform is thin. Two people can live through the same week and leave it in different weather; interpretation plays a part, and so does whether the body has been trained into regularities strong enough to carry a mind. Mental wellbeing begins below the mind, with a disciplined body.
+Consider a person who has spent months trying to think a way out of fog — journals, lectures, better philosophies — while sleep remains short, the body remains idle, and every demanding hour is postponed until motivation arrives. The map may be sophisticated. The platform is thin. Two people can live through the same week and leave it in different weather; interpretation plays a part, and so does whether the body has been trained into regularities strong enough to carry a mind. Part of mental wellbeing rests below the mind, on the body.
 
-It rests on sleep that happens on a schedule even when the phone is interesting; on movement hard enough to count; on food that is planned rather than only improvised; and on recovery that is protected. Exercise, maintained as a regularity, is controlled difficulty — stress to which the system can adapt — and it feeds mood, sleep, and the capacity to meet the next hard demand. Approaches that treat low mood through scheduled action make a parallel point: waiting to feel ready often deepens withdrawal, whereas small planned actions, including uncomfortable ones, rebuild engagement and reward. In Thread terms, the body is the lower stack on which patience, clarity, and the courage to revise a map all depend.
+It rests on sleep that happens on a schedule even when the phone is interesting; on movement hard enough to count; on food that is planned rather than only improvised; and on recovery that is protected. Exercise, maintained as a regularity, is controlled difficulty — stress to which the system can adapt — and it builds the capacity to meet the next hard demand. In trials, treatments that improved sleep also lifted mood (Scott et al. 2021), and exercise eased depression by a moderate amount (Clegg et al. 2026). Behavioural activation, a treatment for depression, starts from a parallel idea: waiting to feel ready deepens withdrawal, and small planned actions, including uncomfortable ones, rebuild engagement. In the short term it did about as well as cognitive behavioural therapy (Uphoff et al. 2020). In Thread terms, the body is the lower stack on which patience, clarity, and the courage to revise a map all depend.
 
 Work at lower levels is therefore apprenticeship rather than increased comfort. One shows up when the hour is dull and keeps the block when it is hard, so that difficulty can install the pattern. Later that pattern supports higher regularities — steadiness in conversation, focus at a desk, the capacity to face a costly map — because surplus has a source. Comfort-seeking often thins the stack: one more hour of avoidance, one soft exit from the training block. Progressive training and a fixed bedtime are the same principle in another form: difficulty chosen so that later hours of love, craft, and clear thought have fuel. If worth is tied only to the mirror or the scale, a map of vanity is built while sleep still starves.
 
-If the mind is loud, the first question is what the body has been denied. If a clinic, a doctor, or a standing hour of care is available, use it. Those are regularities someone else has already stacked. The Thread sits beside that care; it does not replace it. One physical regularity installed with necessary friction — earlier lights-out, a walk that continues in bad weather, brief non-negotiable strength work — and held until it becomes infrastructure will do more for the map than another round of pure thought without a base. Identify the weakest regularity, change one structure, and hold it through the weeks when the new regularity is still fragile. Higher meaning rides on what that difficulty purchases.
+If the mind is loud, the first question is what the body has been denied. If a clinic, a doctor, or a standing hour of care is available, use it. Those are regularities someone else has already stacked. The Thread sits beside that care; it does not replace it. One physical regularity installed with necessary friction — earlier lights-out, a walk that continues in bad weather, brief non-negotiable strength work — and held until it becomes infrastructure gives the map something to stand on. Exercise and talking therapy eased depression by about the same amount (Clegg et al. 2026), so the body and the mind are two ways into the same stack. Identify the weakest regularity, change one structure, and hold it through the weeks when the new regularity is still fragile. Higher meaning rides on what that difficulty purchases.
 
 ### A decent life
 
 At midnight a person may scroll other people’s careers and feel poor in a warm room, with a functioning body and food for the week. What is missing is often a map that scores only absence, while the regularities already carrying the day go unnamed. A decent life becomes easier to inhabit when the supporting stack is visible, and that visibility changes the scale of comparison once basic security is real.
 
-Day and night still organise the planet. Language and law still coordinate strangers. Sleep, work, and at least one person who answers still hold more than a feed of other people’s highlights admits. Once basic security is in place, relative rank often weighs more on mood than a small absolute gain; comparison therefore spends capacity that could feed a lower regularity. Feeding sleep, a walk, or a meal without a screen costs less than another hour of status theatre. Ambition remains legitimate when it stands on something. Naming five regularities that held the week without deliberate arrangement, and marking which are only consumed and which are still fed, is a clear reading of where strength already exists. Then plant one feed: protect a loop that still holds, or give a consumed loop a seed this week. The question worth asking is what would make the life more robust, not only more impressive on paper.
+Day and night still organise the planet. Language and law still coordinate strangers. Sleep, work, and at least one person who answers still hold more than a feed of other people’s highlights admits. What a person has matters, and so does where they stand beside others (FitzRoy and Nolan 2021). Comparison spends capacity that could feed a lower regularity. Feeding sleep, a walk, or a meal without a screen costs less than another hour of status theatre. Ambition remains legitimate when it stands on something. Naming five regularities that held the week without deliberate arrangement, and marking which are only consumed and which are still fed, is a clear reading of where strength already exists. Then plant one feed: protect a loop that still holds, or give a consumed loop a seed this week. The question worth asking is what would make the life more robust, not only more impressive on paper.
 
 ### Close bonds
 
@@ -103,21 +103,21 @@ When agency is low, the first job is often capacity and exit options — a surpl
 
 ### Starting something that does not exist yet
 
-“New career,” “we are getting healthy,” “I will trade seriously” — the name is often early while the regularities remain hope. A word may lead; the stack must follow. Habits harden through context-stable repetition, often over months rather than a weekend of intensity.
+“New career,” “we are getting healthy,” “I will trade seriously” — the name is often early while the regularities remain hope. A word may lead; the stack must follow. Habits harden through repetition in a stable setting, and it often takes months (Singh et al. 2024).
 
 Lower work is the seed: time, place, and action several times this week, protected while still awkward. When the new stack must replace income or identity, both should run until the new one crosses a threshold that can be trusted. Difficulty is the early phase when nothing feels natural. Thrall is branding before process, all-in identity before the hill answers, and scaling the story while the seed is still soft. The build can be named in one sentence and the underside in five; the seed protected until it is a regularity; widening deferred until then. Skill, reputation, partnership, and livelihood stand on that beginning.
 
 ### People who share the work
 
-A clearer private map and a free evening still leave a human fact: isolation is costly for body and mind. People are built for shared regularities. Talk is cheap when classifications match. Belonging is a stack fed by showing up. Connection is infrastructure.
+A clearer private map and a free evening still leave a human fact: isolation is costly. Across ninety studies, isolated people were more likely to die early (Wang et al. 2023). People are built for shared regularities. Talk is cheap when classifications match. Belonging is a stack fed by showing up. Connection is infrastructure.
 
-Lower work is a weekly hour with others who do something together — train, build, eat, practice — rather than only discuss. Reciprocity and repair matter. When bandwidth is tight, one or two high-value bonds outweigh many thin ties. Difficulty may be leaving the house when withdrawal is easier. Thrall is cultic belonging that forbids exit or outdoor truth, or a crowd of weak ties that never becomes a regularity of care. A seed of real presence should be preferred to endless weak connection. Capacity freed by a better private map is well spent on company that practices. Shared life, held without thrall, supports every higher project attempted alone.
+Lower work is a weekly hour with others who do something together — train, build, eat, practice — rather than only discuss. Reciprocity and repair matter. Close bonds and looser ties both count. In two Finnish studies, people with few close ties and many looser ones had about the same risk of dying early as people with plenty of both (Kauppi et al. 2017). Difficulty may be leaving the house when withdrawal is easier. Thrall is cultic belonging that forbids exit or outdoor truth, or a crowd of contacts in which nobody shows up for anyone. The seed is real presence, at a set time, with people who come back. Capacity freed by a better private map is well spent on company that practices. Shared life, held without thrall, supports every higher project attempted alone.
 
 ------------------------------------------------------------------------
 
 Across these domains the move remains constant. Choose one stack in the present week. Read under, up, and feeding. Protect capacity. Move with a path. Train the lower regularities — with the difficulty they require — so that higher ones have a place to stand. That is the Weaver’s Way: The Thread put to use on the life one already has and on the life one is still building.
 
-The next chapter takes that practice to the largest personal scale: what the meaning of a life is, what we should live for, and what to do when those questions become forced.
+The next chapter follows one family of bakers to ask where need comes from, and what a life means.
 
 ## Key Takeaways
 
@@ -127,6 +127,6 @@ The next chapter takes that practice to the largest personal scale: what the mea
 - Lower work is structure and training, often with necessary difficulty; ease follows when the pattern holds.
 - Practice is one stack at a time. One week on sleep, a meal, or a Sunday hour teaches the hand the method.
 - When the public map will not move, fortify a local stack and share the lower regularities that still can be shared; grow a path before burning the only remaining structure.
-- Mental wellbeing rests on a disciplined body and on maps that can meet the world.
+- Mental wellbeing rests partly on the body, and on maps that can meet the world.
 - The level-rule travels across domains: feed lower regularities; hold maps lightly; treat preferred stories as maps rather than as foundations.
-- How the same practice answers *what is the meaning of life* and *what should we live for* is the work of the next chapter.
+- Where need comes from, and what a life means, is the subject of the next chapter.

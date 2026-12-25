@@ -22,4 +22,4 @@ What a regularity can connect with is its *interaction capability*. It is a pote
 
 *Feeding* is what a regularity takes in from outside to compensate for instability and keep its routine going. Some regularities, like a proton or a water molecule, hold their shape by themselves. Others, from a flame or a living cell to a habit, a family, or a belief, hold only while food arrives.
 
-What is taken in is *food*. Food is a regularity that something else can break down and fit into its own structure. Stable regularities build the supply: they last, so they gather into a pool, and then something larger can form and feed on it. Food from lower down is usually more plentiful and harder to gather. Food from higher up is easier to use and scarcer.
+What is taken in is *food*. Food is a regularity that something else can break down and fit into its own structure. Stable regularities build the supply: they last, so they gather into a pool, and then something larger can form and feed on it. Food with few steps behind it is usually more plentiful and harder to gather. Food with many steps behind it is easier to use and scarcer.
