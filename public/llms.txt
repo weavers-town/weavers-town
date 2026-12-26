@@ -54,7 +54,7 @@ Read the book in order:
 4. Shared World-Models: https://weavers.town/book/04-shared-world-models/
 5. The Thread: https://weavers.town/book/05-the-thread/
 6. The Weaver's Way: https://weavers.town/book/06-the-weavers-way/
-7. A Life Worth Living: https://weavers.town/book/07-a-life-worth-living/
+7. What a Life Means: https://weavers.town/book/07-what-a-life-means/
 - Conclusion: The Work Continues: https://weavers.town/book/conclusion/
 - Glossary of Core Terms: https://weavers.town/book/glossary/
 

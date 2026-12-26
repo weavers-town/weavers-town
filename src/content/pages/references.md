@@ -149,12 +149,6 @@ Epstein, Brian. 2015. *The Ant Trap: Rebuilding the Foundations of the Social Sc
 
 </div>
 
-<div id="ref-fenge2017" class="csl-entry">
-
-Fenge, Robert, and Beatrice Scheubel. 2017. “Pensions and Fertility: Back to the Roots.” *Journal of Population Economics* 30. <https://doi.org/10.1007/s00148-016-0608-x>.
-
-</div>
-
 <div id="ref-feynman1965" class="csl-entry">
 
 Feynman, Richard. 1965. *The Character of Physical Law*. MIT Press.
@@ -341,12 +335,6 @@ O’Regan, J. Kevin, and Alva Noe. 2001. “A Sensorimotor Account of Vision and
 
 </div>
 
-<div id="ref-oishi2014" class="csl-entry">
-
-Oishi, Shigehiro, and Ed Diener. 2014. “Residents of Poor Nations Have a Greater Sense of Meaning in Life Than Residents of Wealthy Nations.” *Psychological Science* 25. <https://doi.org/10.1177/0956797613507286>.
-
-</div>
-
 <div id="ref-ostrom1990" class="csl-entry">
 
 Ostrom, Elinor. 1990. *Governing the Commons: The Evolution of Institutions for Collective Action*. Cambridge University Press.
@@ -482,12 +470,6 @@ Singh, Ben, Andrew Murphy, Carol Maher, and Ashleigh E. Smith. 2024. “Time to 
 <div id="ref-spinoza1677" class="csl-entry">
 
 Spinoza, Baruch. 1677. *Ethics*.
-
-</div>
-
-<div id="ref-stein2016" class="csl-entry">
-
-Stein, Michelle M., Cara L. Hrusch, Justyna Gozdz, et al. 2016. “Innate Immunity and Asthma Risk in Amish and Hutterite Farm Children.” *New England Journal of Medicine* 375 (5): 411–21. <https://doi.org/10.1056/NEJMoa1508749>.
 
 </div>
 

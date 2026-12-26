@@ -117,7 +117,7 @@ Lower work is a weekly hour with others who do something together — train, bui
 
 Across these domains the move remains constant. Choose one stack in the present week. Read under, up, and feeding. Protect capacity. Move with a path. Train the lower regularities — with the difficulty they require — so that higher ones have a place to stand. That is the Weaver’s Way: The Thread put to use on the life one already has and on the life one is still building.
 
-The next chapter follows one family of bakers to ask where need comes from, and what a life means.
+The next chapter follows one family of bakers to ask what one person can make possible, and what a life means.
 
 ## Key Takeaways
 
@@ -129,4 +129,4 @@ The next chapter follows one family of bakers to ask where need comes from, and 
 - When the public map will not move, fortify a local stack and share the lower regularities that still can be shared; grow a path before burning the only remaining structure.
 - Mental wellbeing rests partly on the body, and on maps that can meet the world.
 - The level-rule travels across domains: feed lower regularities; hold maps lightly; treat preferred stories as maps rather than as foundations.
-- Where need comes from, and what a life means, is the subject of the next chapter.
+- What one person can make possible, and what a life means, is the subject of the next chapter.
