@@ -41,7 +41,7 @@ This is why a regularity returns. Disturbances never stop, so an unstable thing 
 
 ## Food
 
-A flame feeds on wood, and a family feeds on time and care. What do these have in common? What makes something food?
+A flame feeds on wood, and a family feeds on time and care. These are very different things to be called by one word, so the word needs a closer look.
 
 Food is a regularity too. Wood is one, and so is sugar. They become food when something else can take them in, break them down, and fit the parts into its own structure.
 
@@ -57,7 +57,7 @@ Food also has to be there in quantity, and this is where stable regularities mat
 
 Something similar happened on Earth. Tiny living things fed on sunlight, died, sank, and were buried. Over a very long time they turned into oil, and now our machines feed on that.
 
-When one thing stands on another, this book calls the one underneath *lower*. Lower means what holds a thing up now. An engine runs only while oil arrives, so oil is lower than the running engine. Oil stands on its molecules, on the bonds inside them, and on surroundings that leave it in peace. Take these away and the oil is gone.
+Stars stand on hydrogen, and engines stand on oil. When one thing stands on another in this way, this book calls the one underneath *lower*. Lower means what holds a thing up now. An engine runs only while oil arrives, so oil is lower than the running engine. Oil stands on its molecules, on the bonds inside them, and on surroundings that leave it in peace. Take these away and the oil is gone.
 
 How a thing came to be is another question. The oil came from living things, and they lived on sunlight. Sunlight was lower for them while they lived. It is not lower for the oil, which lasts without it. For the oil, sunlight and living things are steps *behind* it.
 
@@ -73,7 +73,7 @@ A company faces the same choice. Money is easy to use, and a great deal stands u
 
 ## How Feeding Keeps Things Stable
 
-What happens to a thing when its food begins to run short? From outside, for a long time, nothing at all. To see why, stability and feeding have to be put together. Some bowls keep their shape by themselves. A proton rests in a bowl like that, and so does a water molecule. Other bowls have sides that must be held up. A flame, a living cell, a habit, a family, and a belief all rest in bowls of this second kind, and feeding is what holds up the sides.
+When food begins to run short, nothing can be seen from outside for a long time. To understand why, stability and feeding have to be put together. Some bowls keep their shape by themselves. A proton rests in a bowl like that, and so does a water molecule. Other bowls have sides that must be held up. A flame, a living cell, a habit, a family, and a belief all rest in bowls of this second kind, and feeding is what holds up the sides.
 
 When feeding falls, the sides sink slowly. For a while the ball lies where it always lay, and from outside nothing looks different. The change shows in the recovery: each push takes longer to undo. When the surface has become flat, an ordinary push is enough to end it.
 
@@ -87,7 +87,7 @@ Feeding can fail in two ways. The food can stop arriving, or it can arrive and n
 
 ## Hills and Higher Hills
 
-The bowl shows why a thing stays where it is. A second question needs another drawing: what does it take to leave a stable place for a better one?
+So far everything has been about staying. But a place can be stable and no longer good enough. The bowl shows why a thing stays where it is. A second question needs another drawing: what does it take to leave a stable place for a better one?
 
 For that, turn the picture upside down. In the bowl, height stands for energy, which is how scientists usually draw it, and the stable place is the lowest. From here on, height stands for stability, so the stable place is the highest. The ball in the bowl becomes a person on a hilltop. Both drawings say the same thing: every step away leads somewhere less stable.
 
@@ -125,7 +125,7 @@ A crossing can also fail. The other peak may turn out lower than it looked, or t
 
 ## Eat, Use, Share, Fuse
 
-A thing can become more than it is by climbing to a better place. It can also do it by joining with something else. What can happen when two things meet?
+Climbing is one way to become more. The other is to join with something else, and that begins with a meeting.
 
 Meetings happen all the time, and most leave no trace. The ones that help a regularity hold tend to be repeated, so they last. They take four forms.
 
@@ -157,15 +157,15 @@ Some connections stay hidden because we cannot meet them directly. Radio waves c
 
 ## The Picture
 
-So things hold, they are fed, and they meet. How does something larger come out of that?
+Things hold, they are fed, and they meet. That is enough for something larger to come out of them. The four pillars can now be put together in one picture.
 
-Now the four pillars can be put together in one picture. Leave aside for a moment what things are made of, and imagine parts.
+Leave aside for a moment what things are made of, and imagine parts.
 
 Each part can take hold of others, and it can hold only so many at a time. When a few of them spend this capacity on one another, something new can appear. The parts are still there. They have become the inside of a thing that acts as one.
 
 The new thing has hands of its own. How many depends on its inside. What it can still do for others, after its parts have done what they need for each other, is its **leftover capacity**. If almost nothing is left, it holds firmly and joins little. A proton is like that. If a good deal is left, it can join with others and become part of something larger still. It also has more places where it can be pulled apart.
 
-There are two ways to last. A proton lasts by being closed: it needs nothing and gives almost nothing. Life lasts by being renewed: its parts are replaced, the pattern goes on, and it has to be fed. The more closed a thing is, the less it needs, and the less it can take part in. What is open can grow, learn, and give, and feeding is the price of that.
+So holding firmly and joining with others pull in different directions. There are two ways to last. A proton lasts by being closed: it needs nothing and gives almost nothing. Life lasts by being renewed: its parts are replaced, the pattern goes on, and it has to be fed. The more closed a thing is, the less it needs, and the less it can take part in. What is open can grow, learn, and give, and feeding is the price of that.
 
 **Figure 11: How Parts Become a Whole**
 
@@ -177,7 +177,7 @@ That is the whole model. Parts spend what they have on each other, something new
 
 ## A Glass of Water
 
-It is easy to draw a picture. Is the world really like this? A glass of water is enough to find out.
+A picture is easy to draw. Whether the world is like this has to be looked at, and a glass of water is enough.
 
 Ada comes home on a hot day and drinks a glass of water. She is thinking about the evening. Friends are coming to eat.
 
@@ -185,11 +185,11 @@ We can follow the water down, to the lowest floor that anyone has been able to d
 
 ### Protons
 
-The water came out of the tap a minute ago. How old is it?
+The water came out of the tap a minute ago. Some of it is almost as old as the universe.
 
-In every drop there is hydrogen, and at the centre of each hydrogen atom there is a proton. The protons in Ada’s glass formed when the universe was less than a second old. They are older than the sun and older than any star. How can anything so small last for so long?
+In every drop there is hydrogen, and at the centre of each hydrogen atom there is a proton. The protons in Ada’s glass formed when the universe was less than a second old. They are older than the sun and older than any star.
 
-A proton is made of three smaller particles called quarks. Nobody has ever seen a quark alone, so nobody can say how long one would last by itself. But we know how long different groups of them last.
+To see how anything so small can last for so long, we have to look inside. A proton is made of three smaller particles called quarks. Nobody has ever seen a quark alone, so nobody can say how long one would last by itself. But we know how long different groups of them last.
 
 The very same three quarks can also meet in another arrangement, called a delta. It is gone in less than a hundredth of a billionth of a trillionth of a second. Change one of the three for another common kind, and there is a neutron. Left alone, it lasts about fifteen minutes on average (Navas et al. 2024).
 
@@ -205,19 +205,17 @@ So the parts are nearly the same, and the arrangement makes the difference. In a
 
 ### The Ones That Never Met
 
-If protons last, and can join, why is not everything joined by now?
-
-There was very little time. For the first few minutes the universe was hot enough and crowded enough for protons and neutrons to fuse. After about twenty minutes it had spread out and cooled too far, and it was over. About a quarter of the matter had become helium. Nearly all of the rest was still single protons.
+Protons last, and they can join. One might expect everything to be joined by now. It is not, and the first reason is that there was very little time. For the first few minutes the universe was hot enough and crowded enough for protons and neutrons to fuse. After about twenty minutes it had spread out and cooled too far, and it was over. About a quarter of the matter had become helium. Nearly all of the rest was still single protons.
 
 The next step took much longer. There were electrons everywhere, but it was so hot that none of them could stay with a proton. That lasted for about 380,000 years. Then it was cool enough, and almost every proton caught an electron. For the first time there were atoms.
 
 For most of them it did not last. When the first stars began to shine, their light knocked the electrons off again. Today most of the protons in the universe drift between the galaxies without an electron, in a space so empty that they hardly ever meet anything (McQuinn 2016). Less than a tenth of ordinary matter is in stars, and far less is in anything like water.
 
-Those protons hold as well as any others. They may outlast every star. And they are part of nothing larger. **To hold makes it possible to join. It does not make it happen. There has to be a meeting as well.** The ones in Ada’s glass are the lucky ones.
+Those lonely protons hold as well as any others. They may outlast every star. And they are part of nothing larger. **To hold makes it possible to join. It does not make it happen. There has to be a meeting as well.** The ones in Ada’s glass are the lucky ones.
 
 ### Atoms
 
-What can a proton with an electron do that a proton alone cannot? It can take hold of others.
+With an electron, a proton can do what it cannot do alone. It can take hold of other atoms.
 
 Hydrogen is the simplest atom. Heavier atoms have more of both, and neutrons besides. Electrons can settle around the centre only in certain ways, and each way leaves the atom with a certain number of free hands.
 
@@ -235,7 +233,7 @@ Oxygen has two free hands, and hydrogen has one. So one oxygen atom takes hold o
 
 Hydrogen burns, and oxygen makes things burn. Water puts fires out. It flows, it dissolves salt and sugar, and it floats when it freezes. None of this can be found in the atoms when they are apart. The physicist Philip Anderson made this point about every floor. Even if we knew all the laws of the smallest things, we could not work out the larger ones from them. Each floor has laws of its own, which have to be discovered there (Anderson 1972).
 
-Still, a glass of water is not alive. What has to be added?
+Still, water is not alive.
 
 ### Cells
 
@@ -243,21 +241,17 @@ Ada swallows. In a short time the water is in her blood, and then it is inside h
 
 Here something changes. A water molecule needs nothing in order to go on being one. A cell is different. It has a thin wall, and behind the wall a thousand kinds of chemistry are going on at once. It keeps taking things in, using them to repair itself, and sending out what is left. If that stops, the molecules are all still there, and the cell is dead. The physicist Erwin Schrödinger described life in this way, as an order that holds only as long as it keeps exchanging something with what is around it (Schrödinger 1944).
 
-A cell can also do what no molecule can. It can recognise what it meets. It does this with proteins, which are long chains that fold into exact shapes. A shape can fit one thing and let everything else go by, as a lock fits a key. In Ada’s lungs there is a protein that catches oxygen. In her legs the same protein lets it go. It has to hold well enough to carry the oxygen, and loosely enough to give it up. There are only about twenty kinds of links in these chains. From them come shapes for catching, cutting, carrying, warning, and building, much as all the books in a library come from a few letters.
+A cell can also do what a glass of water cannot. It can recognise what it meets. It does this with proteins, which are long chains that fold into exact shapes. A shape can fit one thing and let everything else go by, as a lock fits a key. In Ada’s lungs there is a protein that catches oxygen. In her legs the same protein lets it go. It has to hold well enough to carry the oxygen, and loosely enough to give it up. There are only about twenty kinds of links in these chains. From them come shapes for catching, cutting, carrying, warning, and building, much as all the books in a library come from a few letters.
 
 The biologist Paul Nurse calls the cell the atom of biology, the smallest thing that is fully alive (Nurse 2021). Others have looked closely at how a living thing keeps producing the very parts that keep it going (Maturana and Varela 1980; Montevil and Mossio 2015).
 
 ### A Body
 
-How can trillions of small lives become one Ada?
-
-She has some thirty trillion cells of her own, and none of them knows about the dinner.
-
-They have divided the work. Some of them bring air and blood together in the lungs. Others squeeze, all at the same moment, about once a second, and the blood goes round. Others watch for strangers. A single cell in a pond has to do everything for itself. A cell in Ada’s heart does one thing for its whole life, and the rest is brought to it.
+Ada has some thirty trillion cells of her own, and none of them knows about the dinner. They are one Ada because they have divided the work. Some of them bring air and blood together in the lungs. Others squeeze, all at the same moment, about once a second, and the blood goes round. Others watch for strangers. A single cell in a pond has to do everything for itself. A cell in Ada’s heart does one thing for its whole life, and the rest is brought to it.
 
 While all of this holds, there is a body. It can climb the stairs with two bags, and it was thirsty a minute ago. It holds only while the water, the food, the air, and the sleep keep coming.
 
-But who is it that was thirsty? No cell was.
+No single cell was thirsty, though. Ada was.
 
 ### A Mind
 
@@ -269,7 +263,7 @@ It rests on everything below. With no water for a day, she would find it hard to
 
 ### A Table
 
-Is Ada the top floor?
+Ada is not the top floor either.
 
 At eight o’clock there are six of them, and there is bread, because one of the guests has thought of it.
 
@@ -281,7 +275,7 @@ A whole culture is made in this way, with many more tables. It lives on people�
 
 So there is one glass of water, and there are many floors. On each of them parts hold each other, and something appears that they could not be alone. It becomes a part in its turn.
 
-Do the floors all matter in the same way? Could any of them be taken away?
+It would be easy to think that all the floors need each other equally.
 
 **Figure 14: The Floors**
 
@@ -289,7 +283,7 @@ Do the floors all matter in the same way? Could any of them be taken away?
 
 *Figure 14: Each floor rests on the one below it and can do something the lower floor could not.*
 
-The floors are not equal in one respect. If the table stopped meeting, there would still be six people. If the people were gone, there would be no table. The water would go on without Ada, and Ada would not go on without the water. **Lower things hold up higher ones.** Higher things do not hold up lower ones in the same way.
+They do not. If the table stopped meeting, there would still be six people. If the people were gone, there would be no table. The water would go on without Ada, and Ada would not go on without the water. **Lower things hold up higher ones.** Higher things do not hold up lower ones in the same way.
 
 **Figure 15: When a Lower Floor Fails**
 
@@ -303,9 +297,7 @@ The upper floors are not helpless. They can shape what happens below, as Ada’s
 
 ## The Tree of Answers
 
-If each floor grew out of the one below it, did it all have to happen? It can look like that from the top. Seen from below, it is quite different.
-
-Everything in this chapter can now be put into one picture.
+From the top, it can look as if all of this had to happen, because each floor leads so neatly to the next. Seen from the bottom, it is quite different. One last picture shows it from there.
 
 At the bottom are protons. Early in the universe, particles met in countless ways, and very few arrangements held. The proton was one of them: a stable answer to “how to be”. It lasted, it gathered in large numbers, and it was there when the next meetings took place.
 

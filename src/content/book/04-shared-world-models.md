@@ -19,27 +19,23 @@ All three can cook. Two of them share a map, and the third has another one.
 
 ## When Maps Match
 
-How can two people share a map, when neither of them can see the other one’s?
-
-Chapter 3 followed how one person builds a map from what she has met. It stays private. Nobody else can look into it. We find out how far another person’s map agrees with ours when we try to do something together.
+Chapter 3 followed how one person builds a map from what she has met. It stays private. Nobody can look into someone else’s map. We find out how far another person’s map agrees with ours when we try to do something together.
 
 When the maps match, talk is cheap. One word is enough, or a look. When they do not, the same words become expensive. Paul says “soon” and means four minutes. In the kitchen that Felix comes from, it meant “when you have finished that”. Both are careful and both are sincere, and the fish is overcooked.
 
-It is the same at home and at work. “I’m fine.” “We need to talk about money.” “He was rude to me.” People are often sure that they disagree, when they are using one word for two things that they have met in two different places.
-
 After three months Felix leans to the left without looking round. No one has given him a lesson. He has met the same things that the others have met, often enough, and in the same room.
+
+It is the same outside the kitchen. “I’m fine.” “We need to talk about money.” “He was rude to me.” People are often sure that they disagree, when they are using one word for two things that they have met in two different places.
 
 ## Between People
 
-So where is this shared map? Is it in Ines, or in Paul?
-
-There is a great deal that Ines and Paul know together and that neither of them knows alone. It is in the way the shelves are arranged. It is on a card by the oven, with fat on it, in the handwriting of someone who left long ago. It is in the order in which things are done on a Friday. When Paul is ill, much of what he knows is still in the kitchen.
+What Felix learned in those three months was not in any one person. There is a great deal that Ines and Paul know together and that neither of them knows alone. It is in the way the shelves are arranged. It is on a card by the oven, with fat on it, in the handwriting of someone who left long ago. It is in the order in which things are done on a Friday. When Paul is ill, much of what he knows is still in the kitchen.
 
 All of culture works like this. No single mind could hold what a town knows. So it is kept between people, in language, songs, laws, tools, recipes, and customs. A child who is born there does not have to begin at the beginning. Most of the map that she will use in her life is given to her, long before she could ask who drew it. When enough people have grown up with the same one, each of them can guess what the others will do, and trust becomes possible between people who have never met (Berger and Luckmann 1966; Giddens 1984).
 
 ## The Recipe
 
-All of this works as long as everybody is in the same room. What if they are not?
+Felix could learn it because he was in the room. Most people who have to share a map are never in the same room.
 
 The restaurant does well, and the owner opens a second one in another city. The fish stew is what people come for, so the stew has to be the same.
 
@@ -53,11 +49,9 @@ It is the lived thing that comes first, and the definition points to it. But the
 
 ## What Makes a Map Travel
 
-Why do some maps travel, and others stay where they were made? Ines had to fail twice to find out.
+The recipe that made the journey was Ines’s third. The first had nine pages, and it was exact, and nobody she gave it to read it to the end. The second was four lines, and everyone who tried it made a different stew. The third is one page. It hangs beside the stove in both kitchens.
 
-Her first version of the recipe had nine pages, and it was exact. Nobody in the second kitchen read it to the end. Her second version was four lines, and everyone made a different stew. The third is one page, and it hangs beside the stove.
-
-Three things decide how far a shared map gets.
+What she learned about recipes is true of every shared map. Three things decide how far a shared map gets.
 
 **It has to be small enough.** People have to be able to remember it and to teach it to their children. A map that only an expert can hold will stay with the experts.
 
@@ -71,7 +65,7 @@ The third point also explains something that annoys clever people. Someone draws
 
 ## When the Shouting Stopped
 
-Suppose that a better map is there, and that everyone agrees to use it. What could go wrong?
+Sometimes the better map does win, and everyone agrees to use it. Something can still be lost.
 
 One spring the owner puts screens in the kitchen. Until then, orders were shouted from the door, and the cooks shouted back. Now they appear without a sound, in the right order, with the time beside them. There are fewer mistakes. It is a better map, and nobody disputes it.
 
@@ -85,7 +79,7 @@ An old map usually holds up more than what is written on it. A young person who 
 
 ## Things We Hold Up Together
 
-So far, all the maps in this chapter have been maps of something: a kitchen, a stew, an evening’s orders. Can people share a map of something that is not there?
+So far, the maps in this chapter have been maps of something that is there: a kitchen, a stew, an evening’s orders. The strangest maps we share are of things that would not be there without us.
 
 At the end of the evening the last guest puts a piece of paper on the table and leaves. Ines puts it in the drawer. Tomorrow a man will give her a box of fish for it.
 

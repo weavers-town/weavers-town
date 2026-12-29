@@ -19,23 +19,21 @@ She does not know what a star is. She does not know that the river is fed by rai
 
 ## What the Body Learned First
 
-Was she the first to learn from something that keeps returning? In a way, everyone before her had done it, without knowing.
+She was not the first to learn from something that keeps returning. Long before her there was one regularity that nobody had to sit awake for. The sun came up, and it went down. People worked and hunted by its light, and slept when it was gone, and so did the animals they came from. After a very long time it was no longer only outside them. Sleep began to come by itself in the evening. The body had taken the day inside.
 
-There was one regularity that nobody had to discover. The sun came up, and it went down. People worked and hunted by its light, and slept when it was gone, and so did the animals they came from. After a very long time it was no longer only outside them. Sleep began to come by itself in the evening. The body had taken the day inside.
+How deep it went can be seen when people try to live without it. Today a switch can make a room bright at midnight. A nurse can work all night and sleep while the children are at school. It is possible, and it has a price. She is tired in a way that more hours of sleep do not quite repair. The switch changed the room. It did not change the animal that learned to live with the sun.
 
-Today a switch can make a room bright at midnight. A nurse can work all night and sleep while the children are at school. It is possible, and it has a price. She is tired in a way that more hours of sleep do not quite repair. The switch changed the room. It did not change the animal that learned to live with the sun.
-
-That is how deep a regularity can go. It can become part of what learns it.
+So a regularity can become part of what learns it.
 
 ## From a Day to a Year
 
-If the body can learn the day by itself, why does the village need an old woman who watches the sky?
+The body learned the day by itself. The river is another matter, because it rises only once a year.
 
-A day is short. A child has met a thousand of them before she can count. The seasons are slower. There is a first cold and a first green, a time of rain and a time when there is little to eat. They return as surely as the morning does. But a person meets them perhaps sixty times in a life, and by the time she knows them well she is old.
+A day is short. A child has met a thousand of them before she can count. The seasons are as slow as the river. There is a first cold and a first green, a time of rain and a time when there is little to eat. They return as surely as the morning does. But a person meets them perhaps sixty times in a life, and by the time she knows them well she is old.
 
 This is why the old woman matters to the village. She has seen more summers than the others, and she remembers them. As long as she is there, the village knows when the river will come.
 
-And then one winter she dies. Who will wake the village now?
+And then one winter she dies.
 
 ## How to Keep What Someone Has Seen
 
@@ -59,23 +57,23 @@ It costs something. A night without sleep, food for everyone, a day of work. Eac
 
 ## The Same Thing, Everywhere
 
-Is this only about one star and one river? Once it is clear what to look for, the same thing turns up everywhere.
+One star and one river are a small example. The same can be done with everything that returns too slowly for one person to learn.
 
 With enough such feasts, there is a year. The rains, the planting, the flood, the harvest, and the dark weeks each have their day, and between them people can plan. Somebody gives the months names. Somebody writes them down. In Mesopotamia and Egypt, in the Andes, and in East Asia, people put enormous work into tying the days to the sky (Aveni 2002; Krupp 1997). Naming the seasons did not make them. It made them usable for those who had not lived long enough to learn them alone.
 
-Social life was built in the same way. A wedding is done as weddings are done. A child becomes an adult on a certain day and in front of everybody. The dead are washed and carried in an order that no one has to work out while they are crying.
+It is not only the sky that people keep in this way. A wedding is done as weddings are done. A child becomes an adult on a certain day and in front of everybody. The dead are washed and carried in an order that no one has to work out while they are crying.
 
 We live among these things too. A bell rings, and four hundred children who have never discussed it sit down. A light turns red, and strangers stop for each other. A family eats together on Sundays. None of them has to decide the day from the beginning, and so they have strength left for something else.
 
-It often goes in four steps. Something is noticed. It is given a sense, as a story or a rule. It is made into something that people do together. And it is handed on to children, who grow up with it as if it had always been there.
+A flood, a wedding, and a school bell seem to have little in common. But they often came about in the same four steps. Something is noticed. It is given a sense, as a story or a rule. It is made into something that people do together. And it is handed on to children, who grow up with it as if it had always been there.
 
 ## Why Religions Last
 
-Most customs are forgotten after some time. A few have lasted for thousands of years. What do those few have?
+Most customs are forgotten after some time. Of those that have lasted for thousands of years, most belong to a religion. The village on the river helps to see why.
 
-The village feast had a star, a hill, a song, a story, and a day on which everybody was expected. It had, in a small form, nearly everything that a religion has.
+Its feast had a star, a hill, a song, a story, and a day on which everybody was expected. It had, in a small form, nearly everything that a religion has.
 
-There are several accounts of where religion comes from. Some start from the way the mind works, and from how readily it finds someone behind what happens (Boyer 2001). This book looks at another side of it, which is what religion holds up. Birth, marriage, and death are marked in the same way from one generation to the next. A week has a shape. A story is told again when the year turns. Whatever else it is, it is one of the strongest ways that people have found of keeping regularities going.
+Where religion comes from is another question, and there are several accounts of it. Some start from the way the mind works, and from how readily it finds someone behind what happens (Boyer 2001). This book looks at another side of it, which is what religion holds up. Birth, marriage, and death are marked in the same way from one generation to the next. A week has a shape. A story is told again when the year turns. Whatever else it is, it is one of the strongest ways that people have found of keeping regularities going.
 
 This helps to explain something that puzzles many families. A grandson no longer believes, and he still comes home for the feast. He is not pretending. He stands in the kitchen with his aunts and peels potatoes, and he hears the story again, and he knows what to say to the cousin whose father has died. The belief has thinned, and the feast is still holding him. The philosopher John Vervaeke describes this from the inside. People need practices that connect them to one another and to the world, and they feel it when the practices are gone.
 

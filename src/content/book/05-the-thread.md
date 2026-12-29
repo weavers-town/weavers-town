@@ -47,9 +47,7 @@ Then there is the third question. Since the spring, two of them have had their p
 
 ### The Body Below
 
-Why does Zana leave the table early? The phone is only half of the answer.
-
-He has taken on a large job, and he sleeps five hours a night. He thinks of it as something between him and his pillow.
+The phone is only half of the reason why Zana leaves the table early. He has taken on a large job, and he sleeps five hours a night. He thinks of it as something between him and his pillow.
 
 On Tuesday he shouts at his apprentice over a mistake that he made himself. On Wednesday he forgets a measurement that he has never forgotten before. On Sunday he looks at his phone because he is too tired to listen. Sleep turns out to be under all of it, his patience, his judgment, and his daughter’s hour at the table.
 
@@ -57,7 +55,7 @@ He says that he will rest when the job is done. That is a name with nothing arri
 
 ### The Pay and the Work
 
-And why the large job? At the end of the month a number appears on his account. It seems to be the most solid thing in his life.
+He took the large job for the pay. At the end of the month a number appears on his account. It seems to be the most solid thing in his life.
 
 Under the number there are banks and laws he has never seen, and millions of strangers who treat the same number as worth the same tomorrow. Under it there is also the firm. The firm is people who hand work to each other, tools that are where they belong, and a bookkeeper who notices mistakes. As long as this holds, Zana can buy bread from someone who does not know him and does not need to trust him.
 
@@ -65,15 +63,13 @@ The firm had “Quality and Respect” painted on its vans this year. In the sam
 
 ### The Skill
 
-If the firm is not as solid as it looks, what does Zana himself stand on?
-
-He is good at his work, and he does not think of it as talent. Once a year he goes back to a few houses he has worked on, and he looks for cracks. It is an unpleasant afternoon. He finds some, and he changes how he works.
+The firm may not be as solid as the number looks. Zana has something else to stand on, and that is his skill. He is good at his work, and he does not think of it as talent. Once a year he goes back to a few houses he has worked on, and he looks for cracks. It is an unpleasant afternoon. He finds some, and he changes how he works.
 
 That afternoon is under his skill, together with a quiet hour in the morning to think, and rules that he keeps when a customer is in a hurry. A man he trained with has a better website. He does not go back to look.
 
 ### When a Faith Loosens
 
-What happens when a wall comes out, and nobody has been to the cellar first? Zana has seen it in his own family.
+Zana knows what happens when a wall comes out and nobody has been to the cellar first. He has seen it in his own family.
 
 His brother, Aram, no longer believes what they were both taught. It took him years. He still wakes before dawn, and for a moment he does not know why.
 
@@ -83,9 +79,7 @@ Seen from the cellar, this is plain. The belief was one part of the wall, and ma
 
 ### The Chair
 
-Do the three questions need something as large as a faith?
-
-They work on small things as well. In Zana’s kitchen there is a chair that his grandfather made. In the city museum there is one very much like it, behind a rope.
+The three questions do not need anything as large as a faith. They work on small things as well. In Zana’s kitchen there is a chair that his grandfather made. In the city museum there is one very much like it, behind a rope.
 
 The museum chair is made of the same wood and has the same name. Nobody sits on it. The kitchen chair has a tired body on it every evening. It stands in a room, in a home that stays in one place, among people who have all learned what it is for. When his daughter was two she pulled herself up on it. The word “chair” is the top of a stack, and in the museum most of the stack is gone.
 
@@ -97,9 +91,9 @@ The museum chair is made of the same wood and has the same name. Nobody sits on 
 
 ## The Best Drawing They Had
 
-The room that Aram left held up a great deal. Then why did he have to leave it? Can something carry people for so long and still not be right?
+The room that Aram left had held up a great deal, and still it did not fit him. This can sound like a contradiction. To Zana it does not, because he sees the same thing in walls.
 
-Zana is often called to old houses with damp walls. Many of them have the same story. Long ago somebody covered the stone with cement, inside and out, to keep the water away. It was done with care, and it cost a good deal. The man who did it wanted his children to be dry.
+He is often called to old houses with damp walls. Many of them have the same story. Long ago somebody covered the stone with cement, inside and out, to keep the water away. It was done with care, and it cost a good deal. The man who did it wanted his children to be dry.
 
 Cement keeps rain out, and it also keeps in the water that rises from the ground. So the walls stayed wet. For forty years nobody on the street thought that anything was wrong. Every house had been done in the same way, and every house was damp. That was how houses were.
 
@@ -119,17 +113,15 @@ Most of the time very little has to go. On that street they kept the walls. They
 
 ## What Holds Up What
 
-The first two questions sound easy. What is under, and what is above? People get this wrong more often than anything else.
+Of the three questions, the first two sound the easiest: what is under, and what is above. In a house they are easy. Take away the bedroom, and the wall still stands. Take away the wall, and the bedroom comes down.
 
-In a house it is easy to say which part carries which. Take away the bedroom, and the wall still stands. Take away the wall, and the bedroom comes down.
-
-In a life it is easy to get this the wrong way round, because what is on top makes the most noise. Three questions help to sort it out:
+In a life it is easy to get them the wrong way round, because what is on top makes the most noise. Three more questions help to sort them out:
 
 - Which of the two can exist without the other?
 - When the feeding stops, which one fails first?
 - What becomes possible only while the lower one holds?
 
-After Aram left the faith, he lost his job as well. For a week he had no money for food. He lives in a city, and on his way home he passed three shops full of bread.
+One week in Aram’s life shows how it goes wrong. After he left the faith, he lost his job as well. For a week he had no money for food. He lives in a city, and on his way home he passed three shops full of bread.
 
 It looks as if the shops and the wages were what held him up, and as if he fell because they were taken away. For him, that week, it was so. But follow it down. The wage rests on a firm, and the firm rests on people who get up in the morning. The bread in the window rests on a baker, a driver, a field, and rain. Law and money rest on all of them together, for as long as enough people go on trusting each other. **People feed culture.** They feed it with their bodies, their attention, what they can spare, and their trust. What culture gives back is a way of living that none of them could have alone, and it gives each of them a place in it, a language, a name, a trade. When it thins, that way of living goes first, and then bodies begin to feel it.
 
@@ -139,7 +131,7 @@ Our story about ourselves feels like the foundation. It is closer to the roof. I
 
 ### The Staircase
 
-If it is people who feed culture, could they not do without it? Once they could.
+People feed culture, and once they could have lived without most of it.
 
 For a very long time people lived in small groups and found their food where it grew. They had no wages to lose. Then some of them learned to follow the seasons closely, and to plant. That gave them more food than they needed on the day. With the rest they could feed someone who made tools, and someone who kept accounts, and in time a town, a market, a court, and a school. Each of these stands on the ones before it.
 
@@ -159,7 +151,7 @@ A culture can also ask more of its people than they can give. For a time this wo
 
 ## One More Floor
 
-If so much depends on the cellar, how can anyone forget about it?
+So much depends on the cellar, and it is still what people forget first.
 
 Every few months someone asks Zana to add a floor. It is always the same conversation. They have drawings of the new rooms, and the view is wonderful. He asks about the cellar.
 
@@ -171,9 +163,7 @@ Chapter 2 said that a proton holds by itself. No house does. No family or firm o
 
 ## The Drawing and the House
 
-And how does Zana know that he is right himself?
-
-He always asks for the old drawings. They are useful. They are also wrong in places. One of them showed a pillar in the cellar where there was only a stack of boxes.
+Zana can be wrong as well, and he knows it. He always asks for the old drawings. They are useful. They are also wrong in places. One of them showed a pillar in the cellar where there was only a stack of boxes.
 
 Chapter 3 called such a drawing a map. The best maps we have are the ones that are checked against the world again and again and corrected, and science makes many of them. A story makes another kind. A dragon does not have to be found on a hillside, because the story never claimed that it was there (Sagan 1995). But a map that says something about the world has to face the world, and so does the reading in this chapter. When the drawing and the house disagree, the house is right.
 
@@ -183,9 +173,7 @@ A better map can be true and still not carry what the old one carried. The old m
 
 ## What Zana Tells the Couple
 
-What about the kitchen, and the light?
-
-Zana tells the couple that the wall holds up their bedroom, that the beam above it is wet, and that the gutter comes first. It is not what they wanted to hear. They can still have their light. It will take steel, some months, and more money than they thought.
+The couple are still waiting for their light. Zana tells them that the wall holds up their bedroom, that the beam above it is wet, and that the gutter comes first. It is not what they wanted to hear. They can still have their light. It will take steel, some months, and more money than they thought.
 
 He does not tell them whether to do it. It is their house.
 

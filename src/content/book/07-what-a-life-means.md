@@ -9,9 +9,9 @@ summary: "For most of her life Nora got up at three."
 
 For most of her life Nora got up at three. The dough had to be shaped by four, the oven had to be hot by five, and at six the first people were at the door. Anyone who asked her what life was for would have made her laugh. She had bread in the oven.
 
-Her grandson Daniel gets up when he likes. His house is paid for, and money arrives every month. He asks himself the question most evenings.
+Her grandson Daniel gets up when he likes. His house is paid for, and money arrives every month. He asks himself that question most evenings.
 
-The Introduction said that a person is a meaning: someone others have learned to meet, and can count on. This chapter asks what a whole life means, and it does so by following these two. The family is invented, and what happens to it is common. We follow it in four steps.
+It is an old question, and this book has prepared a way into it. The Introduction said that a person is a meaning: someone others have learned to meet, and can count on. This chapter asks what a whole life means, and it does so by following these two. The family is invented, and what happens to it is common. We follow it in four steps.
 
 1.  **What one person can make possible** for others.
 2.  **What becomes of it** when people get used to it, and when it ends.
@@ -42,9 +42,9 @@ A **possibility** is something that can happen now and could not happen before. 
 
 ## What Keeps It Open
 
-Now that the bakery is there, does it stay?
+What has been opened does not stay open by itself. Nora is reminded of this every morning, before anyone else is up.
 
-On a shelf in Nora’s kitchen stands a jar of flour and water, thick, grey, and full of bubbles. Yeast lives in it. Bakers call it a starter, and it is what makes her bread rise. Every morning she takes some out for the dough and puts fresh flour and water in. Bakers have a word for this. They call it feeding. If she forgets for a few days, the bubbles stop. If she forgets for long enough, the jar is dead.
+On a shelf in her kitchen stands a jar of flour and water, thick, grey, and full of bubbles. Yeast lives in it. Bakers call it a starter, and it is what makes her bread rise. Every morning she takes some out for the dough and puts fresh flour and water in. Bakers have a word for this. They call it feeding. If she forgets for a few days, the bubbles stop. If she forgets for long enough, the jar is dead.
 
 A stone on the same shelf would ask for nothing. Chapter 2 described these two kinds of things. Some hold by themselves. Others hold only while something keeps arriving.
 
@@ -56,9 +56,7 @@ And one person can only run so far. One winter Nora’s husband was ill, and she
 
 ## Good Times
 
-And if she stopped? How much would the town miss her?
-
-The town gets used to bread. After some years people cannot imagine a morning without it. Now it is true that the town needs bread.
+While Nora is getting better at baking, something is happening to the people who eat. The town gets used to bread. After some years people cannot imagine a morning without it. Now it is true that the town needs bread.
 
 It does not need Nora for that. Tomas opens a second bakery on the other side of the market, and some people go to him, and they eat just as well. The need is there because of her, and anyone who can bake can meet it.
 
@@ -86,13 +84,13 @@ So a possibility that has been opened can go three ways. **It can be kept open b
 
 ## The Tall Tree
 
-What happens when someone does the same thing, and does it far better?
+What one pair of hands has begun can grow far beyond them.
 
 Nora’s daughter, Lena, grows up in the shop. When she takes it over, she sees something her mother never had time to look at. Most of the night goes into work that a machine could do. She buys a mixer, and then a larger oven. She opens a second shop, and a third. In the end she builds a small factory outside the town, and trucks bring its bread to a good part of the valley before dawn. Villages that never had a baker have fresh bread at seven. It costs less, and it is never late. It is a fine piece of work, and it makes a great deal possible.
 
 There are still other bakers in the valley. Most of them do well enough. But Lena’s second shop stands across the street from Tomas, who has baked for thirty years, and one spring he closes. He is not left hungry. He has a pension, and Lena’s bread is good. The town has all the bread it had before. But people who came to Tomas for bread also told him things, and he told them things back. At six in the morning nobody is at his door.
 
-In a young forest, light reaches the ground, and many things grow. Then one tree rises above the others and spreads. It takes in the light, and with the light it grows taller still. Birds nest in it that could not have nested before. Beneath it, small trees live in shade.
+Nobody has done Tomas a wrong. It happens in every forest. In a young one, light reaches the ground, and many things grow. Then one tree rises above the others and spreads. It takes in the light, and with the light it grows taller still. Birds nest in it that could not have nested before. Beneath it, small trees live in shade.
 
 **Figure 22: The Tall Tree**
 
@@ -104,9 +102,7 @@ For a shop, the light is the people who come in. Lena’s factory is a tall tree
 
 ## When Nothing Is Missing
 
-What is it like to be born under a tall tree?
-
-Now to Daniel. He grew up with three shops, a manager who runs them, and a factory that runs itself. One day they will be his. Almost everything he touches was made possible by someone else, most of it before he was born.
+Nora began where there was nothing, and Lena began in a shop. Daniel was born under the tree. He grew up with three shops, a manager who runs them, and a factory that runs itself. One day they will be his. Almost everything he touches was made possible by someone else, most of it before he was born.
 
 This has given him a great deal. Nora could mend a roof and kill a chicken. Daniel can do neither, and he loses nothing by it. His hours are free for things that Nora never had time to learn.
 
@@ -120,7 +116,7 @@ So the movement does not stop when we are safe. It looks further. Animals show i
 
 Daniel has this movement too. It is as alive in him as it was in her. Everything that Nora reached for was already there when he was born, so he looks around for what is missing, and he finds nothing. He asks what the world wants from him. The world does not know. Nobody on Nora’s street could have told her that they wanted bread.
 
-An astronaut in a space station eats well and floats all day. After some months the muscles and bones have weakened all the same. They were fed, and they had nothing to carry. So every day a harness pulls the astronaut down onto a treadmill, and the legs run under a weight that people have arranged.
+There is more to it than restlessness. A strength that has nothing to do begins to go. An astronaut in a space station eats well and floats all day. After some months the muscles and bones have weakened all the same. They were fed, and they had nothing to carry. So every day a harness pulls the astronaut down onto a treadmill, and the legs run under a weight that people have arranged.
 
 People on the ground have long done something similar. Nora sang in a choir on Thursdays. Nobody would have gone hungry if the choir had stopped. But on Thursdays at seven, thirty people who sold fish and taught children and mended shoes could make a sound that none of them could make alone. On Fridays it was gone, and the next week they made it again. When someone was missing, there was an empty place in the sound.
 
@@ -146,7 +142,7 @@ When Lena was six, she stood on a box at the table, and Nora’s hands lay over 
 
 Most of what Nora made possible came about through bread, and she did not plan it. This she did on purpose. She spent her own strength so that Lena could stand, and in time stand without her.
 
-Lena’s aunt did something else. She brought sweets, and Lena ran to her. Sweets make a child want more sweets. What Nora gave made more possible for Lena every year, and each year Lena needed her less. On the day Lena left home, Nora went into the storeroom and cried. Her work had succeeded, and it hurt.
+Lena’s aunt was kind to her in another way. She brought sweets, and Lena ran to her. Sweets make a child want more sweets. What Nora gave made more possible for Lena every year, and each year Lena needed her less. On the day Lena left home, Nora went into the storeroom and cried. Her work had succeeded, and it hurt.
 
 Something between them did not end that day. Chapter 2 used the word *bond* for a meeting that keeps being repeated until something can stand on it. Nora and Lena had met at that table every morning for years, and each had been shaped to fit the other. Lena hears a crust the way her mother does. Nora learned from her daughter how to lose an argument. On Sundays the telephone rang.
 
@@ -157,6 +153,8 @@ This is why a bond cannot be handed over the way a task can. The town needed bre
 Nora died in the spring, at eighty-four. The next morning there was bread in the town, as on every morning. Nobody had to go without.
 
 The church was full. There was the woman who had swept Nora’s floor at fifteen and who runs the school kitchen now. There was the fisherman’s son, with grey hair. There was a family of five that had begun in a queue. There was Tomas, who had been her rival for thirty years and had lent her flour twice. They told each other stories, and in every story something had become possible because Nora was there.
+
+Without using the word, they were saying what her life had meant.
 
 This book has asked of many things what lies under them. A life can be read that way too. Under Nora were a body, a jar, an oven, and a mill. They made her life possible. To see what it *meant*, we look the other way, at what her life made possible.
 
@@ -182,9 +180,7 @@ This is the meaning from the Introduction, seen from the other side. There, othe
 
 ## What We Wake Up To
 
-And Daniel?
-
-He is sent to clear out the kitchen. On the shelf he finds the jar. It is flat, with grey water on top. He has seen his grandmother do this a thousand times, so he pours off the water and puts in some flour, and some water from the tap.
+After the funeral, Daniel is sent to clear out the kitchen. On the shelf he finds the jar. It is flat, with grey water on top. He has seen his grandmother do this a thousand times, so he pours off the water and puts in some flour, and some water from the tap.
 
 The next day there are three bubbles.
 
