@@ -45,7 +45,7 @@ This short glossary is designed for reading flow, not technical completeness. Th
 
 **Handle**: A word, number, or title attached to a regularity so limited minds can point at it. The handle can stay sharp after the regularity thins.
 
-**Keep-test**: The further look after a stack still holds. A regularity is a candidate to release or redesign when it systematically undermines body or judgment, prices exit as ruin, or costs more harm than it holds.
+**Keep-test**: Three questions about something that has carried people for a long time. What does it still hold up? Where does it no longer fit, now that there is something to compare it with? Are people free to compare and to leave?
 
 **Thrall**: A map or name that expands while the lower regularities go unfed — or a handle treated as if it were a life.
 
