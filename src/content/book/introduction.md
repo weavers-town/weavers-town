@@ -2,81 +2,107 @@
 title: "The Threads of Meaning"
 chapter: 2
 label: "Introduction"
-summary: "When people ask what something means, they usually reach for a definition."
+summary: "Sara is eight months old and has no words yet."
 ---
 
 <!-- Generated from threads-of-meaning/manuscript/chapters/introduction.md by scripts/import-manuscript.py. Edit the manuscript, not this file. -->
 
-## When Definitions Fall Short
+## Before the First Word
 
-When people ask what something means, they usually reach for a definition. A chair is a piece of furniture made for sitting; furniture is equipment made for a purpose; and the chain of definitions continues to point at further definitions. Such entries tell us what we already call things, yet they never explain how those things first became meaningful in a life. The claim of this section is that meaning begins in contact with regularities, and that the word arrives later as a portable handle rather than as the origin of the thing itself.
+Sara is eight months old and has no words yet. When the front door opens in the evening, she stops playing and turns her head. The door, the steps, the voice, and the arms have come in the same order so many times that she knows what comes next. Nobody has explained anything to her.
 
-No one learns a first language from a dictionary. Children come to understand “chair,” “food,” “mother,” or “no” through repeated experience: being picked up, fed, spoken to in the same tone, and shown the same objects in the same situations. Meaning arrives through contact long before any definition appears. The definition, when it comes, is a way to talk about something already known. The same limit appears when meaning is handed to a machine: a stored definition of “chair” remains only a handle, and without contact with a stable pattern of use the word stays empty of lived weight.
+In a few months she will learn to say “mom”. The word will be new. What it points to has been there all along.
 
-Most of what becomes meaningful begins in the same way. A small child is fed, held, and soothed by the same person — the same face, voice, and arms present through hunger, sleep, and fear. The pattern may be frequent or rare, steady or slowly changing; what matters is that it recurs enough for contact to teach. That kind of recurring pattern is what this book calls a **regularity**.
+Something that keeps returning in much the same way is what this book calls a **regularity**. It may return every hour or once a year, and it may slowly change. It has to return often enough to be learned. When someone has learned to meet it, it has become a **meaning**. For Sara, her mother is a meaning before she is a word.
 
-**Meaning**, in the sense used here, is a regularity one has learned to meet. The world outside produces patterns; a pattern becomes a meaning when a mind detects it and learns it. For humans that learning runs largely through the brain: repeated contact stores what tends to recur and what to do next. Long before anyone says “mom,” the child orients toward that person. Family members, caregivers, and visitors then point, smile, and repeat the word while the familiar face is there. The label lands on a regularity already thick with care. The word arrives later; the meaning is the regularity made usable.
+**Figure 1: What Comes Next**
 
-**Figure 1: From World Regularity to Learned Meaning**
+![What Comes Next](/images/book/figure-what-comes-next.jpg)
 
-![From World Regularity to Learned Meaning](/images/book/figure-world-regularity-learned-as-mom.jpg)
+*Figure 1: The same things come in the same order, evening after evening. Then one sound is enough, and the child knows the rest.*
 
-*Figure 1: Reality holds regularities that recur. Through repeated contact, a child stores one of them as a usable map — here, “mom” — long before the shared word is secure.*
+Most of us forget that it began this way. Ask a grown person what a chair means, and they reach for a definition. A chair is a piece of furniture made for sitting. Then what is furniture? The answer is another definition, and that one points to the next.
 
-The word is a handle later attached to that regularity. It travels easily from person to person; the regularity underneath may not. Two people can both say “family,” “success,” or “home” and still be meeting different lived patterns under the same sound. When talk feels slippery, they are often sharing a word while tracking different regularities.
+Sara did not learn “chair” like that. She pulled herself up on one. She fell off one. Every evening she was told to sit on one until she had finished her soup. When the word came, there was already something for it to hold on to. A definition is useful later, when two people want to talk about something that both of them have met.
 
-## Meanings We Live Inside
+The same is true for a machine. It can store the sentence about furniture and repeat it without a mistake. If it has never met anything that keeps returning, the word has nothing to hold on to.
 
-The same split between word and regularity appears whenever a name is taken for the whole of what it points to. Meaning, in the sense used in this book, runs through the patterns people actually inhabit. It is live and dynamic: fed by ongoing contact and interaction, able to thicken, thin, repair, or fail as those interactions continue or stop.
+## One Word, Two Families
 
-In that sense a person is a meaning — a body and mind others learn to meet across time, with habits, moods, skills, and ways of relating that hold well enough to count on. A marriage is a meaning for those who live in it and those who know it: two lives grown into a shared regularity with its own memory, demands, and powers. A family is a meaning. So is a career, a craft, a team, a company, a friendship, a weekly ritual, a reputation. Some of these structures arrive with a public name early; some run for years with only a private nickname, or with no stable name at all. The absence of a grand label does not mean the absence of meaning. What matters is whether a regularity has formed that people can meet, count on, and feed.
+When Sara is seven, her friend Mina invites her to dinner. At Sara’s home there are four people at the table, and you ask before you leave it. At Mina’s there are eleven. Everybody talks at once, an uncle sings, and people take food from each other’s plates.
 
-The reverse is equally true: a stable label does not freeze the meaning underneath. Friends still say “Sara” for someone they have known since childhood, yet the person they meet today is the Sara of this year — skills, burdens, humor, and ways of relating that a five-year-old did not yet carry. The name held; the living regularity moved. The same holds for “us,” “family,” “team,” or a company brand: the sound can stay while the pattern deepens, thins, or becomes something else entirely.
+Both girls say “family”. The word goes from one to the other without any trouble. What it stands for does not go with it. Each of them has learned it at her own table.
 
-Labels and words are tools for pointing and coordinating. We create them so that limited minds can talk about patterns already under way, or so that a hoped-for pattern can be aimed at before it has fully grown. The living structure is the pattern that the meaning is learned from. When the structure changes — a partnership deepens or hollows, a role expands or empties, a company culture thins while the brand stays polished — people who keep meeting it learn the new pattern, and the meaning attached to the old name changes with it. Reading meaning therefore means reading the live pattern, and watching how names lag, lead, or drift as that pattern moves.
+A word is a handle. It is easy to pass on, and it lets people point to something together. But two people can hold the same handle and have different things in their hands. Many quarrels between adults begin like this. Both say “respect”, or “success”, or “home”, and each of them is thinking of what they have met.
 
-This is the scope the rest of the book works inside. Meaning is not only a property of words or of private feelings. It takes in all the regularities people have learned to meet, from the intimate to the institutional: the ones that hold a life and a shared world, and that must keep being fed if they are to last.
+## A Person Is a Meaning
 
-## How New Meanings Form
+Mina and Sara are over thirty now, and they are still friends. Mina knows how Sara sounds when she says that she is fine and is not. She knows that Sara will be ten minutes late, and that she will come.
 
-Some of the most important meanings grow when existing regularities interact over time and something new becomes steady enough to carry its own weight — something people learn to meet and count on. Sometimes the lived regularity forms first and the word catches up later. Sometimes the word arrives early, and the regularities still have to be built underneath it. Both pathways are common, and both can be read with the same structural eye. The couple that follows is one case of that scope: a hoped-for name, and the live regularity that still has to be grown — or lost — underneath it.
+In this sense a person is a meaning: someone others have learned to meet, and can count on. Mina’s Sara is made of thousands of meetings.
 
-Consider two people who decide to build a life together. Friends, family, and the two of them expect a new bond to form: they will be a *couple*. That word names a thick package of expectations — two lives closely joined, often a shared home and daily rhythm, a unit others can address and rely on. The name usually lands early. At that stage the package is still mostly hope; they remain largely two separate people wearing a shared label. The matching, the habits, and the reliability the word promises still have to be grown. Here the word comes first; the regularities have to follow.
+The name has stayed the same since they were seven. The person has not. Mina has kept meeting her, so what Mina means by “Sara” has grown up as well. A cousin who has not seen her since she was small uses the same name, and he is thinking of a child who would not finish her soup.
 
-What follows is the long work of discovering whether daily interaction can grow the denser shared reality the name was reaching for. Through many small exchanges something additional may form: who speaks first after an argument, how each shows a hard day without explaining, who makes the coffee and remembers how the other likes it, how they handle money, comfort, celebration, and scarce time. None of these regularities is settled in a single conversation. They are worked out, often without words, through repetition. Over time a new shared reality can appear — an “us” that has its own requirements and abilities. It can hold memory that belongs to both lives, absorb shocks that would have been too much for either person alone, and open possibilities that did not exist before. At the same time it has new vulnerabilities. It needs ongoing attention or it begins to weaken. When the way they interact becomes steady enough, the partnership becomes something they and others can count on. When it is not tended, the new thing grows thinner, even if both people are still present and the name still applies.
+So in this book, meaning is wider than the meaning of words, and wider than a feeling. A friendship is a meaning, and so are a marriage, a family, a craft, a team, a company, and a reputation. Some of them have a name that everybody knows. Others never get one. An old man and his neighbour’s son may feed the same ducks every Saturday for years and never call it anything. It is still there, and both of them would notice if it stopped.
 
-The same process appears elsewhere. A team that has worked together for years develops a way of moving and deciding that no single member fully controls. A long-standing weekly ritual — a family meal, a group run, a game night — begins to shape the days around it. Even a personal habit can function this way: a morning walk that began as exercise can, after many repetitions, become a reliable rhythm that holds thinking time and emotional steadiness. Miss it for several days and the difference is felt. In each case something new has formed through repeated interaction — a couple, a team, or a personal or family ritual — and that is how much of the meaning in ordinary life actually grows: through small interactions that accumulate until they are steady enough to support new weight.
+It also happens the other way round. A name can stay when what it stood for has almost gone. The sign above a company’s door is polished every week, and inside nobody answers the telephone. To see what something means, it helps to look at what is still happening under the name.
 
-The same logic covers much of what people try to create or protect. A company becomes a living way of working and a reputation customers trust. Raising a capable child is the slow growth of durable inner regularities that later life can stand on. Mental health, a strong body, mastery in a craft, a trading practice, a reliable daily rhythm, a solid reputation — each is a meaning that appears when repeated actions and interactions become stable enough to carry real weight. Most of what we pursue follows this process: bring a fragile configuration into being, or keep it alive, until it is something we can count on.
+## How a New Meaning Grows
 
-## What This Book Offers
+Sara meets Adam, and after a year they rent a flat together. Their friends begin to say “Sara and Adam”, as if it were one word. Invitations arrive with both names on them. They are a couple.
 
-Once meaning is seen this way, a practical question opens: what does one do with the regularities that hold a life — those that are thinning, and those that are still being grown? Many people today live between two incomplete options. On one side stand the inherited forms that once held meaning — religion, family tradition, cultural belonging. They supplied rhythm and identity, yet they often feel too rigid, too costly, or difficult to sustain. On the other side stands a modern landscape that explains almost everything except how to make a life hold. One can name feelings, optimise a calendar, and still feel strangely unanchored, as if the days keep moving while something essential has nowhere to land. Shared rituals thin; attention scatters; belonging becomes something scrolled past rather than inhabited.
+At first the word is mostly a hope. In the flat there are two people, two sets of habits, and too many chairs.
 
-That tension points to a need: a quieter hunger for steadier days, for relationships that can carry weight, and for builds that last without burning the base — a life less like constant improvisation and more like something built on purpose. This book offers a third path. It examines the principles that once made inherited forms work, then uses those same principles to create, protect, repair, or reshape meaning with more care, whether one is rebuilding after old structures have loosened or building something new that has to last. The same design is what a machine would need in order to have meaning: contact with regularities that return, under limited capacity — which is also why a habit can hold a day, and why a definition or a score stays thin when the stack underneath is missing. It hands the reader a lens and a set of tools. The lens shows how meaning is created and why it lasts: regularities under limited capacity, stacked and fed. The tools help one read a stack, commit capacity in the right order, and change without opening a vacuum.
+The rest comes slowly, and most of it comes without a decision. He makes the coffee, and he learns that she wants it before she wants to talk. She learns that when he cleans the kitchen late at night, something has gone wrong at work. After a quarrel it is usually she who speaks first, and he who makes the joke. They find out how to share the money, and who needs to be left alone for an hour.
 
-Reading that stack — telling what rests on what, and what a warm name leaves out — is a skill, and a difficult one. The idea that meaning is layered regularities lands early; seeing those layers in a marriage, a body, a job, or a half-abandoned faith takes practice. Surface stories often invert the order, and early on the stack can stay hard to see even when the idea is clear. That difficulty belongs to the work. Later chapters train the eye: Chapter 5 practices a structural reading of ordinary stacks and sorts what supports what; Chapter 6 turns the same reading into work on site; Chapter 7 follows one family of bakers to ask what a life means; Chapter 8 stays with those beings and asks what a good action is; Chapter 9 follows leftover capacity down the tree, floor by floor. If the stack stays foggy at first, keep the core claim and keep reading; the sorting comes with practice.
+After a few years there is something in the flat that was not there before. They call it “us”. It remembers things that happened to both of them. When Adam loses his job, it takes a blow that would have been too much for him alone. It makes plans that neither of them would have made.
 
-I call the lens **The Thread**. People who learn to see and shape these regularities consciously I call **Weavers**. The book is written for those who are rebuilding rhythm after old regularities have loosened, for those who are building a craft, a body, a household, a team, or a company and keep discovering that the surface name is not enough, and for those who want meaning deep enough that a mind or a machine would need the same substrate. One may have left a faith, or half-left, and still miss the structure it gave the weeks. Family rhythms may no longer fit, while pure improvisation has left the days tired. Work, friendship, or health may keep slipping because nothing reliable holds at the centre. The days may be full while the life feels thin, even without an obvious crisis. Or one may be starting something — a practice, a role, a venture — and want to grow it so that it can carry real weight. What matters most is the willingness to notice which regularities strengthen life and which quietly cost too much capacity, and to care what sits underneath anything one hopes will last.
+It also has to be kept up. If the evenings go to two screens, and quarrels are left unfinished, it grows thin. They may both still live there, with both names on the door.
+
+With a couple, the word often comes first, and what it stands for has to grow. Sometimes it is the other way round. Adam once began to walk in the morning because his back hurt. Two years later his back is fine, and the walk is where he thinks. He never gave it a name. When he misses it for a week, he feels that something is gone.
+
+A team can grow like this, or a dinner that the same friends eat together every month. So can a skill, a healthy body, a good name in a trade, and a child who will one day stand alone. Small things are repeated until they are steady, and then something can rest on them.
 
 ## The Thread, Simply
 
-The basic insight is visible in how a couple, a team, or a daily rhythm grows: valuable regularities last only when the interactions that sustain them continue — within real limits of time, energy, and attention. What makes those regularities last is **capacity committed again and again**: limited time, energy, and attention turned toward the same people, places, and practices. When that commitment succeeds, the whole can do things the separate parts could never do alone. When the lower regularities stop — talk, sleep, shared hours, repair — higher regularities thin.
+Sara and Adam have only so many hours in a day, and only so much energy and patience. This book calls that limit **capacity**. An evening that goes to work does not go to “us”. What they have together lasts because each of them keeps spending some of that capacity on the other, again and again.
 
-**The Thread** names that insight so that it can be used across the rest of life:
+And “us” does not float. It rests on other things: two bodies that have slept, enough money for the rent, an hour in which to talk. When these begin to fail, “us” begins to fail with them, even if nobody has stopped loving anybody. Things that rest on each other in this way are called a **stack** in this book.
+
+That is the basic idea, and it can be said in three lines:
 
 **Meaning grows from regularities.  
-Regularities last when the interactions that sustain them continue — within real limits of capacity.  
+Regularities last when the interactions that sustain them continue, within real limits of capacity.  
 Higher regularities depend on lower ones.**
 
-Open stacks need that commitment to keep arriving. Some physical regularities need almost none of it on human timescales; living and social ones need it continuously. Chapter 2 opens with that picture in plain form, starting from four pillars: regularity, stability, interaction capability, and feeding.
+I call this way of looking **The Thread**. People who learn to see these regularities, and to shape them on purpose, I call **Weavers**.
 
-Chapter 1 shows how humans first learned to sustain regularities at scale. Chapter 2 gives the core model, then the floors as examples. Chapter 3 shows how brains form world-models to handle complexity. Chapter 4 follows those models into shared life. Chapter 5 names **The Thread**, trains the hard skill of reading ordinary stacks, and sorts what supports what so that the dependency direction of the hierarchy cannot easily be inverted. Chapter 6 is the **Weaver’s Way**: one week on one stack, then the same practice opened on the domains in which people actually spend their capacity. Chapter 7 follows one family of bakers to ask what one person can make possible, and what a life means. Chapter 8 reads a good action in the same vocabulary: the field of beings one sits in, and how limited capacity can reorganise that field so it holds. Chapter 9 takes that spending floor by floor: which connections to feed, which loops to starve, and what it costs when an act opens a lower floor.
+It is quickly said, and it is hard to use. Sara would agree at any time that what she has with Adam rests on sleep. It is much harder to see at eleven at night, in the middle of a quarrel. It takes practice to notice what a thing rests on, and what its warm name leaves out. If it stays unclear at first, keep the three lines in mind and read on.
+
+## Why I Wrote It for Now
+
+Sara’s grandmother did not have to ask what held her weeks together. There was a day for prayer and a day for washing. There were feasts and fasts, and songs that belonged to each of them. She knew whom to visit when someone had died, and what to bring. She had chosen very little of this. It carried her, and at times it was heavy. For some people around her it was too heavy.
+
+Sara left most of it behind. She has a calendar on her phone. She can explain how sleep works, and she has words for what she feels. And on some Sunday evenings it seems to her that the days go by and nothing holds them together.
+
+Many people live between these two. The old forms can be too tight to go back to. The new ones explain almost everything except how to make a life hold.
+
+This book follows a third path. It looks at what made the old forms work, and at how the same principles can be used to keep, repair, or build something today. It can be used by someone who has left a faith, or half left it, and misses what it gave to the week. It can be used by someone whose family, work, or health keeps slipping, and by someone who has nothing to repair and wants to build a craft, a team, a company, or a home that lasts.
+
+It is also for those who wonder what a machine would need in order to have meaning. The answer given here is the same as for a child: contact with things that return, and a limited capacity to spend on them.
+
+## The Way Through
+
+Chapter 1 shows how people first learned to keep regularities going together. Chapter 2 gives the model of the book, which stands on four pillars: regularity, stability, interaction capability, and feeding. Chapter 3 shows how a brain learns what returns, and Chapter 4 shows what happens when many people share what they have learned.
+
+Chapter 5 teaches how to read an ordinary thing with The Thread, and how to find out what rests on what. Chapter 6 is the **Weaver’s Way**, where the same reading is put to work, one week on one stack. Chapter 7 follows one family of bakers to ask what one person can make possible, and what a life means. Chapter 8 reads a good action in the same vocabulary: the field of beings one sits in, and how limited capacity can reorganise that field so it holds. Chapter 9 takes that spending floor by floor: which connections to feed, which loops to starve, and what it costs when an act opens a lower floor.
 
 ## An Invitation
 
-The body keeps its rhythms. Relationships keep forming regularities whether they are named or not. Communities, workplaces, and cultures keep forming, thinning, and re-forming around us. This book makes that process visible: how meanings come into being through repetition and interaction, what keeps them stable or causes them to weaken, and how new ones can be grown when they are needed. As the eye for the stack grows through practice in the later chapters, more choice appears in which meanings one continues to build, strengthen, or release with time and attention — in a life under repair or in anything still being brought into being.
+Regularities shape a life whether anyone looks at them or not. Most of the ones we live in were there before us, and others grew while we were busy with something else. Once they can be seen, there is more to choose: what to keep, what to let go, and what to begin.
 
-Regularities will shape a life either way. The open question is whether one remains only a passenger of inherited ones, or becomes a more conscious Weaver of what is kept and what is grown next.
+One evening Sara comes home from work. She is late, she has a bag in each hand, and she pushes the front door open with her shoulder.
+
+In the next room a little girl stops playing and turns her head. She has no words yet.
 
 Let us begin.
