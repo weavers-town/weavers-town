@@ -47,7 +47,9 @@ Then there is the third question. Since the spring, two of them have had their p
 
 ### The Body Below
 
-Zana has taken on a large job, and he sleeps five hours a night. He thinks of it as something between him and his pillow.
+Why does Zana leave the table early? The phone is only half of the answer.
+
+He has taken on a large job, and he sleeps five hours a night. He thinks of it as something between him and his pillow.
 
 On Tuesday he shouts at his apprentice over a mistake that he made himself. On Wednesday he forgets a measurement that he has never forgotten before. On Sunday he looks at his phone because he is too tired to listen. Sleep turns out to be under all of it, his patience, his judgment, and his daughter’s hour at the table.
 
@@ -55,7 +57,7 @@ He says that he will rest when the job is done. That is a name with nothing arri
 
 ### The Pay and the Work
 
-At the end of the month a number appears on Zana’s account. It seems to be the most solid thing in his life.
+And why the large job? At the end of the month a number appears on his account. It seems to be the most solid thing in his life.
 
 Under the number there are banks and laws he has never seen, and millions of strangers who treat the same number as worth the same tomorrow. Under it there is also the firm. The firm is people who hand work to each other, tools that are where they belong, and a bookkeeper who notices mistakes. As long as this holds, Zana can buy bread from someone who does not know him and does not need to trust him.
 
@@ -63,13 +65,17 @@ The firm had “Quality and Respect” painted on its vans this year. In the sam
 
 ### The Skill
 
-Zana is good at his work, and he does not think of it as talent. Once a year he goes back to a few houses he has worked on, and he looks for cracks. It is an unpleasant afternoon. He finds some, and he changes how he works.
+If the firm is not as solid as it looks, what does Zana himself stand on?
+
+He is good at his work, and he does not think of it as talent. Once a year he goes back to a few houses he has worked on, and he looks for cracks. It is an unpleasant afternoon. He finds some, and he changes how he works.
 
 That afternoon is under his skill, together with a quiet hour in the morning to think, and rules that he keeps when a customer is in a hurry. A man he trained with has a better website. He does not go back to look.
 
 ### When a Faith Loosens
 
-Zana’s brother, Aram, no longer believes what they were both taught. It took him years. He still wakes before dawn, and for a moment he does not know why.
+What happens when a wall comes out, and nobody has been to the cellar first? Zana has seen it in his own family.
+
+His brother, Aram, no longer believes what they were both taught. It took him years. He still wakes before dawn, and for a moment he does not know why.
 
 What he left was more than a list of beliefs. It was a weekly room full of people who knew his name. It told him what to eat and when, what to do when someone was born, and what to say when someone died. When the belief went, he put all of it down at once. He had expected to feel free, and he did. He had not expected the evenings.
 
@@ -77,17 +83,21 @@ Seen from the cellar, this is plain. The belief was one part of the wall, and ma
 
 ### The Chair
 
-The questions work on small things as well. In Zana’s kitchen there is a chair that his grandfather made. In the city museum there is one very much like it, behind a rope.
+Do the three questions need something as large as a faith?
+
+They work on small things as well. In Zana’s kitchen there is a chair that his grandfather made. In the city museum there is one very much like it, behind a rope.
 
 The museum chair is made of the same wood and has the same name. Nobody sits on it. The kitchen chair has a tired body on it every evening. It stands in a room, in a home that stays in one place, among people who have all learned what it is for. When his daughter was two she pulled herself up on it. The word “chair” is the top of a stack, and in the museum most of the stack is gone.
 
-**Figure 17: What a Chair Stands On**
+**Figure 18: What a Chair Stands On**
 
 ![What a Chair Stands On](/images/book/figure-what-a-chair-stands-on.jpg)
 
-*Figure 17: The word is what we notice. It stands on everything below it.*
+*Figure 18: The word is what we notice. It stands on everything below it.*
 
 ## The Best Drawing They Had
+
+The room that Aram left held up a great deal. Then why did he have to leave it? Can something carry people for so long and still not be right?
 
 Zana is often called to old houses with damp walls. Many of them have the same story. Long ago somebody covered the stone with cement, inside and out, to keep the water away. It was done with care, and it cost a good deal. The man who did it wanted his children to be dry.
 
@@ -109,6 +119,8 @@ Most of the time very little has to go. On that street they kept the walls. They
 
 ## What Holds Up What
 
+The first two questions sound easy. What is under, and what is above? People get this wrong more often than anything else.
+
 In a house it is easy to say which part carries which. Take away the bedroom, and the wall still stands. Take away the wall, and the bedroom comes down.
 
 In a life it is easy to get this the wrong way round, because what is on top makes the most noise. Three questions help to sort it out:
@@ -127,15 +139,17 @@ Our story about ourselves feels like the foundation. It is closer to the roof. I
 
 ### The Staircase
 
-It was not always like this. For a very long time people lived in small groups and found their food where it grew. They had no wages to lose. Then some of them learned to follow the seasons closely, and to plant. That gave them more food than they needed on the day. With the rest they could feed someone who made tools, and someone who kept accounts, and in time a town, a market, a court, and a school. Each of these stands on the ones before it.
+If it is people who feed culture, could they not do without it? Once they could.
+
+For a very long time people lived in small groups and found their food where it grew. They had no wages to lose. Then some of them learned to follow the seasons closely, and to plant. That gave them more food than they needed on the day. With the rest they could feed someone who made tools, and someone who kept accounts, and in time a town, a market, a court, and a school. Each of these stands on the ones before it.
 
 People and culture can look like a circle, each holding up the other. Followed through time, they are a staircase. The first people made simple customs. Children who grew up with those customs could do more than their parents could, and they made richer ones. Each step stands on the step before it.
 
-**Figure 18: The Staircase of People and Culture**
+**Figure 19: The Staircase of People and Culture**
 
 ![The Staircase of People and Culture](/images/book/figure-the-staircase-of-people-and-culture.jpg)
 
-*Figure 18: Culture forms people, and those people build the next culture. Each step rests on the one before it.*
+*Figure 19: Culture forms people, and those people build the next culture. Each step rests on the one before it.*
 
 Something happens to people on the way up. The first of them could leave their customs behind and live much as before. Later ones cannot. Few people in a city could grow their own food or make their own tools, and there are too many of them to live without farms, roads, and power. The body went through this long ago. Single cells lived on their own for billions of years. A liver cell cannot. It was formed inside the body, and it gave up what it would need to live alone.
 
@@ -144,6 +158,8 @@ What is formed inside a bond can lose the ability to live without it. In the wor
 A culture can also ask more of its people than they can give. For a time this works, and from above it looks like strength. It does not turn the roof into the foundation. A firm that wears out its people is eating its own cellar.
 
 ## One More Floor
+
+If so much depends on the cellar, how can anyone forget about it?
 
 Every few months someone asks Zana to add a floor. It is always the same conversation. They have drawings of the new rooms, and the view is wonderful. He asks about the cellar.
 
@@ -155,7 +171,9 @@ Chapter 2 said that a proton holds by itself. No house does. No family or firm o
 
 ## The Drawing and the House
 
-Zana always asks for the old drawings. They are useful. They are also wrong in places. One of them showed a pillar in the cellar where there was only a stack of boxes.
+And how does Zana know that he is right himself?
+
+He always asks for the old drawings. They are useful. They are also wrong in places. One of them showed a pillar in the cellar where there was only a stack of boxes.
 
 Chapter 3 called such a drawing a map. The best maps we have are the ones that are checked against the world again and again and corrected, and science makes many of them. A story makes another kind. A dragon does not have to be found on a hillside, because the story never claimed that it was there (Sagan 1995). But a map that says something about the world has to face the world, and so does the reading in this chapter. When the drawing and the house disagree, the house is right.
 
@@ -165,7 +183,9 @@ A better map can be true and still not carry what the old one carried. The old m
 
 ## What Zana Tells the Couple
 
-He tells the couple that the wall holds up their bedroom, that the beam above it is wet, and that the gutter comes first. It is not what they wanted to hear. They can still have their light. It will take steel, some months, and more money than they thought.
+What about the kitchen, and the light?
+
+Zana tells the couple that the wall holds up their bedroom, that the beam above it is wet, and that the gutter comes first. It is not what they wanted to hear. They can still have their light. It will take steel, some months, and more money than they thought.
 
 He does not tell them whether to do it. It is their house.
 

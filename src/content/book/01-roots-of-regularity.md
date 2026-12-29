@@ -2,58 +2,97 @@
 title: "The Roots of Regularity"
 chapter: 3
 label: "Chapter 1"
-summary: "The sun rises and the sun sets."
+summary: "Long before anyone could write, an old woman lives in a village beside a great river."
 ---
 
 <!-- Generated from threads-of-meaning/manuscript/chapters/chapter-1-roots-of-regularity.md by scripts/import-manuscript.py. Edit the manuscript, not this file. -->
 
-The sun rises and the sun sets. Almost nothing in human life is more obvious, and almost nothing has shaped us more. Human groups planned their days around that cycle long before they treated the day as an object of theory. Work and rest, hunting and harvest, gathering and sleep followed light and dark. Over deep time the body itself took the rhythm on: internal clocks that open and close with the cycle, hormones that rise and fall with it, and a need for rest that tracks the planet’s turn even when people try to ignore it. The regularity sat outside us and became part of what we are.
+Long before anyone could write, an old woman lives in a village beside a great river. The village is invented, and there were many like it.
 
-Today a switch can make a room bright at midnight or dark at noon. People can work most of the night and sleep half the day. Shift work, long-haul flights, and glowing screens prove how far will and technology can push against the old pattern. Yet the cost shows up in attention, mood, and health, because the underlying regularity still runs. Cities, schools, and most jobs are still arranged around daylight. People still speak of “morning people” and “a good night’s sleep.” The switch changes the room; it does not rewrite the animal that learned to meet the sun. That is a regularity: something that recurs enough to shape action, expectation, and even flesh — whether or not it is watched with a theory.
+She sleeps badly. Most nights she is awake before the others, and she sits outside and looks at the sky. One summer she sees a bright star come up over the hill, for a moment, before the sun washes it out. It has not been there for weeks. A few days later the river rises.
 
-## From Day to Season to Year
+The next summer she sees the star again. A few days later the river rises.
 
-Once a daily regularity is trusted, wider ones come into view. Seasons arrive more slowly than sunrise, but they recur with the same stubbornness: first cold, first green, rains, dry heat, the lean months and the full ones. Migrations and harvests follow them. Floods rise and fall on long cycles. Certain stars reappear at the same angle before planting or storm. Human groups that lived close to soil and sky learned these regularities the way a body learns day and night — through enough recurrence that waiting, preparing, and storing became possible.
+By the fifth summer she does not wait for the water. When the star comes, she wakes her sons, and they carry the grain to higher ground.
 
-The year is one name for a bundle of those regularities held together: a loop large enough to plan a life and a community against. Naming months and festivals did not invent the seasons. It made a slow regularity *usable* for people who could not each re-discover it from scratch every generation. The same path runs from the intimate to the civilizational. Meaning is a regularity learned in a life — a face that recurs, an “us” grown in small exchanges. Here the focus widens: how humans learned to *sustain* regularities so whole villages, cities, and traditions could act on them together.
+She does not know what a star is. She does not know that the river is fed by rain in mountains that nobody in the village has seen. She has noticed that something keeps returning, and that it returns together with something else. Everything in this chapter begins there.
 
-## From Noticing to Sustaining
+## What the Body Learned First
 
-Noticing is only the first step. Once an observed regularity became reliable, people began to *hold* it in place for others. They built structures — physical, social, and symbolic — so the knowledge could outlast any one pair of eyes. Standing stones aligned to the sun, and early calendars, were technologies of meaning: ways of converting the slow and the unseen into something a community could count on (Aveni 2002; Krupp 1997). A calendar tied to a river’s flooding cycle meant the difference between an organised planting season and famine. Celestial observation became civic infrastructure. In Mesopotamia, Egypt, the Andes, and East Asia, aligning daily life with sky and soil took enormous effort; the payoff was survival and order (Aveni 2002; Krupp 1997).
+Was she the first to learn from something that keeps returning? In a way, everyone before her had done it, without knowing.
 
-When the same star rises at the same angle before harvest year after year, and that fact is kept in mark, ritual, or written table, the original observer no longer needs to stand in the field every season. The calendar outlasts its creator. That is the jump from private trust to shared meaning: the regularity is still in the world, and now it is also carried in practice that many can use.
+There was one regularity that nobody had to discover. The sun came up, and it went down. People worked and hunted by its light, and slept when it was gone, and so did the animals they came from. After a very long time it was no longer only outside them. Sleep began to come by itself in the evening. The body had taken the day inside.
 
-Social life received the same treatment. Kinship systems, initiation rites, and seasonal festivals created repeatable practices that sustained interaction across years. A school bell, a factory shift change, a call to prayer, or an office stand-up at the same hour each morning synchronises attention so strangers and neighbours do not renegotiate the day from zero. Traffic lights, family dinners that claim the same evenings, and weekly team lunches work by the same logic: a shared regularity that lets trust and coordination accumulate. Across cultures, people encoded routes, seasons, law, and story into practices that could travel with the community rather than sit in one building or one memory. The regularity was observed, then *institutionalised*.
+Today a switch can make a room bright at midnight. A nurse can work all night and sleep while the children are at school. It is possible, and it has a price. She is tired in a way that more hours of sleep do not quite repair. The switch changed the room. It did not change the animal that learned to live with the sun.
 
-## Regularity as Meaning-Technology
+That is how deep a regularity can go. It can become part of what learns it.
 
-What runs through day and night, seasons and calendars, bells and shared tables is a simple sequence: a regularity is *noticed*, *interpreted*, *institutionalised*, and *transmitted*. When that sequence holds, stable order becomes a scaffold for identity, coordination, and action. When it breaks, life becomes continuous improvisation — possible for a while, expensive over time.
+## From a Day to a Year
 
-Calendars enabled agriculture and governance. Rituals created belonging. Stories turned the sky’s regularities into a moral and practical stage. The strategy — observe, encode, repeat, transmit — worked for millennia. It still does whenever a household protects a weekly hour, a team protects a standing meeting, or a city keeps a public rhythm that everyone can lean on.
+If the body can learn the day by itself, why does the village need an old woman who watches the sky?
 
-The calendar, the rite, and the story were early ways of committing finite human capacity so a regularity could outlast any one person. Limited time, energy, and memory are aimed at the same patterns again and again until those patterns can carry weight without constant reinvention. A shared family rhythm, kept often enough, creates forms of belonging and coordination no isolated individual has alone. A town that breathes together at the same hours can do work a crowd of uncoordinated strangers cannot.
+A day is short. A child has met a thousand of them before she can count. The seasons are slower. There is a first cold and a first green, a time of rain and a time when there is little to eat. They return as surely as the morning does. But a person meets them perhaps sixty times in a life, and by the time she knows them well she is old.
 
-**Figure 2: Regularity Formation Cycle**
+This is why the old woman matters to the village. She has seen more summers than the others, and she remembers them. As long as she is there, the village knows when the river will come.
 
-![Regularity Formation Cycle](/images/book/figure-regularity-formation-cycle.jpg)
+And then one winter she dies. Who will wake the village now?
 
-*Figure 2: How human societies transform observed regularities into shared meaning through repeated practice.*
+## How to Keep What Someone Has Seen
 
-## Why Enduring Packages Last
+What she knew could have gone with her. In many villages it must have.
 
-Religions last when they gather people, stories, symbols, and rituals into repeatable practices sustained by time, place, and norm. Those practices keep regularities alive across generations — births and funerals marked the same way, weeks shaped by shared obligation, a story that recurs when the year turns. Other accounts of religion start from intuition and agency-detection (Boyer 2001); the Thread stays with this structural load, because it is the load a Weaver can still work with when doctrine thins.
+In this one, her granddaughter had liked to sit beside her. She puts a stone on the hill, and a second one, so that anyone who stands behind the first sees the star rise over the other. People who built with stones that point to the sun, the moon, or the stars left them standing on several continents, and some are still there (Aveni 2002; Krupp 1997).
 
-John Vervaeke describes the experiential side: people need practices that restore relevance, belonging, and fittedness in the world. The structural side is equally important. Meaning lasts when a regularity can be repeated, renewed, and repaired. A person who no longer holds the full doctrine of a tradition may still show up for family ceremonies and still receive what the regularity supplies: shared attention, inherited story, gathered kin, a marked transition. The belief may have thinned; the practice can still stabilise attention, belonging, and marked transitions. Dropping both at once often costs more than dropping doctrine alone.
+A stone is easy to forget, so there is a feast as well. On the night of the star everybody comes up the hill. There is singing, and nobody goes to bed. Then there is a story for the children, about a woman who was woken every year by a star. And in the morning the whole village carries the grain.
 
-Calendars, rites, and institutions worked because they stabilised valuable order. They gave finite human beings a way to preserve what mattered beyond any individual life — the same problem a body solves with sleep, and a family solves with a table that keeps claiming its evenings.
+Two hundred years later nobody remembers who she was. Few of them could say why the feast falls on that night. The grain is dry.
 
-## From Observation to Model
+**Figure 2: How a Regularity Is Kept**
 
-Observation alone does not yet say how meaning builds upward from one level of organisation to the next. Chapter 2 takes the long human intuition — *sustain the regularity, and life becomes livable* — and gives it first as a picture anyone can hold: four pillars (regularity, stability, interaction capability, and feeding), then parts with limited capacity, leftover capacity at the new whole, and the feeding that keeps an open stack holding. The floors that follow are examples of that picture.
+![How a Regularity Is Kept](/images/book/figure-how-a-regularity-is-kept.jpg)
+
+*Figure 2: It returns in the world. One person notices it, others learn it from her, and in the end a whole village keeps it, long after she is gone.*
+
+Look at what has happened. At first there was a regularity in the world, the star and the river. Then there was a meaning in one mind. Now there is a second regularity, which people keep going themselves: a feast that returns every year because they return to it. The first one carried them. The second one they have to carry. If nobody climbs the hill one summer, and nobody the next, it is gone, and the star will rise with no one looking.
+
+It costs something. A night without sleep, food for everyone, a day of work. Each of them has only so much time and strength, and each year they spend some of it on this. In return, everyone in the village has what only one old woman had before.
+
+## The Same Thing, Everywhere
+
+Is this only about one star and one river? Once it is clear what to look for, the same thing turns up everywhere.
+
+With enough such feasts, there is a year. The rains, the planting, the flood, the harvest, and the dark weeks each have their day, and between them people can plan. Somebody gives the months names. Somebody writes them down. In Mesopotamia and Egypt, in the Andes, and in East Asia, people put enormous work into tying the days to the sky (Aveni 2002; Krupp 1997). Naming the seasons did not make them. It made them usable for those who had not lived long enough to learn them alone.
+
+Social life was built in the same way. A wedding is done as weddings are done. A child becomes an adult on a certain day and in front of everybody. The dead are washed and carried in an order that no one has to work out while they are crying.
+
+We live among these things too. A bell rings, and four hundred children who have never discussed it sit down. A light turns red, and strangers stop for each other. A family eats together on Sundays. None of them has to decide the day from the beginning, and so they have strength left for something else.
+
+It often goes in four steps. Something is noticed. It is given a sense, as a story or a rule. It is made into something that people do together. And it is handed on to children, who grow up with it as if it had always been there.
+
+## Why Religions Last
+
+Most customs are forgotten after some time. A few have lasted for thousands of years. What do those few have?
+
+The village feast had a star, a hill, a song, a story, and a day on which everybody was expected. It had, in a small form, nearly everything that a religion has.
+
+There are several accounts of where religion comes from. Some start from the way the mind works, and from how readily it finds someone behind what happens (Boyer 2001). This book looks at another side of it, which is what religion holds up. Birth, marriage, and death are marked in the same way from one generation to the next. A week has a shape. A story is told again when the year turns. Whatever else it is, it is one of the strongest ways that people have found of keeping regularities going.
+
+This helps to explain something that puzzles many families. A grandson no longer believes, and he still comes home for the feast. He is not pretending. He stands in the kitchen with his aunts and peels potatoes, and he hears the story again, and he knows what to say to the cousin whose father has died. The belief has thinned, and the feast is still holding him. The philosopher John Vervaeke describes this from the inside. People need practices that connect them to one another and to the world, and they feel it when the practices are gone.
+
+If the grandson dropped both at once, he might be surprised by how much went with the second.
+
+## What the Old Woman Did Not Ask
+
+The old woman knew that the star came and the river followed. It never struck her as strange that anything should return at all.
+
+It is strange, when one thinks about it. Most things that happen do not happen twice. Why does anything hold? Why do some things last for a night and others for longer than there have been stars? And how can something as large as a village stand on something as small as a grain?
+
+The next chapter turns to these questions.
 
 ## Key Takeaways
 
-- The most intimate regularities — day and night, sleep and waking — show how recurrence shapes action, culture, and the body itself.
-- Humans widened that trust to seasons, years, and social rhythms, then learned to *sustain* them so coordination could outlast any single observer.
-- Calendars, rituals, stories, and institutions commit finite capacity across generations; religions and similar packages endure partly as designs for that work.
-- The next step is the picture of how regularities form and stack — then the floors as examples.
+- Day and night are the first regularity we met. They became part of the body.
+- Slower regularities, such as the seasons, are hard for one person to learn in one life. They have to be passed on.
+- People keep what someone has noticed by building it into places, stories, and feasts. These are regularities too, and they last only while people keep returning to them.
+- Calendars, bells, customs, and religions all do this work. They cost time and strength, and they give everybody what only a few would otherwise have.
+- A practice can go on holding people after the belief behind it has thinned.

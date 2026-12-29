@@ -2,12 +2,14 @@
 title: "A Hierarchy of Meaning"
 chapter: 4
 label: "Chapter 2"
-summary: "This chapter gives the book’s core model in plain form first — four pillars (regularity, stability, interaction capability, and feeding), then parts, limited capacity, and leftover capacity — then shows the same picture at each floor, from the smallest…"
+summary: "Most things that happen are gone a moment later."
 ---
 
 <!-- Generated from threads-of-meaning/manuscript/chapters/chapter-2-hierarchy-of-meaning.md by scripts/import-manuscript.py. Edit the manuscript, not this file. -->
 
-This chapter gives the book’s core model in plain form first — four pillars (regularity, stability, interaction capability, and feeding), then parts, limited capacity, and leftover capacity — then shows the same picture at each floor, from the smallest units science can currently describe up through bodies, minds, and shared life. The floors are examples. If the picture is clear, the names can be read quickly.
+Most things that happen are gone a moment later. A few stay. Chapter 1 ended by asking why. Why does anything hold at all, and how can something large stand on something small?
+
+This chapter gives the answer that the rest of the book is built on. What lasts has to keep its shape. It has to survive being pushed. It has to be able to take hold of other things, or nothing larger could be made of it. And in most cases something has to keep it going. We take these four one at a time. Then we follow a glass of water down to the smallest things we know, and up again to a table with friends.
 
 ## The Four Pillars
 
@@ -39,6 +41,8 @@ This is why a regularity returns. Disturbances never stop, so an unstable thing 
 
 ## Food
 
+A flame feeds on wood, and a family feeds on time and care. What do these have in common? What makes something food?
+
 Food is a regularity too. Wood is one, and so is sugar. They become food when something else can take them in, break them down, and fit the parts into its own structure.
 
 So food is always food for someone. Wood feeds a flame and is useless to a hungry person. Oil lay in the ground for millions of years before anyone built an engine that could feed on it. Breaking food down and making it one’s own is *digestion*. A thing can starve beside a supply that it cannot digest.
@@ -69,7 +73,7 @@ A company faces the same choice. Money is easy to use, and a great deal stands u
 
 ## How Feeding Keeps Things Stable
 
-Stability and feeding can now be put together. Some bowls keep their shape by themselves. A proton rests in a bowl like that, and so does a water molecule. Other bowls have sides that must be held up. A flame, a living cell, a habit, a family, and a belief all rest in bowls of this second kind, and feeding is what holds up the sides.
+What happens to a thing when its food begins to run short? From outside, for a long time, nothing at all. To see why, stability and feeding have to be put together. Some bowls keep their shape by themselves. A proton rests in a bowl like that, and so does a water molecule. Other bowls have sides that must be held up. A flame, a living cell, a habit, a family, and a belief all rest in bowls of this second kind, and feeding is what holds up the sides.
 
 When feeding falls, the sides sink slowly. For a while the ball lies where it always lay, and from outside nothing looks different. The change shows in the recovery: each push takes longer to undo. When the surface has become flat, an ordinary push is enough to end it.
 
@@ -121,6 +125,8 @@ A crossing can also fail. The other peak may turn out lower than it looked, or t
 
 ## Eat, Use, Share, Fuse
 
+A thing can become more than it is by climbing to a better place. It can also do it by joining with something else. What can happen when two things meet?
+
 Meetings happen all the time, and most leave no trace. The ones that help a regularity hold tend to be repeated, so they last. They take four forms.
 
 To *eat* is to break the other down and keep the parts that fit. A body does this with bread.
@@ -151,17 +157,15 @@ Some connections stay hidden because we cannot meet them directly. Radio waves c
 
 ## The Picture
 
-Leave the insides closed for a moment. Imagine parts.
+So things hold, they are fed, and they meet. How does something larger come out of that?
 
-Each part can engage others only so much. That limited power to bind, exchange, and spend itself on another, including the kinds of coupling available, is its **interaction capability**, the one named in the pillar above. The limit is a result of how the internal regularities of each part run.
+Now the four pillars can be put together in one picture. Leave aside for a moment what things are made of, and imagine parts.
 
-When a few parts organise so that they spend their capacity on one another, a new part can appear. The old parts are still there; they have become the inside of something that now acts as one. The new whole has its own capacity at the higher level, which it can spend grouping with other wholes. How much new capacity appears, and of what kind, varies. Some insides produce a rich leftover. Some produce almost none.
+Each part can take hold of others, and it can hold only so many at a time. When a few of them spend this capacity on one another, something new can appear. The parts are still there. They have become the inside of a thing that acts as one.
 
-**Leftover capacity** is what lets a whole mix. If almost none remains, the thing exists and joins little. It is efficient. On human timescales it needs almost no further input — a proton is the clean case. If leftover capacity remains, the new part can join further groupings, and it is also more exposed: more ways to couple means more ways to be pulled apart.
+The new thing has hands of its own. How many depends on its inside. What it can still do for others, after its parts have done what they need for each other, is its **leftover capacity**. If almost nothing is left, it holds firmly and joins little. A proton is like that. If a good deal is left, it can join with others and become part of something larger still. It also has more places where it can be pulled apart.
 
 There are two ways to last. A proton lasts by being closed: it needs nothing and gives almost nothing. Life lasts by being renewed: its parts are replaced, the pattern goes on, and it has to be fed. The more closed a thing is, the less it needs, and the less it can take part in. What is open can grow, learn, and give, and feeding is the price of that.
-
-Any structure whose inside is still being held together against dispersal needs **feeding**: lower regularities that keep arriving so the inside can repair, renew, and continue. Organisation lowers the cost of holding. Arrival without organisation spends itself. Some physical regularities need almost none of that arrival on human timescales. Living and social ones need it continuously.
 
 **Figure 11: How Parts Become a Whole**
 
@@ -169,79 +173,137 @@ Any structure whose inside is still being held together against dispersal needs 
 
 *Figure 11: The open hands are leftover capacity. The parts spend it on one another, and what appears acts as one, sometimes with free hands of its own.*
 
-The rest of this chapter is that picture, floor by floor. The names change. The design does not. At the smallest scales the language of engaging is analogical: particles do not choose. At the scale of a body or a household it is literal. The motif is the same.
+That is the whole model. Parts spend what they have on each other, something new appears, and it has something to spend in its turn. The rest of the chapter shows it happening on one floor after another. When particles are said to “take hold” or “spend”, this is a way of speaking. Particles do not choose. The picture is the same all the way up.
 
-## The Deepest Layer We Currently Reach
+## A Glass of Water
 
-This is the picture at the smallest floor we can currently name. At the scale that present physics can clearly describe, matter consists of particles that interact through fundamental forces. Under ordinary conditions, quarks are never observed alone. They interact so intensely through the strong force that they form tightly bound groups. Three quarks of complementary properties form a proton, which is extraordinarily stable — its lifetime is longer than the current age of the universe. Once formed, the proton is a new unit with interaction capabilities the individual quarks did not possess: it can participate in the building of atomic nuclei. Almost all of its interaction capability is spent inside. Leftover is tiny. On human timescales it needs almost no further input.
+It is easy to draw a picture. Is the world really like this? A glass of water is enough to find out.
 
-This is the first clear step in the upward sequence. Parts commit interaction capability so intensely that a reliable regularity forms, and that whole gains new interaction capabilities the free parts did not have. Richard Feynman’s lectures treat the physics that underlies ordinary matter in public form (R. P. Feynman, Leighton, and Sands 1963; R. Feynman 1965).
+Ada comes home on a hot day and drinks a glass of water. She is thinking about the evening. Friends are coming to eat.
 
-## Atoms
+We can follow the water down, to the lowest floor that anyone has been able to describe, and then up again.
 
-Same picture, next floor. Protons and neutrons, together with electrons, form atoms. Electrons settle into arrangements around the nucleus that satisfy electromagnetic constraints, and only certain arrangements persist as reliable units. An atom is a reliable regularity that can form chemical bonds — leftover capacity the free particles did not have in the same way. An atom with a full outer shell mixes little. Carbon has leftover capacity and becomes the great joiner of chemistry. The atom inherits stability from below and gains the ability to participate at the next scale.
+### Protons
 
-**Figure 12: Free Hands**
+The water came out of the tap a minute ago. How old is it?
+
+In every drop there is hydrogen, and at the centre of each hydrogen atom there is a proton. The protons in Ada’s glass formed when the universe was less than a second old. They are older than the sun and older than any star. How can anything so small last for so long?
+
+A proton is made of three smaller particles called quarks. Nobody has ever seen a quark alone, so nobody can say how long one would last by itself. But we know how long different groups of them last.
+
+The very same three quarks can also meet in another arrangement, called a delta. It is gone in less than a hundredth of a billionth of a trillionth of a second. Change one of the three for another common kind, and there is a neutron. Left alone, it lasts about fifteen minutes on average (Navas et al. 2024).
+
+And the proton? In Japan, scientists have watched a huge tank of water for more than twenty years, waiting for one to fall apart. None has. If protons fall apart at all, it takes them on average more than ten million billion billion billion years (Takenaka et al. 2020). The universe is not yet fourteen billion years old.
+
+**Figure 12: How Long Three Quarks Last**
+
+![How Long Three Quarks Last](/images/book/figure-how-long-three-quarks-last.jpg)
+
+*Figure 12: Nearly the same parts, arranged in three ways. Only one of them could become the ground for everything else.*
+
+So the parts are nearly the same, and the arrangement makes the difference. In a proton the three hold each other so firmly that almost nothing is left over. That is why it lasts. It is the first clear step upward, and Richard Feynman’s lectures are still among the best places to read about it (R. P. Feynman, Leighton, and Sands 1963; R. Feynman 1965).
+
+### The Ones That Never Met
+
+If protons last, and can join, why is not everything joined by now?
+
+There was very little time. For the first few minutes the universe was hot enough and crowded enough for protons and neutrons to fuse. After about twenty minutes it had spread out and cooled too far, and it was over. About a quarter of the matter had become helium. Nearly all of the rest was still single protons.
+
+The next step took much longer. There were electrons everywhere, but it was so hot that none of them could stay with a proton. That lasted for about 380,000 years. Then it was cool enough, and almost every proton caught an electron. For the first time there were atoms.
+
+For most of them it did not last. When the first stars began to shine, their light knocked the electrons off again. Today most of the protons in the universe drift between the galaxies without an electron, in a space so empty that they hardly ever meet anything (McQuinn 2016). Less than a tenth of ordinary matter is in stars, and far less is in anything like water.
+
+Those protons hold as well as any others. They may outlast every star. And they are part of nothing larger. **To hold makes it possible to join. It does not make it happen. There has to be a meeting as well.** The ones in Ada’s glass are the lucky ones.
+
+### Atoms
+
+What can a proton with an electron do that a proton alone cannot? It can take hold of others.
+
+Hydrogen is the simplest atom. Heavier atoms have more of both, and neutrons besides. Electrons can settle around the centre only in certain ways, and each way leaves the atom with a certain number of free hands.
+
+Helium has none, and it stays alone. Hydrogen has one. Oxygen has two. Carbon has four, and it has become the great builder of the living world.
+
+**Figure 13: Free Hands**
 
 ![Free Hands](/images/book/figure-free-hands.jpg)
 
-*Figure 12: Each open hand is a bond an atom can still make. An atom with none stays alone. An atom with several becomes a builder.*
+*Figure 13: Each open hand is a bond an atom can still make. An atom with none stays alone. An atom with several becomes a builder.*
 
-## Molecules
+### Water
 
-Atoms bond when leftover capacity is spent in particular ways. The resulting molecule is a new part: more durable than the separate atoms, with properties they did not have on their own. Water is the everyday example. Two hydrogen atoms and one oxygen atom, arranged in a specific geometry, produce a substance with behaviours essential to life. The molecule’s leftover capacity is of another kind: it can take part in the far more complex chemistry of living systems.
+Oxygen has two free hands, and hydrogen has one. So one oxygen atom takes hold of two hydrogen atoms, and there is water.
 
-The upward leap is already visible here: free particles could not do chemistry; the atom can; the molecule opens still richer possibilities. Philip Anderson argued that the ability to reduce everything to simple fundamental laws does not imply the ability to start from those laws and reconstruct the universe. At each stage, he wrote, entirely new laws, concepts, and generalizations are necessary (Anderson 1972). That is the spirit of these floors. Chemistry is more than applied particle physics, and what comes next is more than applied chemistry.
+Hydrogen burns, and oxygen makes things burn. Water puts fires out. It flows, it dissolves salt and sugar, and it floats when it freezes. None of this can be found in the atoms when they are apart. The physicist Philip Anderson made this point about every floor. Even if we knew all the laws of the smallest things, we could not work out the larger ones from them. Each floor has laws of its own, which have to be discovered there (Anderson 1972).
 
-## Cells
+Still, a glass of water is not alive. What has to be added?
 
-Here the picture’s second half becomes obvious. Molecules do not automatically produce life. A living cell is a set of chemical regularities — metabolism, repair, signaling — that continue only while materials and energy still arrive and the membrane still holds. The membrane is a material regularity of lipids and proteins with many interactions already committed among its parts. That arrangement lets some substances pass and others not, so that inner chemistry can coordinate instead of dispersing into the open. What arrives can repair, renew, and extend the inside. What the cell does not keep has to leave. If the feeding stops, or the membrane breaks, the living regularity fails. Erwin Schrödinger described the living case as order that holds only through ongoing exchange with what sits around it (Schrödinger 1944).
+### Cells
 
-Once the cell holds, it gains interaction capabilities of a different order from those of free molecules. Where atoms bond and small molecules react, a cell *recognizes*, *selects*, and *responds*. The main instruments of that leap are proteins. Proteins are chains built from a limited alphabet of amino acids. The chain folds into a precise three-dimensional shape that works as a surface for binding. One protein can fit another molecule the way a key fits a lock — or nearly so, with enough give to bind and release on a useful schedule. Because the alphabet is small and the chain can be long, the number of possible shapes is enormous. Life uses only a tiny fraction of them, but that fraction is still vast: receptors that catch one signal and ignore the rest, enzymes that transform one substrate among many, channels that open for selected ions, adhesion molecules that hold the right neighbour, and scaffolding proteins that assemble temporary teams for a task.
+Ada swallows. In a short time the water is in her blood, and then it is inside her cells.
 
-This is how a cell interacts with its world. A hormone, a nutrient, a neighbour’s surface marker, or a fragment of a pathogen can each be met by proteins that bind with high specificity, trigger cascades inside the membrane and cytosol, and change what the cell does next — move, divide, secrete, defend, or die. Cell-to-cell recognition in tissues, immune discrimination between self and non-self, and the coordination of multicellular bodies all rest on this protein-mediated selectivity. In chemistry’s medium — shape, charge, and binding — the system is as sophisticated, in its own way, as human language is with sound and symbol: combinatorial building blocks, strict rules about what counts as a match, and coordinated consequences only when the fit is good enough.
+Here something changes. A water molecule needs nothing in order to go on being one. A cell is different. It has a thin wall, and behind the wall a thousand kinds of chemistry are going on at once. It keeps taking things in, using them to repair itself, and sending out what is left. If that stops, the molecules are all still there, and the cell is dead. The physicist Erwin Schrödinger described life in this way, as an order that holds only as long as it keeps exchanging something with what is around it (Schrödinger 1944).
 
-The cell is therefore the next major unit in the upward sequence: life as sustained regularity that has acquired an interaction vocabulary rich enough to build tissues, organs, and bodies. Paul Nurse develops this layer with particular clarity in *What Is Life?*, treating the cell as biology’s atom — both the basic structural unit and the basic functional unit of living things — and showing how life runs as chemistry and as information handling (Nurse 2021). On the more formal side, Humberto Maturana and Francisco Varela described organisms as self-producing systems, while Maël Montévil and Matteo Mossio have pursued related questions in terms of constraints that close on one another and sustain living organisation (Maturana and Varela 1980; Montevil and Mossio 2015).
+A cell can also do what no molecule can. It can recognise what it meets. It does this with proteins, which are long chains that fold into exact shapes. A shape can fit one thing and let everything else go by, as a lock fits a key. In Ada’s lungs there is a protein that catches oxygen. In her legs the same protein lets it go. It has to hold well enough to carry the oxygen, and loosely enough to give it up. There are only about twenty kinds of links in these chains. From them come shapes for catching, cutting, carrying, warning, and building, much as all the books in a library come from a few letters.
 
-## Tissues, Organs, and Physiological Systems
+The biologist Paul Nurse calls the cell the atom of biology, the smallest thing that is fully alive (Nurse 2021). Others have looked closely at how a living thing keeps producing the very parts that keep it going (Maturana and Varela 1980; Montevil and Mossio 2015).
 
-Cells assemble into tissues, tissues into organs, and organs into coordinated physiological systems — parts committing capacity until a new whole can act. The lungs organise a meeting of air and blood: oxygen arrives, carbon dioxide leaves. The heart and vessels form a closed loop that moves materials. Sleep–wake cycles, digestion, and immune responses are further examples of focused interactions reliable enough to support the whole organism. Each of these systems inherits stability from the cellular level and adds new leftover capacity. A working circulatory system, for instance, makes sustained physical effort and clear thinking possible in ways that isolated cells could never achieve — but only while circulation holds and the flows in and out continue.
+### A Body
 
-## The Body as a Living Platform
+How can trillions of small lives become one Ada?
 
-When the major physiological systems remain above their stability thresholds — structure organised enough, meals and rest still arriving — the body becomes a reliable platform for everything we ordinarily call a human life: perception, movement, emotion, thought, and relationship. Breathing and heartbeat are mid-level expressions of a sequence that began much deeper. Those regularities allow higher psychological and social regularities to form. The body still has leftover capacity: it can join a household, a craft, a people. It still has to be fed.
+She has some thirty trillion cells of her own, and none of them knows about the dinner.
 
-## Mind
+They have divided the work. Some of them bring air and blood together in the lungs. Others squeeze, all at the same moment, about once a second, and the blood goes round. Others watch for strangers. A single cell in a pond has to do everything for itself. A cell in Ada’s heart does one thing for its whole life, and the rest is brought to it.
 
-Above a reliable body, a further level becomes possible: mind. The brain is itself built of regularities, and it depends on the same conditions visible below — systems that hold, coherent input, and enough uninterrupted capacity. Attention is leftover capacity spent on the world. Sleep and meals feed the organ that spends it. When those conditions hold, higher capacities can appear: lasting perception, learning, planning, and relationship. When supporting regularities fail, or exhaustion and noise fill the leftover capacity, those capacities become unstable.
+While all of this holds, there is a body. It can climb the stairs with two bags, and it was thirsty a minute ago. It holds only while the water, the food, the air, and the sleep keep coming.
 
-Mind rests on the living body and unlocks forms of organisation the body alone does not provide: internal maps of regularities, and the capacity to act from what has been learned rather than from the moment alone. Terrence Deacon’s *Incomplete Nature* offers a sustained account of how mind and meaning can arise in a physical world without abandoning material explanation (Deacon 2012). The next chapter stays with this level in more detail.
+But who is it that was thirsty? No cell was.
 
-## Shared Practices and Culture
+### A Mind
 
-One further step up the hierarchy is the level at which groups of people form shared regularities. A family meal, a working agreement, a ritual, or an institution is capacity committed among people on a schedule. When those patterns hold, the group gains leftover capacities that isolated individuals do not have. Culture is fed by bodies, attention, surplus, and trust. It emits coordination. When those arrivals stop, or when people are spent faster than they can be renewed, the group thins. Culture is another floor of the same picture, still dependent on the minds and bodies below it. Public accounts of this wider arc include Carl Sagan’s telling of the story from cosmos to human curiosity, and Bobby Azarian’s more recent continuous history of how complexity builds (Sagan 1980; Azarian 2022).
+On the stairs Ada has noticed that she forgot the bread.
+
+She was not looking at bread. She was looking at stairs. But she carries a map of the evening, and there was a hole in it where the bread belonged. Out of billions of nerve cells that take hold of each other, something has come that can think about what is not there.
+
+It rests on everything below. With no water for a day, she would find it hard to follow a sentence. With no sleep for two days, she would forget more than bread. Terrence Deacon has written a long account of how a mind can come out of matter without being anything other than natural (Deacon 2012). The next chapter stays on this floor.
+
+### A Table
+
+Is Ada the top floor?
+
+At eight o’clock there are six of them, and there is bread, because one of the guests has thought of it.
+
+This is a floor as well. Six people have come at the same hour to the same place. They have done it on the first Friday of the month for years. At this table people have found jobs, and one of them stopped drinking. None of the six could have made that happen alone. It appears when they meet, and it would be gone if they stopped coming.
+
+A whole culture is made in this way, with many more tables. It lives on people’s bodies, their attention, what they can spare, and their trust. What it gives them is that they can act together. The long story from the first protons to tables like this one has been told well by others (Sagan 1980; Azarian 2022).
 
 ## What Rests on What
 
-From the tight binding of quarks into protons, through atoms, molecules, cells, organs and physiological systems, the living body, mind, and shared human practices, the same picture repeats. Parts interact with limited capacity; that capacity is committed among them again and again; a more reliable regularity forms and holds; leftover capacity at the whole may allow participation at the next scale; and, unless the inside is already closed, feeding must keep arriving. Each level rests on what holds below it and unlocks possibilities the lower level did not possess.
+So there is one glass of water, and there are many floors. On each of them parts hold each other, and something appears that they could not be alone. It becomes a part in its turn.
 
-That direction of support is the load-bearing fact of the hierarchy. Lower regularities support higher ones; higher ones do not, in the same sense, support the existence of the lower. It often looks as though a higher layer such as culture supports the people who live inside it, because those people eat, work, and raise children under its arrangements. The nuance that is easy to miss runs the other way: people support the culture. Their bodies, attention, surplus, and trust keep it above threshold. What the culture supports in return is a quality of life — a standard of living, a coordinated form of shared life — and the person-as-meaning others learn to meet: language, roles, maps. A newborn lands inside that envelope. The organism underneath still has to be fed from below. If the culture thins, the standard of living thins with it, and only then may bodies, households, or population regularities weaken as a secondary consequence. Chapter 5 returns to this sorting with a practical criterion for deciding what supports what.
+Do the floors all matter in the same way? Could any of them be taken away?
 
-Herbert Simon showed how complex systems become workable when they are organised in levels — hierarchies in which the parts hold together more tightly inside than across, so that the whole can be understood and sustained in stages (Simon 1962). George Ellis has developed related arguments about how higher levels can shape what happens below while remaining consistent with the physics underneath (Ellis 2012). Both lines of work develop the same hierarchical picture: upward dependence for existence, with higher organisation able to constrain and select among lower interactions without floating free of the levels underneath.
-
-**Figure 13: The Floors**
+**Figure 14: The Floors**
 
 ![The Floors](/images/book/figure-the-floors.jpg)
 
-*Figure 13: Each floor rests on the one below it and can do something the lower floor could not.*
+*Figure 14: Each floor rests on the one below it and can do something the lower floor could not.*
 
-**Figure 14: When a Lower Floor Fails**
+The floors are not equal in one respect. If the table stopped meeting, there would still be six people. If the people were gone, there would be no table. The water would go on without Ada, and Ada would not go on without the water. **Lower things hold up higher ones.** Higher things do not hold up lower ones in the same way.
+
+**Figure 15: When a Lower Floor Fails**
 
 ![When a Lower Floor Fails](/images/book/figure-when-a-lower-floor-fails.jpg)
 
-*Figure 14: What rests above the break weakens. What lies below it remains.*
+*Figure 15: What rests above the break weakens. What lies below it remains.*
+
+This is easy to miss with culture, because it seems to be the culture that keeps us alive. We eat, work, and bring up children by its arrangements. But it is people who keep it going, with their bodies, their attention, and their trust. What it gives back is a way of living that none of them could have alone, and a place in it: a language, a role, a name that others know. A newborn child arrives inside all of this, and she still has to be fed from below. If the culture grows thin, that way of living goes first, and the bodies feel it afterwards. Chapter 5 comes back to this, and gives a way to tell what holds up what.
+
+The upper floors are not helpless. They can shape what happens below, as Ada’s plan for the evening sent her legs back down the stairs. They do it with what the lower floors give them. Herbert Simon showed why lasting things are so often built like this, in levels whose parts hold together more tightly inside than between (Simon 1962). George Ellis has followed how a higher level can direct a lower one without breaking any of its laws (Ellis 2012).
 
 ## The Tree of Answers
+
+If each floor grew out of the one below it, did it all have to happen? It can look like that from the top. Seen from below, it is quite different.
 
 Everything in this chapter can now be put into one picture.
 
@@ -249,11 +311,11 @@ At the bottom are protons. Early in the universe, particles met in countless way
 
 Those meetings gave atoms, about a hundred kinds. Atoms met and gave molecules, in many millions of kinds. Some molecules met in a way that could feed and copy itself, and life began to branch. Each answer rests on the answers below it, which only had to hold long enough to meet the right ingredients.
 
-**Figure 15: The Tree of Answers**
+**Figure 16: The Tree of Answers**
 
 ![The Tree of Answers](/images/book/figure-the-tree-of-answers.jpg)
 
-*Figure 15: Every solid dot is an answer that held. Around each stand the meetings that led nowhere and the arrangements that did not last.*
+*Figure 16: Every solid dot is an answer that held. Around each stand the meetings that led nowhere and the arrangements that did not last.*
 
 Two things change on the way up. The kinds become more numerous, because there are more ways to combine. And there is less of each, because each has more steps behind it.
 
@@ -267,20 +329,20 @@ Ilya Prigogine’s work on order under flow and fluctuation, and Stuart Kauffman
 
 ## From Hierarchy to Mind
 
-The hierarchy is that picture, repeated: reliable regularities depending on lower ones, scale after scale, leftover capacity opening the next floor, feeding keeping open floors alive. Meaning, in the sense used in this book, grows from this kind of durable organisation. When valuable regularities hold — fed by lower ones, still receiving what they depend on — they support new forms of life, relationship, and culture. The next chapter takes up the mind level in detail: how brains form world-models under limited capacity, and how learned regularities become meaning.
+One picture has been enough for all of it. Parts spend their capacity on each other. Something new holds, and it has hands of its own. What is open has to be fed.
+
+In the Introduction, a meaning was a regularity that someone has learned to meet. This chapter has shown where the regularities come from. The next one goes to the floor where the learning is done. It begins in a kitchen, with a telephone.
 
 ## Key Takeaways
 
 - The model rests on four pillars: regularity, stability, interaction capability, and feeding.
-- The model is one picture: parts with limited capacity spend it on one another and become a new part; leftover capacity decides how much that whole can mix; open wholes need feeding.
-- The floors — proton, atom, molecule, cell, body, mind, culture — are examples of that picture, not a separate physics lesson.
-- Leftover capacity is variable: a proton or a full-shell atom mixes little and needs little further input; a cell, a body, or a group can do more and must be fed.
-- Cells leap beyond simple chemistry through proteins: folded shapes that recognise, bind, and respond with high specificity — and through ongoing exchange with what sits around them.
-- Food is a regularity that something else can break down and fit into its own structure. Food with few steps behind it is usually more plentiful and harder to gather; food with many steps behind it is easier to use and scarcer.
-- Interaction capability is a potential that a meeting brings to light. Connections that last take four forms: eat, use, share, and fuse.
 - Lower means what holds a thing up now. How the thing came to be is a separate question.
-- Capacity committed among parts again and again is what lets a regularity hold and support further organisation.
-- Higher levels depend on lower regularities; when feeding fails, the stack thins. Support runs from lower to higher: people feed culture; culture forms persons as meanings and sustains a quality of life.
+- Food is a regularity that something else can break down and fit into its own structure. Food with few steps behind it is usually more plentiful and harder to gather. Food with many steps behind it is easier to use and scarcer.
+- From a settled place, the way to a better one usually begins by going down.
+- Interaction capability is a potential that a meeting brings to light. Connections that last take four forms: eat, use, share, and fuse. A connection that keeps being repeated is a bond.
+- To hold makes it possible to join. There has to be a meeting as well, and most protons never had one that lasted.
+- Parts with limited capacity spend it on one another and become something new. What is left over decides how much the new thing can join.
+- There are two ways to last: by being closed, or by being renewed. What is renewed has to be fed.
+- Each floor, from the proton to the shared table, rests on the one below it and can do something that the lower one could not.
+- People feed culture, and culture gives them a way of living and a place in it.
 - The Grand Search is the endless meeting and testing of arrangements. Few answers hold, and each one that holds becomes ground for the next.
-- The body is a mid-level expression of this hierarchy. Its regularities make higher psychological and social regularities possible.
-- The same architecture that builds a proton or a cell also builds the shared practices that sustain human life.

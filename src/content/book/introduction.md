@@ -29,6 +29,8 @@ The same is true for a machine. It can store the sentence about furniture and re
 
 ## One Word, Two Families
 
+If a meaning is learned by meeting something, does everybody learn the same one?
+
 When Sara is seven, her friend Mina invites her to dinner. At Sara’s home there are four people at the table, and you ask before you leave it. At Mina’s there are eleven. Everybody talks at once, an uncle sings, and people take food from each other’s plates.
 
 Both girls say “family”. The word goes from one to the other without any trouble. What it stands for does not go with it. Each of them has learned it at her own table.
@@ -36,6 +38,8 @@ Both girls say “family”. The word goes from one to the other without any tro
 A word is a handle. It is easy to pass on, and it lets people point to something together. But two people can hold the same handle and have different things in their hands. Many quarrels between adults begin like this. Both say “respect”, or “success”, or “home”, and each of them is thinking of what they have met.
 
 ## A Person Is a Meaning
+
+Chairs and families are things we meet again and again. So are people. Can a person be a meaning?
 
 Mina and Sara are over thirty now, and they are still friends. Mina knows how Sara sounds when she says that she is fine and is not. She knows that Sara will be ten minutes late, and that she will come.
 
@@ -48,6 +52,8 @@ So in this book, meaning is wider than the meaning of words, and wider than a fe
 It also happens the other way round. A name can stay when what it stood for has almost gone. The sign above a company’s door is polished every week, and inside nobody answers the telephone. To see what something means, it helps to look at what is still happening under the name.
 
 ## How a New Meaning Grows
+
+Where does a new meaning come from, if it was not there before?
 
 Sara meets Adam, and after a year they rent a flat together. Their friends begin to say “Sara and Adam”, as if it were one word. Invitations arrive with both names on them. They are a couple.
 
@@ -65,6 +71,8 @@ A team can grow like this, or a dinner that the same friends eat together every 
 
 ## The Thread, Simply
 
+Why does “us” last in one flat, and not in the one next door?
+
 Sara and Adam have only so many hours in a day, and only so much energy and patience. This book calls that limit **capacity**. An evening that goes to work does not go to “us”. What they have together lasts because each of them keeps spending some of that capacity on the other, again and again.
 
 And “us” does not float. It rests on other things: two bodies that have slept, enough money for the rent, an hour in which to talk. When these begin to fail, “us” begins to fail with them, even if nobody has stopped loving anybody. Things that rest on each other in this way are called a **stack** in this book.
@@ -80,6 +88,8 @@ I call this way of looking **The Thread**. People who learn to see these regular
 It is quickly said, and it is hard to use. Sara would agree at any time that what she has with Adam rests on sleep. It is much harder to see at eleven at night, in the middle of a quarrel. It takes practice to notice what a thing rests on, and what its warm name leaves out. If it stays unclear at first, keep the three lines in mind and read on.
 
 ## Why I Wrote It for Now
+
+People have always lived together, and most of them managed without a book about it. Why write one now?
 
 Sara’s grandmother did not have to ask what held her weeks together. There was a day for prayer and a day for washing. There were feasts and fasts, and songs that belonged to each of them. She knew whom to visit when someone had died, and what to bring. She had chosen very little of this. It carried her, and at times it was heavy. For some people around her it was too heavy.
 

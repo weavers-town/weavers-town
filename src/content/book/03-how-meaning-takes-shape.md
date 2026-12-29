@@ -2,109 +2,121 @@
 title: "How Meaning Takes Shape"
 chapter: 5
 label: "Chapter 3"
-summary: "Consider an ordinary morning."
+summary: "Maya’s phone rings while she is cooking."
 ---
 
 <!-- Generated from threads-of-meaning/manuscript/chapters/chapter-3-how-meaning-takes-shape.md by scripts/import-manuscript.py. Edit the manuscript, not this file. -->
 
-Consider an ordinary morning. The phone rings; one glances at the number, answers, and hears a voice promoting a service never requested. The call ends in irritation. Later the same day, further calls arrive — some legitimate, some again promotional. The next time the phone rings, one pauses before answering and checks the number first. Over a few days a pattern becomes visible: many of the promotional calls share a familiar signature in the display. A simple rule forms — if the display matches that signature, do not answer.
+Maya’s phone rings while she is cooking. She dries her hands and answers it, and a cheerful voice offers her a better price for electricity. The rice burns.
 
-The rule is imperfect; a legitimate call that happens to look similar may be missed. Even so, most of the unwanted interruptions fall away. A useful skill has formed: a recurring pattern was noticed in a noisy stream of events, the costly cases were sorted from the useful ones, and a reusable response was stored for the next appearance of that pattern. That episode is a miniature of a much older solution. Brains evolved to handle complexity by building an internal model of regularities, and those learned regularities become meaning.
+The next day it rings again, and again it is about electricity. On the third day she looks at the number before she answers. It begins like the others. She lets it ring. By the end of the week she does not think about it any more. A number that begins like that is not worth the rice.
 
-## Limited Capacity, Patterned World
+Nobody has taught her this rule, and she never decided on it. Something came back in much the same way, and she learned to meet it.
 
-Every living organism faces a basic challenge: the environment keeps changing, and survival depends on responding well enough, often enough. Organisms cannot interact with everything at once. Interaction capability is limited — limited energy, limited attention, limited time, and limited ways of sensing and acting — so interaction must be *selective*. The organism has to engage some parts of the world and ignore others, or it is overwhelmed.
+Sometimes she is wrong. One of those numbers was her dentist. But most evenings the rule works, and dinner is not burned.
 
-In simple conditions, direct reaction can suffice: a stimulus arrives and a fixed response fires. As the space of possible situations grows — more places, more other organisms, more contingencies — hard-wiring a separate reaction for every combination becomes impractical. Complexity outruns that strategy. The organism is small relative to the world; limited capacity meets open-ended contingency, and the strategy of response must change.
+This chapter is about what Maya did that week. It is very old, and it is where meaning takes shape.
 
-What makes a better strategy possible is a fact about the world itself. Reality presents a limited number of *stable* regularities. Situations fall into similar configurations: the same kinds of objects, threats, opportunities, and sequences appear again and again — not always identical, but similar enough to recognise. That is why learning is worth its cost. If every promotional call were unique in every respect, there would be nothing to learn and no rule could form. Because such calls tend to share a family resemblance, one classification can stand in for many cases. The same principle applies to faces, weather, predators, food sources, social signals, and the rest of ordinary life.
+## Too Much World
 
-Philosopher of biology Peter Godfrey-Smith has argued that cognition evolves largely for this reason: to help agents cope with environmental complexity that is still patterned enough to track (Godfrey-Smith 1996, 2002). When the world is both variable and regular, an organism that can detect recurring configurations gains a decisive advantage over one that can only fire fixed reactions. Limited capacity forces selective interaction; limited stable regularities make selective learning possible.
+Why have a rule at all? She could answer every call and see who it is.
 
-## From Sensing to World-Models
+There is always more happening around Maya than she can attend to. While she cooks there is the phone, the rice, a tap that drips, a car outside, a colour on the wall, and her son Leo, who is four and very quiet, which may be a bad sign. She has two hands and one mind. Chapter 2 called this limit capacity, and every living thing has it.
 
-This solution scaled up over evolutionary time. Even the simplest forms of life practice a primitive version of selective interaction. A single cell can detect a chemical gradient and move toward food or away from harm. Detection and directed response are present; what remains thin is persistence — little that outlasts the moment of contact as a reusable map.
+So a living thing has to choose. It has to answer some of what happens and let the rest go by. In a simple world a few fixed answers would be enough. In a world like ours there are far too many different cases to have an answer ready for each of them.
 
-As multicellular animals became more complex — more parts to coordinate, more situations to navigate — pure local reaction stopped being enough. Specialised cells for signaling evolved into nervous systems: infrastructure for carrying information quickly across a body, coordinating action, and holding a regularity longer than the moment of contact. Early forms of this infrastructure remain visible in simple nerve nets; later forms concentrate processing into ganglia and brains.
+What saves us is that the world repeats itself. No two calls are the same, but the calls about electricity are alike. No two dogs are the same, and no two storms, and no two bad moods of a tired child. Yet they come in kinds, and what worked with one will often work with the next. If every case were entirely new, there would be nothing to learn. If every case were the same, there would be no need to. We live between the two. The philosopher Peter Godfrey-Smith has argued that this is largely why minds evolved: they help living things to deal with a world that is complicated and still has patterns in it (Godfrey-Smith 1996, 2002).
 
-The same principle appears at small scale. The tiny nematode *C. elegans* has only a few hundred neurons, yet it can learn from experience — associating cues with outcomes and retaining those associations for limited periods (Ardiel and Rankin 2010). That is a miniature world-model: detect a recurring configuration, hold it, and let later action depend on what was held. Memory is limited and the categories are few, yet the architecture is continuous with what follows.
+## A Very Old Answer
 
-As bodies and environments grew more demanding, organisms invested further in that architecture. Larger and more centralised nervous systems could keep more regularities, for longer, and with finer distinctions. Prediction, planning, and rich categorisation extended an old purpose. Research on predictive brains has developed the same point in detail: complex human modeling grew from simpler loops of sensing, error correction, and adaptive control already present in earlier animals (Pezzulo, Parr, and Friston 2022).
+Did this begin with us, and with telephones?
 
-## The World-Model
+A single cell can already do a little of it. It can sense food in the water and swim toward it. But it keeps almost nothing. When the moment has passed, there is hardly anything left in it of what it met.
 
-That machinery is what we now call a world-model: an internal map of the regularities that matter — what tends to go with what, what predicts what, what is safe, what is food, what is danger. The brain *decouples* the organism from raw sensory flux. Between sensing and action sits a model; evaluation and categorisation mediate what the body does next.
+A tiny worm called *C. elegans* can do more. It has a few hundred nerve cells, and it can learn that a certain smell comes before food, and remember it for a while (Ardiel and Rankin 2010). That is Maya’s rule on a very small scale. Something returned, it was kept, and the next time the animal acted differently because of it.
 
-The loop works roughly as follows:
+From there it is a long road, but the direction stays the same. Larger nervous systems can keep more, keep it for longer, and tell finer differences apart. Research on the brain describes our own planning as something that grew out of these simple loops of sensing, acting, and correcting (Pezzulo, Parr, and Friston 2022).
 
-1.  **Sense** — something arrives from the environment (a ring, a face, a sound, a change in light).
-2.  **Evaluate** — the brain compares that input to what it has already learned.
-3.  **Categorise** — it places the input relative to known regularities (wanted call / promotional call; safe / unsafe; familiar / novel).
-4.  **Act from the model** — it sends forward the response already associated with that category (answer, ignore, approach, withdraw).
+## The Map Inside
 
-A glance at the screen before answering is a small everyday instance of the same mediated loop.
+Something is kept, then. What is it like, and where is it?
 
-Contemporary neuroscience describes this architecture in predictive terms. The brain maintains an internal model of how sensory input is produced, predicts what should arrive next, and updates when prediction fails — a line of work associated especially with Karl Friston, Andy Clark, and related accounts of predictive processing (Friston 2010; Clark 2013; Pezzulo, Parr, and Friston 2022). Control theory has long formalised a related claim: a good regulator of a system must, in some sense, be a model of that system (Conant and Ashby 1970). Across these traditions the core insight is the same: effective action in a complex world depends on carrying a usable internal image of how that world is structured.
+At night Maya goes down to the kitchen in the dark. She does not count the stairs. Her foot knows where each one will be. On the last step she puts it down a little too hard, because she thought there was one more.
 
-A model pays for its cost only if it can be *reused*. If the organism must rebuild its map from scratch in every moment, there is no advantage — only extra work. The model must be persistent enough to guide many actions before it needs major revision. Memory and habit keep that map stable enough to act on.
+For an instant she feels the stair that is not there.
 
-Because action is routed through the model, the quality of action depends on the quality of what has been learned. If the categories track stable regularities in the environment, the organism acts efficiently without rebuilding the map every moment. If the model is wrong, outdated, or incomplete, the organism may still act with confidence while the action misfires. The spam rule that blocks a legitimate number uses the same architecture as the rule that protects an uninterrupted morning; the difference is the map.
+That stair was in her. She carries a whole house inside her, and she walks through that one, and most of the time it agrees with the one made of wood. This book calls it a **world-model**, or simply a map: what goes with what, what follows what, what is safe, what is food, and what is trouble.
 
-Memory is limited as well. The organism cannot carry a full copy of the world, so a useful map must strike a balance: *compact enough to hold and reuse*, and *accurate enough that mediated action still works*. Too bulky, and it will not fit in limited capacity; too crude, and the actions it licenses will fail. That tradeoff is the condition under which thinking becomes possible at all. When maps are later shared between people — as worldviews and ideologies — the same balance reappears at a larger scale.
+Many scientists now think that the brain works in this way all the time. It keeps a model of what is out there, it expects what will come next, and it pays attention mostly when it turns out to be wrong (Friston 2010; Clark 2013; Pezzulo, Parr, and Friston 2022). Engineers came to a related idea from another side. Whatever controls something well has to contain, in some form, a model of it (Conant and Ashby 1970).
 
-## Map and Territory
+So between the phone and Maya’s hand there is a map. The phone rings. She compares it with what she knows. She puts it with the others of its kind. Then she does what belongs to that kind, and lets it ring. It takes less than a second, and what she does is only as good as the map. The rule that saved the rice is the same rule that missed the dentist.
 
-What any mind can hold, teach, or argue about is always a model. Reality — what holds whether or not anyone is watching — is not the same thing as the picture of reality inside a skull. The map is not the hill.
+A map has to be small enough to carry. A map of the city that was as large as the city would show everything, and nobody could unfold it. It also has to be true enough, because a small map with the bridge in the wrong place will put you in the river. Every mind lives with this trade. It keeps as little as it can, and enough to get home.
 
-The hierarchy of regularities — capacity committed among parts, stability, new capabilities, dependence on lower levels — is a *scientific world-model*: among the best shared, tested compressions currently available of how the world is structured. It earns its place by prediction, correction, and public check. It is still a map drawn by limited minds.
+## The Map and the Hill
 
-How accurate is that map? Accurate enough to build, heal, navigate, and coordinate at the scales we actually live. Like every serious model before it, it may later turn out to be incomplete or wrong in places that matter. A usable life still requires living by a map long enough for habits, plans, and shared work to form — jumping maps at every new sketch dissolves the stability a model is meant to give.
+What happens when the map says one thing and the world says another?
 
-A few kinds of mind-content stay distinct:
+In the summer Maya takes Leo walking in the mountains. The map shows a path along the side of a hill. They come round a corner, and the path is gone. In the spring the slope came down, and there is only loose stone.
 
-- **Reality** — regularities that hold whether or not we model them well.
-- **Scientific world-models** — our strictest public maps of those regularities so far (the hierarchy of regularities among them).
-- **Other maps and practices** — craft knowledge, tradition, moral language, untested belief: meaningful and sometimes useful, with looser or different coupling to error-correction.
-- **Known imaginings** — stories and beings held as story rather than as outdoor natural history.
+She looks at the map again. The path is still there, a neat red line.
 
-What minds *can carry* is always a model — including the numbers and labels later fed into machines. Under a good model, the world keeps answering back; under a weak or playful one, something else is being stabilised — story, identity, coordination — or nothing reliable at all. A metric, like a word, is a handle on a regularity; when the regularity thins, the handle can still look precise.
+The map is not the hill. It is easy to agree with this and hard to remember, because we never see the hill without some map. Everything that we know, teach, or argue about is a map that someone has made. What is there goes on being there whether the map shows it or not.
 
-When maps leave a single mind and become public — as cosmologies, myths, crafts, standards, and shared stories — accuracy is no longer the only value that keeps them in place. The next chapter takes up how maps become public, how widely they are carried, and what replacement with a path requires.
+Some maps are checked much harder than others. Science is the work of checking them on purpose, in public, by people who would be glad to find the mistake. Its maps are the best we have of how the world is built, and the picture in Chapter 2 is taken from them. They are still maps. Some of them will turn out to be wrong in places that matter, as good maps have before.
 
-## From Patterns to Meaning
+Nobody can wait for a perfect one. Maya needs a map today, and it has to stay the same for long enough that she can learn to walk by it. She does not throw it away because of one path. She draws a line through the path, and they go round.
 
-Each regularity that is noticed, classified, and stored becomes a unit of usable expectation — the seed of meaning. From early life the brain collects evidence about what is stable, what is safe, what belongs together, and what to expect next. That evidence arrives through repetition: the same face, the same voice, the same warm presence. A child does what the phone rule does — noticing what recurs, sorting what helps from what harms, and storing a reaction that can be reused. Over years the model grows richer. “Dog” is learned as a dense cluster — movement, warmth, unpredictability, certain sounds — together with a felt sense of how to act around it: approach, play, caution.
+## A Dog, and What “Dog” Means
 
-A concept is what remains after many encounters settle into one usable expectation. Bird after bird, the mind begins to know what to look for: wings, motion, song, fragility, habitat. Work on categorisation and grounded concepts, including Eleanor Rosch’s prototype research and Lawrence Barsalou’s account of concepts as simulation-ready knowledge, has made this practical picture precise (Rosch 1978; Barsalou 1999). Concepts are compressed regularities that let a limited mind operate inside a complex environment.
+So a mind carries a map. But this chapter promised to be about meaning. What does a map have to do with what a word means?
 
-By adulthood most people carry a detailed internal map of what holds, what is possible, what matters, how the social world works, and who they are within it. That map is a *constructed* model, assembled piece by piece through pattern recognition and repeated experience. Meaning, at this level, is what those learned regularities have become inside the organism: stable expectations that guide selective interaction with the world.
+When Leo was one, a dog was a large warm thing that knocked him over. Then there was a small one that ran away from him, and one behind a fence that made a terrible noise. Each time he learned a little more about what to do: hold out a hand, stand still, step back.
 
-## The Brain as Simulator
+By the time he can say “dog”, the word has all of this in it. It holds a shape, a smell, a sound, and what his body gets ready to do. Studies of how people sort the world into kinds have found much the same. We learn kinds from good examples more than from definitions, and to think of a thing is partly to live through meeting it again (Rosch 1978; Barsalou 1999).
 
-The loop so far is driven largely by the stream of the outside world: input arrives, the model sorts, a learned reaction goes out. That supports ordinary action. Human brains add another arena. The human brain can run the loop *offline*. It can generate its own inputs — images, scenes, conversations, futures that have not happened — and treat those internal signals much as it treats sensory data from outside. On the basis of those self-generated stimulations it can rehearse actions, test outcomes, revise expectations, and refine the map it holds without waiting for the next event in the room. Ordinary language names this cluster of capacities planning, imagination, daydreaming, worrying, hope, counterfactual thought, and creative design.
+That is what the Introduction called a meaning. Here we can say where it lives. Out in the street there is the regularity, which is dogs. In Leo there is what he has kept from meeting them. **A meaning is a regularity that has been learned, so that it changes what the learner expects and what the learner does.**
 
-**Figure 16: Brain as Simulator**
+A grown person carries many thousands of these. They fit into each other and hold each other up: what a dog is, what a promise is, how people behave at funerals, what sort of person I am. Together they are the world that a person lives in.
 
-![Brain as Simulator](/images/book/figure-brain-as-simulator.jpg)
+## Trying It Out First
 
-*Figure 16: The brain decouples input from action, creating space for mental simulation, prediction, and rehearsal.*
+Is the map of any use when nothing is happening?
 
-Neuroscience describes the same capacity as mental simulation and mental time travel: the ability to decouple from the immediate present, reconstruct past experience, and project possible futures in order to guide present choice (Schacter, Addis, and Buckner 2007; Suddendorf and Corballis 2007). Hierarchical predictive models make this natural: once a generative model exists, it can be run forward without new external evidence, then updated when the imagined path is compared with what later occurs (Clark 2013; Pezzulo, Parr, and Friston 2022). The brain is a simulator that can *feed itself* provisional worlds and learn from the results.
+It is two in the morning, and Maya is awake. Tomorrow she has to tell her sister that she cannot lend her the money.
 
-Human meaning-making therefore includes a second arena: an internal world that can be inhabited while the outer world is quiet. One can notice that one is thinking; watch a plan form, reject it, invent another, and only then act. Work on perceptual decoupling and meta-awareness describes how attention can leave the present scene and inspect the contents of the mind itself (Schooler et al. 2011). Much of human meaning is assembled in that inner space before it becomes behaviour, story, law, or shared practice.
+She says it one way, and in her head her sister cries. She says it another way, and her sister says “I knew it” and hangs up. She tries a third time and begins with the summer when they shared a room. Her heart is beating faster. Nothing has happened. The room is dark, and nobody has said a word.
 
-Simulation itself is graded across life. Many animals show forms of planning and flexible foresight. What is unusually developed in humans is the *breadth, duration, and social sharing* of offline simulation — especially when language lets imagined worlds be held and traded with one another. The inner world remains a model throughout: it can refine the map, and an imagined future rehearsed often enough can carry the force of a rule learned from experience. Simulation multiplies the power of the world-model while still depending on the map’s accuracy.
+This is the other thing that the map makes possible. It can be used when nothing is there. The brain can run it by itself, make its own events, and see what comes of them, and the body answers almost as if they were real. We call it planning, or worrying, or daydreaming, or hoping. Scientists call it simulation, and they have found that we use much the same machinery to imagine a future as to remember a past (Schacter, Addis, and Buckner 2007; Suddendorf and Corballis 2007).
 
-That is why a dragon can be fully meaningful — shapes, stories, fear, many cultural forms — with no dragon in the wild. The regularity lives in simulated and shared mind-space. Meaning does not wait for a counterpart on a hillside. The same power builds scientific models of atoms and galaxies: compact descriptions we can hold, test, and revise. Both are mind-content. What differs is how tightly each is coupled to error-correction against the world. A dragon can hold as story. A map that claims the outdoor world has to keep answering when the outdoor world pushes back (Sagan 1995).
+**Figure 17: Trying It Out First**
 
-Mind sits higher in the hierarchy and rests on the living body. Human world-models are living internal environments that can be stimulated, inspected, and revised — which is why human meaning can outrun the moment, for better and for worse. The next chapter follows what happens when those simulated and learned maps leave a single mind and become shared.
+![Trying It Out First](/images/book/figure-trying-it-out-first.jpg)
+
+*Figure 17: The brain can run its map before anything happens. Two of these conversations will never take place, and she has learned from both.*
+
+It is a remarkable thing to be able to do. A mistake made in the dark costs a few hours of sleep. The same mistake at her sister’s table could cost years. Other animals can plan too, some of them well. What seems unusual in us is how far ahead we do it, for how long, and that we can tell each other about it. We can also catch ourselves at it. Maya can notice that she has been having the same conversation for an hour, and turn over (Schooler et al. 2011).
+
+## The Dragon
+
+And if a mind can make its own events, can it also make things that were never there?
+
+Leo is awake as well. There is a dragon behind the curtain.
+
+Nobody has ever met a dragon, and Leo knows a good deal about them. He knows how they breathe, what they guard, and which of them can be talked to. “Dragon” is as full of meaning for him as “dog”. What he has met, again and again, is the story.
+
+So something can have a meaning without being out there. A dragon lives in stories, and it can live there very well. The trouble begins when a map claims to show the hill. If someone says that there is a dragon in the garage, we may go and look (Sagan 1995). A story has to hold as a story. A map of the world has to hold when the world pushes against it.
+
+Maya pulls the curtain back, and they look together. Then she closes it, because Leo has asked her to. He says that the dragon prefers it dark.
+
+In that moment the dragon has moved. It was in one mind, and now it is in two. What happens when a map is shared is the subject of the next chapter.
 
 ## Key Takeaways
 
-- Limited interaction capability forces selective engagement; stable regularities in the environment make learning those selections possible.
-- Nervous systems evolved as graded machinery for that problem: from thin detect-and-react loops, through limited animal learning, to deep reusable world-models.
-- A world-model mediates action: sense → evaluate → categorise → act from what is already learned.
-- Action is only as good as the model; under limited memory a usable map balances compactness and accuracy — the same balance later shapes shared worldviews.
-- The map is not the hill: what we hold is always a model. Science is among our best shared maps of reality so far — accurate enough to use, still revisable.
-- Each regularity noticed and stored becomes a seed of meaning: a usable expectation that shapes what is noticed and how one responds.
-- Human minds can also run the model offline; that capacity is unusually broad, durable, and socially shareable, and it is where much human meaning is assembled before it enters shared life.
+- There is always more world than a living thing can attend to. What makes it possible to live is that the world repeats itself in kinds.
+- A mind keeps what returns. A worm does it a little, and we do it a great deal.
+- Between what happens and what we do there is a map. We act by the map, so what we do is as good as what we have learned.
+- A map has to be small enough to carry and true enough to use. The map is not the hill.
+- A meaning is a regularity that has been learned, so that it changes what the learner expects and does.
+- We can also run the map when nothing is happening. That lets us try things out, and it lets us worry.
+- Something that exists only in stories can be full of meaning. A map that claims to show the world has to be tested against it.

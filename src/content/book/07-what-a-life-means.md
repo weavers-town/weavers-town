@@ -42,6 +42,8 @@ A **possibility** is something that can happen now and could not happen before. 
 
 ## What Keeps It Open
 
+Now that the bakery is there, does it stay?
+
 On a shelf in Nora’s kitchen stands a jar of flour and water, thick, grey, and full of bubbles. Yeast lives in it. Bakers call it a starter, and it is what makes her bread rise. Every morning she takes some out for the dough and puts fresh flour and water in. Bakers have a word for this. They call it feeding. If she forgets for a few days, the bubbles stop. If she forgets for long enough, the jar is dead.
 
 A stone on the same shelf would ask for nothing. Chapter 2 described these two kinds of things. Some hold by themselves. Others hold only while something keeps arriving.
@@ -53,6 +55,8 @@ There is a scene like this in *Through the Looking-Glass*. The Red Queen takes A
 And one person can only run so far. One winter Nora’s husband was ill, and she ran the shop alone on three hours of sleep. She burned the bread, and then her hand. The light in the window depended on her, and she depended on sleep.
 
 ## Good Times
+
+And if she stopped? How much would the town miss her?
 
 The town gets used to bread. After some years people cannot imagine a morning without it. Now it is true that the town needs bread.
 
@@ -66,11 +70,11 @@ Most of it would go. The queue would go first, and the café soon after. Someone
 
 But the two people who met in the queue are married by then, and they have a daughter. The girl who swept the floor for Nora at fifteen has learned how a kitchen is run, and she can run one anywhere. The fisherman has bought a better boat. None of this needs bread any more. It came through the shop, and it goes on without it.
 
-**Figure 20: What Goes On**
+**Figure 21: What Goes On**
 
 ![What Goes On](/images/book/figure-what-goes-on.jpg)
 
-*Figure 20: On the left, the shop is open, and several things have become possible. On the right, it has closed. Some of them end with it. Others go on by themselves.*
+*Figure 21: On the left, the shop is open, and several things have become possible. On the right, it has closed. Some of them end with it. Others go on by themselves.*
 
 ------------------------------------------------------------------------
 
@@ -82,21 +86,25 @@ So a possibility that has been opened can go three ways. **It can be kept open b
 
 ## The Tall Tree
 
+What happens when someone does the same thing, and does it far better?
+
 Nora’s daughter, Lena, grows up in the shop. When she takes it over, she sees something her mother never had time to look at. Most of the night goes into work that a machine could do. She buys a mixer, and then a larger oven. She opens a second shop, and a third. In the end she builds a small factory outside the town, and trucks bring its bread to a good part of the valley before dawn. Villages that never had a baker have fresh bread at seven. It costs less, and it is never late. It is a fine piece of work, and it makes a great deal possible.
 
 There are still other bakers in the valley. Most of them do well enough. But Lena’s second shop stands across the street from Tomas, who has baked for thirty years, and one spring he closes. He is not left hungry. He has a pension, and Lena’s bread is good. The town has all the bread it had before. But people who came to Tomas for bread also told him things, and he told them things back. At six in the morning nobody is at his door.
 
 In a young forest, light reaches the ground, and many things grow. Then one tree rises above the others and spreads. It takes in the light, and with the light it grows taller still. Birds nest in it that could not have nested before. Beneath it, small trees live in shade.
 
-**Figure 21: The Tall Tree**
+**Figure 22: The Tall Tree**
 
 ![The Tall Tree](/images/book/figure-the-tall-tree.jpg)
 
-*Figure 21: What takes in the light grows, and what is under it receives less.*
+*Figure 22: What takes in the light grows, and what is under it receives less.*
 
 For a shop, the light is the people who come in. Lena’s factory is a tall tree. A state can be one, and so can a large company, a wealthy family, or a machine. A tall tree protects. Under it the storm is weaker, and some of what lives there would have died without it. It opens possibilities that no small tree could open. And under it there is less light for anyone else who wants to begin.
 
 ## When Nothing Is Missing
+
+What is it like to be born under a tall tree?
 
 Now to Daniel. He grew up with three shops, a manager who runs them, and a factory that runs itself. One day they will be his. Almost everything he touches was made possible by someone else, most of it before he was born.
 
@@ -131,6 +139,8 @@ What is not yet possible does not show itself as missing. So a person can be sur
 A **practice** is a regularity that people keep on purpose. It keeps something possible that would otherwise fade, such as a strength or a song.
 
 ## Standing Without Her
+
+One thing that Nora made possible has not been told yet, and it had little to do with bread.
 
 When Lena was six, she stood on a box at the table, and Nora’s hands lay over hers in the dough. At ten she shaped the loaves alone, and Nora watched. At fourteen she looked up one morning and saw that her mother had left the room.
 
@@ -172,7 +182,9 @@ This is the meaning from the Introduction, seen from the other side. There, othe
 
 ## What We Wake Up To
 
-Daniel is sent to clear out the kitchen. On the shelf he finds the jar. It is flat, with grey water on top. He has seen his grandmother do this a thousand times, so he pours off the water and puts in some flour, and some water from the tap.
+And Daniel?
+
+He is sent to clear out the kitchen. On the shelf he finds the jar. It is flat, with grey water on top. He has seen his grandmother do this a thousand times, so he pours off the water and puts in some flour, and some water from the tap.
 
 The next day there are three bubbles.
 

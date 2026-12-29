@@ -305,9 +305,21 @@ Maynard Smith, John, and Eörs Szathmáry. 1995. *The Major Transitions in Evolu
 
 </div>
 
+<div id="ref-mcquinn2016" class="csl-entry">
+
+McQuinn, Matthew. 2016. “The Evolution of the Intergalactic Medium.” *Annual Review of Astronomy and Astrophysics* 54: 313–62.
+
+</div>
+
 <div id="ref-montevilMossio2015" class="csl-entry">
 
 Montevil, Mael, and Matteo Mossio. 2015. “Biological Organisation as Closure of Constraints.” *Journal of Theoretical Biology* 372: 179–91. <https://doi.org/10.1016/j.jtbi.2015.02.029>.
+
+</div>
+
+<div id="ref-pdg2024" class="csl-entry">
+
+Navas, S. et al. 2024. “Review of Particle Physics.” *Physical Review D* 110: 030001.
 
 </div>
 
@@ -338,12 +350,6 @@ O’Regan, J. Kevin, and Alva Noe. 2001. “A Sensorimotor Account of Vision and
 <div id="ref-ostrom1990" class="csl-entry">
 
 Ostrom, Elinor. 1990. *Governing the Commons: The Evolution of Institutions for Collective Action*. Cambridge University Press.
-
-</div>
-
-<div id="ref-pdg2024" class="csl-entry">
-
-Particle Data Group, S. Navas, et al. 2024. “Review of Particle Physics.” *Physical Review D* 110 (3): 030001. <https://doi.org/10.1103/PhysRevD.110.030001>.
 
 </div>
 
@@ -488,6 +494,12 @@ Sugiyama, Lawrence S. 2004. “Illness, Injury, and Disability Among Shiwiar For
 <div id="ref-suryanarayana2022" class="csl-entry">
 
 Suryanarayana, Shruti M., Brita Robertson, and Sten Grillner. 2022. “The Neural Bases of Vertebrate Motor Behaviour Through the Lens of Evolution.” *Philosophical Transactions of the Royal Society B: Biological Sciences* 377 (1844): 20200521. <https://doi.org/10.1098/rstb.2020.0521>.
+
+</div>
+
+<div id="ref-takenaka2020" class="csl-entry">
+
+Takenaka, A. et al. 2020. “Search for Proton Decay via p to e+ Pi0 and p to Mu+ Pi0 with an Enlarged Fiducial Volume in Super-Kamiokande i-IV.” *Physical Review D* 102: 112011.
 
 </div>
 

@@ -2,81 +2,113 @@
 title: "Shared World-Models"
 chapter: 6
 label: "Chapter 4"
-summary: "Each person carries a private world-model: an internal map of what tends to go with what, what predicts what, what is safe or dangerous, and what a word or gesture already means for that one life."
+summary: "It is eight in the evening, and the restaurant is full."
 ---
 
 <!-- Generated from threads-of-meaning/manuscript/chapters/chapter-4-shared-world-models.md by scripts/import-manuscript.py. Edit the manuscript, not this file. -->
 
-Each person carries a private world-model: an internal map of what tends to go with what, what predicts what, what is safe or dangerous, and what a word or gesture already means for that one life. That map was built from one sequence of contacts, and it remains private until it meets another mind. The claim of this chapter is that the decisive social step is what happens when such private models become *shared* — and that shared maps are what make communication, cooperation, and culture possible at scale.
+It is eight in the evening, and the restaurant is full. Ines turns with a hot pan in her hands and says one word, “behind”. Paul does not look round. He leans to the left, and the pan goes past his back.
 
-When two people try to talk, each arrives with classifications already running — what counts as urgent, what counts as rude, what a promise means, what “later” means, what is funny and what is dangerous. When those classifications largely match, talk becomes cheap: much of what matters never needs spelling out, a glance can finish a sentence, and a short phrase can carry a whole history. They exchange words while running compatible expectations. When the classifications diverge, the same words grow expensive. Each person may be sincere, even careful, and still miss the other. “Respect,” “family,” “success,” or “I’m fine” can point to different underlying regularities, so the talk feels slippery, repair takes time, and trust spends energy that matched maps would have saved.
+They have cooked beside each other for nine years. She can tell from the way he puts down a knife that table six has sent something back. He says “the usual”, and she reaches for the right one of eleven bottles.
 
-## Why Models Must Be Shared
+Tonight there is a new cook. Felix is good. He has worked in better kitchens than this one. When Ines says “behind”, he turns round to see what she wants.
 
-Among the strongest regularities in human life are *shared practices*: the stories, norms, rituals, and institutions that hold many people to the same expectations. Shared models are shared classifications and shared reaction rules — what counts as a threat, a friend, a duty, a success — stable enough that a group does not renegotiate reality at every encounter.
+She stops in time. The sauce does not. It is a small thing, and it costs them the sauce, a minute, and some of the good mood. All evening it goes on like that. Each of them has to say things in full, and explain, and wait. By eleven o’clock Ines and Paul are as tired as they usually are after two nights, and Felix is wondering whether they like him.
 
-The conversation between two people is only the smallest case. The same principle scales to a family, a team, a profession, a city, a tradition. When enough people share overlapping expectations, cooperation becomes possible at sizes no private map could support. Shared rules and expectations reduce friction, and trust accumulates because predictable behaviour is behaviour others can plan around (Berger and Luckmann 1966; Giddens 1984).
+All three can cook. Two of them share a map, and the third has another one.
 
-Sharing also solves a memory problem. No single mind can carry a full copy of the world. A culture externalises the map into language, ceremony, law, calendar, and story, so much of the model lives *between* people, in practices that outlast any one carrier. Each new person inherits orientation rather than rebuilding it from nothing. Most of a human map arrives that way: received, rehearsed, and lived long before anyone redesigns it. Without that shared layer, every household, team, and city would spend most of its energy re-establishing what counts, what is allowed, and what comes next.
+## When Maps Match
 
-## Compact Enough to Spread, Accurate Enough to Help
+How can two people share a map, when neither of them can see the other one’s?
 
-Limited memory forces a tradeoff inside one mind: a map must be compact enough to hold and accurate enough to act on. The same tradeoff reappears when maps become public. A worldview or ideology is, in this sense, a *shared map under limited minds*. It compresses a vast world into categories, stories, and rules that ordinary people can remember, teach, and live by. How powerful that map becomes depends on a few structural properties.
+Chapter 3 followed how one person builds a map from what she has met. It stays private. Nobody else can look into it. We find out how far another person’s map agrees with ours when we try to do something together.
 
-First, **compactness**. The more portable the map — the fewer core ideas needed to orient a day, a duty, a conflict, a future — the more people can adopt it. Compact models fit limited memory; they can be sung, ritualised, taught to children, and carried across generations without every person rebuilding the whole structure alone.
+When the maps match, talk is cheap. One word is enough, or a look. When they do not, the same words become expensive. Paul says “soon” and means four minutes. In the kitchen that Felix comes from, it meant “when you have finished that”. Both are careful and both are sincere, and the fish is overcooked.
 
-Second, **accuracy**. The better the map tracks stable regularities — what predicts outcomes, sustains health, enables cooperation, and supports durable construction — the more advantage it gives those who live by it. Accurate models turn selective interaction into effective interaction. At social scale as much as private, the map is not the hill. A shared story that depicts a world that does not hold can still last if enough sources and loyalties keep rehearsing it — and that maintenance still costs capacity. Cultures that prize facing what is so, in maps meant to guide real action, are often protecting that coupling.
+It is the same at home and at work. “I’m fine.” “We need to talk about money.” “He was rude to me.” People are often sure that they disagree, when they are using one word for two things that they have met in two different places.
 
-Third, **carriage**. Usefulness rises with how widely the map is already carried. An accurate and compact model held by a single person coordinates almost no one. As more people share the same classifications and expectations, the map becomes more valuable as infrastructure — strangers can rely on it, institutions can rest on it, and cooperation can scale. *How many* people carry a shared view is part of what makes that view powerful.
+After three months Felix leans to the left without looking round. No one has given him a lesson. He has met the same things that the others have met, often enough, and in the same room.
 
-That is why a better map cannot simply cancel an older one by being truer on paper. Value sits in accuracy *and* in adoption. A rougher picture held by a whole community may still stabilise more life than a sharper picture known only to a few. Where the cost of change outweighs the gain, or the path is too uncertain, people leave what still works in place — the way a country can keep an older system of measures long after a cleaner standard is available, because tools, habits, and institutions have already been cut to the old scale, and everyday life then pays a cost in conversion. Updating a public map is therefore less like flipping a belief and more like migrating a practice: what the old map was feeding — rhythm, belonging, moral clarity, institutions, daily expectation — does not vanish when someone sees a flaw. Drop the old picture without a path for those loads, and a vacuum opens even if the new map is better.
+## Between People
 
-Compactness and accuracy often pull in different directions. A simpler map can also be more useful when it cuts noise. Both matter — and both sit under the third fact of wide carriage. A map that is highly compact but poorly matched to reality can spread widely and still harm the people who carry it. A map that is finely accurate but too complex for ordinary memory may remain the property of specialists and never coordinate a household, a team, or a culture. Long-lived worldviews often survive because they found a workable balance: simple enough for many minds to hold, true enough that living by them produced lasting advantage — and, once adopted by enough people, valuable because that shared adoption itself made further coordination cheaper.
+So where is this shared map? Is it in Ines, or in Paul?
 
-Most inherited ideologies, cosmologies, myths, crafts, and folk biologies were built by people trying to keep life coherent with the tools and knowledge they had. Some became compact enough to travel and accurate enough, in their time and place, to help. Some of those maps were later set aside when contact with the world stopped answering them; others still organise daily life, even where a cleaner drawing would serve better — they continue to make life possible, often by a less tight route, because the map is already load-bearing. Still others became portable stories that drifted from the conditions that once made them useful. Seeing a better drawing — as a young person often does when new evidence refutes an old compression — is real progress. Structural change still needs a path for what the old map was holding. The practical questions are structural: *how compact is this map, how accurate is it, how widely is it carried, what does it actually stabilise, and what would have to hold before the old one can be released?*
+There is a great deal that Ines and Paul know together and that neither of them knows alone. It is in the way the shelves are arranged. It is on a card by the oven, with fat on it, in the handwriting of someone who left long ago. It is in the order in which things are done on a Friday. When Paul is ill, much of what he knows is still in the kitchen.
 
-> **What This Looks Like in Real Life**
->
-> An organisation’s culture is a shared world-model. It tells people what counts as good work, how conflict should be handled, what gets rewarded, and who belongs — the group’s classification rules and stored reactions. When that model is compact enough for everyone to hold and accurate enough to match the work people actually do, the organisation can move with low friction. When it is either too vague to guide action, or precise on paper but false in lived experience, every interaction costs more energy: each situation has to be negotiated as if it were new. Culture problems are almost always world-model problems — the shared map no longer balances portability and truth well enough for the work at hand.
+All of culture works like this. No single mind could hold what a town knows. So it is kept between people, in language, songs, laws, tools, recipes, and customs. A child who is born there does not have to begin at the beginning. Most of the map that she will use in her life is given to her, long before she could ask who drew it. When enough people have grown up with the same one, each of them can guess what the others will do, and trust becomes possible between people who have never met (Berger and Luckmann 1966; Giddens 1984).
 
-## Definitions: Standardising the Map Across Wider Circles
+## The Recipe
 
-Definitions matter more as the circle of people grows. Children learn “chair,” “food,” or “no” through repeated contact. The lived regularity comes first. The definition, when it arrives, is a later tool: a compact way to *point* at a regularity already known, so that others can be trained toward the same handle. That is why, when someone asks what a chair *means*, the first reach is often a dictionary entry — a portable handle — rather than the years of sitting, pointing, and using that taught the word its weight.
+All of this works as long as everybody is in the same room. What if they are not?
 
-No one can live through every regularity the culture needs them to understand. Sometimes the definition itself is the entry point: a person reads the compact description, runs a simulation of the missing experience inside the mind, and builds a usable meaning without having met the thing in full. The brain as simulator now serves the social work of shared maps. The definition still points; the inner rehearsal supplies enough contact for the map to take hold until real encounter can correct or deepen it.
+The restaurant does well, and the owner opens a second one in another city. The fish stew is what people come for, so the stew has to be the same.
 
-Between two people who already share a life, much alignment can happen without formal definitions, because shared history, tone, and private shorthand do the work. When the circle widens — a classroom, a profession, a legal system, a market, a scientific field, a nation — face-to-face overlap is no longer enough. Strangers must still coordinate, so they need portable pieces of the map that can travel without requiring each pair to rebuild shared experience from zero.
+Ines has never written it down. She sits at the table with a sheet of paper. “Some oil”, she writes, and stops. How much is some? She knows it in her wrist. “Cook until it smells right.”
 
-That is the social job of definitions, standards, codes, and agreed names. They *standardise* selected compressions so that many limited minds can aim at roughly the same category. “Meter,” “contract,” “citizen,” “diagnosis,” “inch,” “due date”: each is a shared handle that reduces renegotiation cost across people who will never sit at the same table long enough to grow a private language.
+It takes her a week. She buys a scale. “Some” becomes forty grams, and “until it smells right” becomes twelve minutes. When she reads it through, it seems to her that the stew is not in there. But a cook she will never meet, six hundred kilometres away, makes it on the first evening, and the guests know it.
 
-Definitions therefore sit inside the compact–accurate tradeoff. A good definition is compact enough to teach and accurate enough that people who use it still track the same underlying regularity. A bad definition is either too vague to coordinate anyone, or sharp on paper while pointing at the wrong thing in life. A shared word is also never a guarantee of a shared world-model: two people can both say “family” or “respect” and still be stabilising different underlying regularities. The name travels easily; the map underneath still has to be built, checked, and kept alive. Lived meaning comes first. Definitions are coordination technology for wider circles — one of the main ways private maps become public enough to scale.
+This is what a definition does. Ines and Paul have no need of one, because they have the stew itself in common. When the circle grows, and people have to work together who will never stand in the same kitchen, they need something small that can travel. A metre is such a thing. So are a contract, a diagnosis, a due date, and the word “citizen”. Each of them is a piece of a map, cut out and made the same for everybody.
 
-## When Shared Simulations Coordinate Behavior
+It is the lived thing that comes first, and the definition points to it. But the cook in the other city begins with the paper. He reads it, and tastes the stew in his imagination, as Chapter 3 described, and then he corrects himself at the stove. So a definition can also be a door. What is behind it still has to be met.
 
-The human brain can run its model offline — generating internal scenes, futures, and alternatives. That capacity becomes social once people can hand those simulations to one another. Through story, symbol, and agreement, imagined regularities can take on binding force in common life. Myth, religion, ideology, law, money, and nationality begin as concepts held in minds. When enough people treat them as binding, they become maintained social regularities — and they still need records, enforcement, and material arrangements if payments are to clear and courts to decide (Searle 1995; Guala 2016; North 1990).
+## What Makes a Map Travel
 
-This is a second level of organisation. First come the regularities we discover in the physical world; then come the regularities we create and maintain together in shared minds. Both shape behaviour, both constrain what people can do next, and both are constantly being built, rebuilt, and contested.
+Why do some maps travel, and others stay where they were made? Ines had to fail twice to find out.
 
-Sharing also multiplies mind-reading. We model the world, and we model other minds modeling the world — what others think, what they think about us, and what they expect us to do next. That layered awareness is one reason humans can live in large groups of non-kin. Storytelling is its portable form: internal simulations made transferable, carrying values and orientation across generations.
+Her first version of the recipe had nine pages, and it was exact. Nobody in the second kitchen read it to the end. Her second version was four lines, and everyone made a different stew. The third is one page, and it hangs beside the stove.
 
-Most inherited worldviews are shared maps developed over long periods through lived experience, ritual, and trial and error. They may diverge from today’s best scientific models, yet at the time of their formation they often represented the best available compression of how to live together. They became foundations on which whole societies were built — as beliefs and as regularities of daily life: rhythm, belonging, moral clarity, and a story about direction. That is why a shared model functions as public architecture that people inhabit. Change its explicit content, and much of the supporting structure may still continue. Drop the structure without a replacement, and the coordination it provided does not automatically reappear.
+Three things decide how far a shared map gets.
 
-## What Shared Models Make Possible
+**It has to be small enough.** People have to be able to remember it and to teach it to their children. A map that only an expert can hold will stay with the experts.
 
-- Overlapping world-models make communication cheap; that is why shared maps matter from two people upward.
-- Sharing externalises memory: culture holds more map than any one mind can carry, and coordination can scale.
-- Under limited memory, a worldview is judged by compactness, accuracy, and how widely it is carried — because a good map held by one person coordinates almost no one; a better map does not erase an old one without a path for what the old one still stabilised.
-- Definitions and standards are portable compressions for wider circles — they standardise selected meanings while lived regularity still comes first; a shared word still has to track a shared map.
-- When simulations are shared, invented regularities can take on binding social force — money, law, nation, myth — with consequences that structure daily life.
-- A shared model is load-bearing architecture people inhabit.
+**It has to be true enough.** The people who live by it must get home. A map can be small and inaccurate and still spread very far, because nobody has another one to compare it with.
 
-The next chapter names that way of seeing as The Thread and shows how ordinary stacks become readable. The chapter after that turns the reading into practice.
+**It has to be carried by others.** A language that only one person speaks is of no use, however beautiful it is. Every new person who learns it makes it worth more to all the rest.
+
+The faiths, customs, sayings, and crafts that have come down to us from long ago are mostly those that found some balance between the three. The people who made them worked with what they knew. In their time and place many of these maps were the best there was, and whole societies stood on them.
+
+The third point also explains something that annoys clever people. Someone draws a better map, and shows that it is better, and nothing happens. A country can go on using its old measures for a century after everybody knows that the new ones are simpler. Every ruler, every tool, every cookbook, and every pair of hands has been made to fit the old ones. A truer map in one head helps one person. A rougher one in a million heads gets the bread to the shops.
+
+## When the Shouting Stopped
+
+Suppose that a better map is there, and that everyone agrees to use it. What could go wrong?
+
+One spring the owner puts screens in the kitchen. Until then, orders were shouted from the door, and the cooks shouted back. Now they appear without a sound, in the right order, with the time beside them. There are fewer mistakes. It is a better map, and nobody disputes it.
+
+By the summer something is wrong, and it takes them a while to find it. The kitchen has become slow on busy nights. People run into each other. Two cooks have left.
+
+It was Paul who saw it. The shouting had carried the orders, and it had carried something else as well. From the voices, everyone had always known how the night was going. They heard who was in trouble. Someone would shout back a joke, and the worst half hour would pass. Nobody had ever put this on a list of what the shouting was for, because nobody knew.
+
+They keep the screens. And now, every half hour, Ines calls across the room, “How are we?”, and each of them has to answer.
+
+An old map usually holds up more than what is written on it. A young person who sees that some old belief is wrong is often right, and it is a real step forward. What the belief was carrying is another question. It may have given people a day of rest, a reason to visit each other, or something to say at a grave. When the old map is taken down in one night, these fall with it, even if the new one is better. Those who change a shared map and keep what it held usually do it the way the kitchen did. They find out what else it was carrying, and they give that somewhere to stand.
+
+## Things We Hold Up Together
+
+So far, all the maps in this chapter have been maps of something: a kitchen, a stew, an evening’s orders. Can people share a map of something that is not there?
+
+At the end of the evening the last guest puts a piece of paper on the table and leaves. Ines puts it in the drawer. Tomorrow a man will give her a box of fish for it.
+
+You cannot eat the paper. It is good for fish because the man believes that someone will take it from him, and that person believes the same of the next. There is no banknote in nature. There would be none if everybody stopped at the same moment.
+
+Chapter 3 ended with a dragon that moved from one mind into two. Money is like the dragon in one way. It began in the imagination. It is unlike the dragon in another. So many people act as if it were there that it can feed a family. The same is true of laws, borders, companies, marriages, and the restaurant itself, which is more than the building and more than the people who work there this year. They are real, and they are made of agreement. They also need more than belief. There have to be records, and courts, and someone who comes when a promise is broken (Searle 1995; Guala 2016; North 1990).
+
+So we live among two kinds of regularities. There are those that we found, like the river and the seasons. And there are those that we hold up together, which last as long as enough of us keep doing it. For a child born today there is hardly any difference. Both were there when she came.
+
+What makes the second kind possible is that we carry maps of each other. Ines knows what Paul will do. She also knows what he expects her to do, and he knows that she knows. On this narrow bridge nearly everything that people do together goes back and forth. Stories are how we strengthen it. In a story we can be someone else for an hour, and learn what we would have needed a second life to find out.
+
+## A House with Many Rooms
+
+A shared map is something that people live in. We move into it as children, and we learn where the doors are, and after some time we no longer see the walls. We see them again when we visit someone else’s.
+
+From inside, it is hard to tell which walls are holding up the roof. The next chapter is about how to find out.
 
 ## Key Takeaways
 
-- Shared world-models make talk and cooperation cheaper by aligning classifications and expectations.
-- Culture externalises the map so limited minds can coordinate beyond face-to-face familiarity.
-- Powerful shared maps balance compactness and accuracy, grow more useful as more people carry them, and call for migration rather than abrupt discard when a better map appears.
-- Definitions help standardise meaning across wider circles; lived regularity still comes first.
-- Shared simulations can become a second layer of social organisation that structures what people can do together.
-- Shared models are inhabited structures; change the labels alone and much of the architecture may still continue.
+- Each of us has a private map. When two maps match, a word is enough. When they do not, the same word is expensive.
+- People come to share a map by meeting the same things together, often enough.
+- Culture keeps much of the map between people, so that nobody has to hold all of it or begin again from nothing.
+- Definitions and standards are pieces of a map made small enough to travel. The lived thing comes first.
+- A shared map spreads when it is small enough, true enough, and carried by many. That is why a better map does not replace an old one by being better.
+- An old map often holds up more than what is written on it. What it carried needs somewhere to stand when it is replaced.
+- Some regularities we find, and others we hold up together, such as money and law. Those last while enough people keep doing it.
