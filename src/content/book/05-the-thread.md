@@ -2,20 +2,20 @@
 title: "The Thread"
 chapter: 7
 label: "Chapter 5"
-summary: "Zana looks at old houses for a living."
+summary: "Martin looks at old houses for a living."
 ---
 
 <!-- Generated from threads-of-meaning/manuscript/chapters/chapter-5-the-thread.md by scripts/import-manuscript.py. Edit the manuscript, not this file. -->
 
-Zana looks at old houses for a living. People call him before they buy one, or before they change one.
+Martin looks at old houses for a living. People call him before they buy one, or before they change one.
 
-This week it is a couple who want more light in their kitchen. They would like to take out a wall. They show him where the new table will stand. Zana nods, and then he asks for the key to the cellar.
+This week it is a couple who want more light in their kitchen. They would like to take out a wall. They show him where the new table will stand. Martin nods, and then he asks for the key to the cellar.
 
 He goes down with a lamp. He finds what the wall stands on. He goes up to the bedroom and finds what the wall holds up, which is the bedroom. Last, he goes outside in the rain and looks at the roof. A gutter has been blocked for years, and water runs down inside the wall. The wall looks fine. Nobody has looked after it for a long time.
 
 He has asked three questions. What does this stand on? What stands on it? Is anyone still looking after it?
 
-The couple live in the house, and they know it far better than he does. They know which stair creaks. What Zana has is another kind of knowledge. He knows how houses hold.
+The couple live in the house, and they know it far better than he does. They know which stair creaks. What Martin has is another kind of knowledge. He knows how houses hold.
 
 This chapter does the same with a life. A family, a job, a faith, a friendship, and a company are all things that people live inside. **The Thread** is the knowledge of how such things hold. The Introduction gave it in three lines:
 
@@ -27,27 +27,27 @@ It does not tell anyone which house to live in. It helps to see what a house is 
 
 ## Under, Up, and Feeding
 
-Zana’s three questions have names in this book.
+Martin’s three questions have names in this book.
 
 **Under** asks what a thing rests on, including what its name leaves out.  
 **Up** asks what is possible only while it holds.  
 **Feeding** asks whether time, attention, care, and money are still arriving, or whether the name is all that is left.
 
-They work on anything that people keep going together. We can follow Zana home and try them there.
+They work on anything that people keep going together. We can follow Martin home and try them there.
 
 ### Sunday Dinner
 
-On Sundays the whole family eats at Zana’s table. On the calendar it says “dinner, six o’clock”.
+On Sundays the whole family eats at Martin’s table. On the calendar it says “dinner, six o’clock”.
 
-Under it there is a good deal more. Somebody has shopped, and somebody has cooked. His wife, Tara, is a nurse, and she has changed a shift to be there. Everyone has slept enough not to turn hunger into a quarrel. And there are years behind it in which people came, so that they still expect each other to come.
+Under it there is a good deal more. Somebody has shopped, and somebody has cooked. His wife, Clara, is a nurse, and she has changed a shift to be there. Everyone has slept enough not to turn hunger into a quarrel. And there are years behind it in which people came, so that they still expect each other to come.
 
 What it holds up is easy to miss, because it happens beside the food. One Sunday his daughter puts down her fork and says that she is failing at school. She has known it for a month. She did not call a meeting about it. She waited for the one hour in the week when everybody would be sitting down. Bad news needs a place to land, and this family has one.
 
-Then there is the third question. Since the spring, two of them have had their phones beside their plates. Zana leaves early to answer messages. Nobody has cancelled anything. The calendar still says “dinner, six o’clock”. But less arrives each week, and one day there will be bad news and nobody will say it.
+Then there is the third question. Since the spring, two of them have had their phones beside their plates. Martin leaves early to answer messages. Nobody has cancelled anything. The calendar still says “dinner, six o’clock”. But less arrives each week, and one day there will be bad news and nobody will say it.
 
 ### The Body Below
 
-The phone is only half of the reason why Zana leaves the table early. He has taken on a large job, and he sleeps five hours a night. He thinks of it as something between him and his pillow.
+The phone is only half of the reason why Martin leaves the table early. He has taken on a large job, and he sleeps five hours a night. He thinks of it as something between him and his pillow.
 
 On Tuesday he shouts at his apprentice over a mistake that he made himself. On Wednesday he forgets a measurement that he has never forgotten before. On Sunday he looks at his phone because he is too tired to listen. Sleep turns out to be under all of it, his patience, his judgment, and his daughter’s hour at the table.
 
@@ -57,29 +57,29 @@ He says that he will rest when the job is done. That is a name with nothing arri
 
 He took the large job for the pay. At the end of the month a number appears on his account. It seems to be the most solid thing in his life.
 
-Under the number there are banks and laws he has never seen, and millions of strangers who treat the same number as worth the same tomorrow. Under it there is also the firm. The firm is people who hand work to each other, tools that are where they belong, and a bookkeeper who notices mistakes. As long as this holds, Zana can buy bread from someone who does not know him and does not need to trust him.
+Under the number there are banks and laws he has never seen, and millions of strangers who treat the same number as worth the same tomorrow. Under it there is also the firm. The firm is people who hand work to each other, tools that are where they belong, and a bookkeeper who notices mistakes. As long as this holds, Martin can buy bread from someone who does not know him and does not need to trust him.
 
 The firm had “Quality and Respect” painted on its vans this year. In the same year the bookkeeper left, and drawings began to arrive late. The number on the account has stayed the same so far. A number can stay the same for some time after what it measures has begun to fail.
 
 ### The Skill
 
-The firm may not be as solid as the number looks. Zana has something else to stand on, and that is his skill. He is good at his work, and he does not think of it as talent. Once a year he goes back to a few houses he has worked on, and he looks for cracks. It is an unpleasant afternoon. He finds some, and he changes how he works.
+The firm may not be as solid as the number looks. Martin has something else to stand on, and that is his skill. He is good at his work, and he does not think of it as talent. Once a year he goes back to a few houses he has worked on, and he looks for cracks. It is an unpleasant afternoon. He finds some, and he changes how he works.
 
 That afternoon is under his skill, together with a quiet hour in the morning to think, and rules that he keeps when a customer is in a hurry. A man he trained with has a better website. He does not go back to look.
 
 ### When a Faith Loosens
 
-Zana knows what happens when a wall comes out and nobody has been to the cellar first. He has seen it in his own family.
+Martin knows what happens when a wall comes out and nobody has been to the cellar first. He has seen it in his own family.
 
-His brother, Aram, no longer believes what they were both taught. It took him years. He still wakes before dawn, and for a moment he does not know why.
+His brother, Simon, no longer believes what they were both taught. It took him years. He still wakes before dawn, and for a moment he does not know why.
 
 What he left was more than a list of beliefs. It was a weekly room full of people who knew his name. It told him what to eat and when, what to do when someone was born, and what to say when someone died. When the belief went, he put all of it down at once. He had expected to feel free, and he did. He had not expected the evenings.
 
-Seen from the cellar, this is plain. The belief was one part of the wall, and many other things were standing on the rest of it. Aram could have asked what each practice was still holding before he stopped it. Some of them he might have kept until something else could carry the weight.
+Seen from the cellar, this is plain. The belief was one part of the wall, and many other things were standing on the rest of it. Simon could have asked what each practice was still holding before he stopped it. Some of them he might have kept until something else could carry the weight.
 
 ### The Chair
 
-The three questions do not need anything as large as a faith. They work on small things as well. In Zana’s kitchen there is a chair that his grandfather made. In the city museum there is one very much like it, behind a rope.
+The three questions do not need anything as large as a faith. They work on small things as well. In Martin’s kitchen there is a chair that his grandfather made. In the city museum there is one very much like it, behind a rope.
 
 The museum chair is made of the same wood and has the same name. Nobody sits on it. The kitchen chair has a tired body on it every evening. It stands in a room, in a home that stays in one place, among people who have all learned what it is for. When his daughter was two she pulled herself up on it. The word “chair” is the top of a stack, and in the museum most of the stack is gone.
 
@@ -91,7 +91,7 @@ The museum chair is made of the same wood and has the same name. Nobody sits on 
 
 ## The Best Drawing They Had
 
-The room that Aram left had held up a great deal, and still it did not fit him. This can sound like a contradiction. To Zana it does not, because he sees the same thing in walls.
+The room that Simon left had held up a great deal, and still it did not fit him. This can sound like a contradiction. To Martin it does not, because he sees the same thing in walls.
 
 He is often called to old houses with damp walls. Many of them have the same story. Long ago somebody covered the stone with cement, inside and out, to keep the water away. It was done with care, and it cost a good deal. The man who did it wanted his children to be dry.
 
@@ -101,9 +101,9 @@ Then someone came back from another village and did her wall with lime, as it wa
 
 The man with the cement had made no foolish mistake. He had used the best drawing there was. With only one drawing, a person can feel that something is not right. It is very hard to see that it is the drawing.
 
-Zana’s wife knows this from her own work. For ten years Tara worked nights, and she was tired, and so was everyone she knew. She thought that this was what being a nurse was like. Then for two months she had to stand in for someone on the day shift. She had not known that she could feel like that in the afternoon.
+Martin’s wife knows this from her own work. For ten years Clara worked nights, and she was tired, and so was everyone she knew. She thought that this was what being a nurse was like. Then for two months she had to stand in for someone on the day shift. She had not known that she could feel like that in the afternoon.
 
-The room that Aram left was built on a drawing too. It had been made in hard times, by people who had seen their families scattered. They wanted to keep everyone together, so they taught that those who leave are not spoken of. It did keep people together, for a long time. It did not fit Aram. He found that out in the city, when he met others who had left and still went home to eat with their mothers.
+The room that Simon left was built on a drawing too. It had been made in hard times, by people who had seen their families scattered. They wanted to keep everyone together, so they taught that those who leave are not spoken of. It did keep people together, for a long time. It did not fit Simon. He found that out in the city, when he met others who had left and still went home to eat with their mothers.
 
 So an old way of living can hold up a great deal and be inaccurate in some places, both at once. That says nothing against those who made it. It was meant to help, and often it did.
 
@@ -121,11 +121,11 @@ In a life it is easy to get them the wrong way round, because what is on top mak
 - When the feeding stops, which one fails first?
 - What becomes possible only while the lower one holds?
 
-One week in Aram’s life shows how it goes wrong. After he left the faith, he lost his job as well. For a week he had no money for food. He lives in a city, and on his way home he passed three shops full of bread.
+One week in Simon’s life shows how it goes wrong. After he left the faith, he lost his job as well. For a week he had no money for food. He lives in a city, and on his way home he passed three shops full of bread.
 
 It looks as if the shops and the wages were what held him up, and as if he fell because they were taken away. For him, that week, it was so. But follow it down. The wage rests on a firm, and the firm rests on people who get up in the morning. The bread in the window rests on a baker, a driver, a field, and rain. Law and money rest on all of them together, for as long as enough people go on trusting each other. **People feed culture.** They feed it with their bodies, their attention, what they can spare, and their trust. What culture gives back is a way of living that none of them could have alone, and it gives each of them a place in it, a language, a name, a trade. When it thins, that way of living goes first, and then bodies begin to feel it.
 
-The same holds inside one person. Aram used to know exactly who he was. He could have told you in one sentence. When the faith went, the sentence went with it, and then the job, and with the job the rest of the story he told about himself. What was left was a body that had to sleep, and a brother who stood at the door with a pot of soup and did not ask anything.
+The same holds inside one person. Simon used to know exactly who he was. He could have told you in one sentence. When the faith went, the sentence went with it, and then the job, and with the job the rest of the story he told about himself. What was left was a body that had to sleep, and a brother who stood at the door with a pot of soup and did not ask anything.
 
 Our story about ourselves feels like the foundation. It is closer to the roof. It can be lost, and it can be built again, as long as what is under it is still being fed.
 
@@ -153,7 +153,7 @@ A culture can also ask more of its people than they can give. For a time this wo
 
 So much depends on the cellar, and it is still what people forget first.
 
-Every few months someone asks Zana to add a floor. It is always the same conversation. They have drawings of the new rooms, and the view is wonderful. He asks about the cellar.
+Every few months someone asks Martin to add a floor. It is always the same conversation. They have drawings of the new rooms, and the view is wonderful. He asks about the cellar.
 
 People do this with everything they build. A couple promise each other a calmer home and go on sleeping five hours. A firm paints its values on its vans while the bookkeeper is leaving. A government promises more than the work and the trust below it can carry. Empires have done it, and so have churches and revolutions. The upper floor is talked about as if it were what matters, and the cellar as if it would look after itself.
 
@@ -163,17 +163,17 @@ Chapter 2 said that a proton holds by itself. No house does. No family or firm o
 
 ## The Drawing and the House
 
-Zana can be wrong as well, and he knows it. He always asks for the old drawings. They are useful. They are also wrong in places. One of them showed a pillar in the cellar where there was only a stack of boxes.
+Martin can be wrong as well, and he knows it. He always asks for the old drawings. They are useful. They are also wrong in places. One of them showed a pillar in the cellar where there was only a stack of boxes.
 
 Chapter 3 called such a drawing a map. The best maps we have are the ones that are checked against the world again and again and corrected, and science makes many of them. A story makes another kind. A dragon does not have to be found on a hillside, because the story never claimed that it was there (Sagan 1995). But a map that says something about the world has to face the world, and so does the reading in this chapter. When the drawing and the house disagree, the house is right.
 
-There is one more thing about old drawings. Zana’s neighbour is eighty, and he plants his garden by the feast days, as his father did. Zana’s daughter has explained to him that the warmth of the soil is a better guide. She is right, and he believes her. He still plants on the feast day. On that day the whole street is outside with spades, and someone brings coffee.
+There is one more thing about old drawings. Martin’s neighbour is eighty, and he plants his garden by the feast days, as his father did. Martin’s daughter has explained to him that the warmth of the soil is a better guide. She is right, and he believes her. He still plants on the feast day. On that day the whole street is outside with spades, and someone brings coffee.
 
 A better map can be true and still not carry what the old one carried. The old man has taken in the new map. He looks at the soil now, and some years he waits a week with the beans. He has kept the day. Seeing better and living by what still works can go together, and most people do both, because nobody can rebuild a whole life each time a better drawing appears.
 
-## What Zana Tells the Couple
+## What Martin Tells the Couple
 
-The couple are still waiting for their light. Zana tells them that the wall holds up their bedroom, that the beam above it is wet, and that the gutter comes first. It is not what they wanted to hear. They can still have their light. It will take steel, some months, and more money than they thought.
+The couple are still waiting for their light. Martin tells them that the wall holds up their bedroom, that the beam above it is wet, and that the gutter comes first. It is not what they wanted to hear. They can still have their light. It will take steel, some months, and more money than they thought.
 
 He does not tell them whether to do it. It is their house.
 
