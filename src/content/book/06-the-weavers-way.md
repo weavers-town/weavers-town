@@ -91,7 +91,7 @@ One evening Simon heard the number and understood that he was in it.
 
 Nobody at the front could see what he thought. They could see that he had come. He had never approved of them, but he had fed them, every week, with an evening and a chair. And when he looked along the row, he wondered how many of the others were sitting there as he was, each of them sure that it was only the rest who meant it.
 
-**A thing is fed by what people do. What they think while they are doing it does not reach it.** This does not make everyone in the row a supporter. Some had nowhere else to go, and for some the price of an empty chair would have been high. But the number was the same.
+**A thing is fed by what people do. What they think while they are doing it does not reach it.** Some in the row had nowhere else to go, and for some the price of an empty chair would have been high. But the number was the same.
 
 There are two ways to look at anything we do. One is to ask what it gives us. Simon had asked that for two years, and the answer had always been his friends. The other is to ask what it feeds. Once he had asked that, he could not go on sitting there.
 

@@ -59,9 +59,9 @@ It costs something. A night without sleep, food for everyone, a day of work. Eac
 
 One star and one river are a small example. The same can be done with everything that returns too slowly for one person to learn.
 
-With enough such feasts, there is a year. The rains, the planting, the flood, the harvest, and the dark weeks each have their day, and between them people can plan. Somebody gives the months names. Somebody writes them down. In Mesopotamia and Egypt, in the Andes, and in East Asia, people put enormous work into tying the days to the sky (Aveni 2002; Krupp 1997). Naming the seasons did not make them. It made them usable for those who had not lived long enough to learn them alone.
+With enough such feasts, there is a year. The rains, the planting, the flood, the harvest, and the dark weeks each have their day, and between them people can plan. Somebody gives the months names. Somebody writes them down. In Mesopotamia and Egypt, in the Andes, and in East Asia, people put enormous work into tying the days to the sky (Aveni 2002; Krupp 1997). Names made the seasons usable for those who had not lived long enough to learn them alone.
 
-It is not only the sky that people keep in this way. A wedding is done as weddings are done. A child becomes an adult on a certain day and in front of everybody. The dead are washed and carried in an order that no one has to work out while they are crying.
+People keep their own lives in the same way. A wedding is done as weddings are done. A child becomes an adult on a certain day and in front of everybody. The dead are washed and carried in an order that no one has to work out while they are crying.
 
 We live among these things too. A bell rings, and four hundred children who have never discussed it sit down. A light turns red, and strangers stop for each other. A family eats together on Sundays. None of them has to decide the day from the beginning, and so they have strength left for something else.
 

@@ -99,13 +99,13 @@ Cement keeps rain out, and it also keeps in the water that rises from the ground
 
 Then someone came back from another village and did her wall with lime, as it was done there. The next winter it was dry. Now there were two walls, and for the first time people could compare.
 
-The man with the cement had made no foolish mistake. He had used the best drawing there was. With only one drawing, a person can feel that something is not right. It is very hard to see that it is the drawing.
+The man with the cement had used the best drawing there was. With only one drawing, a person can feel that something is not right. It is very hard to see that it is the drawing.
 
 Martin’s wife knows this from her own work. For ten years Clara worked nights, and she was tired, and so was everyone she knew. She thought that this was what being a nurse was like. Then for two months she had to stand in for someone on the day shift. She had not known that she could feel like that in the afternoon.
 
 The room that Simon left was built on a drawing too. It had been made in hard times, by people who had seen their families scattered. They wanted to keep everyone together, so they taught that those who leave are not spoken of. It did keep people together, for a long time. It did not fit Simon. He found that out in the city, when he met others who had left and still went home to eat with their mothers.
 
-So an old way of living can hold up a great deal and be inaccurate in some places, both at once. That says nothing against those who made it. It was meant to help, and often it did.
+So an old way of living can hold up a great deal and be inaccurate in some places, both at once. It was meant to help, and often it did.
 
 When something has carried people for a long time, this book asks three things about it, and calls them the **keep-test**. What is it still holding up? Is there now something to compare it with, and where does it no longer fit? And can a person look at another drawing, and leave if they want to, without being ruined? The last one matters because a drawing that nobody is allowed to compare cannot be corrected.
 

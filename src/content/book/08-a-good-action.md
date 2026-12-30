@@ -15,23 +15,19 @@ She means it kindly. Helen does not know what to do with it. At this moment, if 
 
 ## More Than One Us
 
-It looks as if Helen were giving herself up for someone else. She would not say so. When Toby’s forehead is cool at last and he sleeps, something in her lies down as well.
+When Toby’s forehead is cool at last and he sleeps, something in her lies down as well.
 
-We say “I” as if it pointed to one thing. For Helen it points to several. There is a body that needs breakfast. There is a family of two. There is the school where she teaches, and when somebody speaks badly of it in the shop, her face becomes hot. There is the valley where she grew up. She is not standing outside any of them, deciding whether to be generous. Each of them is a part of what she means when she says “us”.
+We say “I” as if it pointed to one thing. For Helen it points to several. There is a body that needs breakfast. There is a family of two. There is the school where she teaches, and when somebody speaks badly of it in the shop, her face becomes hot. There is the valley where she grew up. Each of them is a part of what she means when she says “us”.
 
-Her mother’s advice supposes that there is a Helen who comes first, and that the others are added to her later. There never was such a time. As a girl she was carried by her parents, and most of her strength went into growing. In the same years she taught her cousin to swim. A person feeds several of these at once, on the same day, out of one pair of hands.
+It has been like this from the beginning. As a girl she was carried by her parents, and most of her strength went into growing. In the same years she taught her cousin to swim. A person feeds several of these at once, on the same day, out of one pair of hands.
 
 The hands are limited, as they always are. What changes from hour to hour is which “us” is hungry. This morning it is the smallest one, in the bed. If it goes on like this until Friday, it will be the body, and she will not be of use to anyone until she has slept. None of them can be fed for long by starving the others.
 
 Toby sleeps. Helen marks nineteen of the twenty-eight books, eats a piece of bread standing up, and goes to school.
 
-## Who Stands on Whom
+## The List
 
-The “us” that takes most of her day is the school, and she could not say whether it carries her or she carries it.
-
-The school pays her, and she and Toby live on it. That way round, she stands on the school.
-
-It is also true the other way round. The school is thirty-one teachers who come in every morning, and three hundred families who send their children. It has her evenings, and a good many of her Sundays. If all of them stayed at home for a month, there would be an empty building. In what she takes from it, she stands on the school. In what she gives, it stands on her.
+The “us” that takes most of her day is the school. It stands on thirty-one teachers who come in every morning, and on three hundred families who send their children. It eats Helen’s evenings, and a good many of her Sundays. She and Toby live on what it pays.
 
 There is one thing in it that she cannot bear to feed. It is called the List. Every June the parents come to the hall, and the names of the children are read aloud in the order of their marks, from the first to the last. It takes twenty minutes. Last year the last name was Owen’s. He is thirteen, he reads slowly, and he sat very straight.
 
@@ -63,9 +59,9 @@ The first three went by bus. The whole valley stood at the stop. One of them bec
 
 Helen looked at a photograph of men on a ladder. She recognised Owen’s great-grandfather by the ears.
 
-Nobody had made the List against the children. It was the best thing that the valley had known how to make for them. It was made of what people there were afraid of, which was that their children would have nowhere to go, and of what they believed to be fair. Chapter 7 said that what a life makes possible is what it means. This is true of a people as well. **What they keep standing together is a part of what they mean.** When Helen had stood up in the hall and called it shameful, she had said it about their grandfathers, and about the one evening in the year when they felt that everyone in the valley was treated alike.
+The List was the best thing that the valley had known how to make for its children. It was made of what people there were afraid of, which was that their children would have nowhere to go, and of what they believed to be fair. Chapter 7 said that what a life makes possible is what it means. This is true of a people as well. **What they keep standing together is a part of what they mean.** When Helen had stood up in the hall and called it shameful, she had said it about their grandfathers, and about the one evening in the year when they felt that everyone in the valley was treated alike.
 
-She still thought that it was wrong for Owen to sit there. He had not built the hall, and nobody had asked him whether he wanted it. Children are born into what others have made, and they carry it before they can judge it. But she no longer thought that the people around him were blind. Respect did not make her agree with them. It made her able to see what she was dealing with.
+She still thought that it was wrong for Owen to sit there. He had not built the hall, and nobody had asked him whether he wanted it. Children are born into what others have made, and they carry it before they can judge it. But she had begun to respect the people around him, and now she could see what she was dealing with.
 
 ## The Same Ground
 
@@ -75,15 +71,15 @@ Mrs Hart said that this had been tried. In the next valley the government had en
 
 That was to be expected. The order had changed, and the people had not. They were still afraid of the same thing, and they still knew only one answer to it. What grows after a tree has been cut down grows from the same ground.
 
-This does not mean that nothing else can grow there. In Chapter 2 the same three quarks could be a delta, which is gone at once, or a proton, which outlasts the stars. The parts were the same, and the arrangement was different. It can be like that with people. More than once a country has been cut in two, with one people on both sides of the line, and forty years later they lived in ways that could hardly be compared. What people are sets the limit to what is possible. Which of the possible things they get depends on how they are arranged, and who or what has pushed.
+The same ground can hold more than one thing. In Chapter 2 the same three quarks could be a delta, which is gone at once, or a proton, which outlasts the stars. The parts were the same, and the arrangement was different. It can be like that with people. More than once a country has been cut in two, with one people on both sides of the line, and forty years later they lived in ways that could hardly be compared. What people are sets the limit to what is possible. Which of the possible things they get depends on how they are arranged, and who or what has pushed.
 
 And a large push seldom comes from inside, because those who are inside are busy holding the thing up. It takes most of what they have. Helen was inside as well.
 
 ## A Shallower Crossing
 
-So no large push was coming, and she could not make one herself. But a push is not the only thing that helps something across. To see what else there is, we need the two hills from Chapter 2. Something stable stands on one of them. There is a higher one somewhere else, and between them the way goes down. The wood in the campfire needed a flame to push it across. Helen’s letter had been meant as a flame. The way down was deep and dark, and people had looked at it and gone back.
+So no large push was coming, and she could not make one herself. There is another way to help something across, and to see it we need the two hills from Chapter 2. Something stable stands on one of them. There is a higher one somewhere else, and between them the way goes down. The wood in the campfire needed a flame to push it across. Helen’s letter had been meant as a flame. The way down was deep and dark, and people had looked at it and gone back.
 
-Some crossings become easy without any flame. In the exhaust of a car there is a thin layer of metal. Poisonous gases stream over it, and in an instant they turn into harmless ones. Without the metal they would need far more heat to do that, and most of them would leave the pipe as they were. The metal does not push them. It holds them for a moment in a way that gives them an easier path, and then it lets them go. At the end it is still there, and it can do the same again. It is called a catalyst.
+Some crossings become easy without any flame. In the exhaust of a car there is a thin layer of metal. Poisonous gases stream over it, and in an instant they turn into harmless ones. Without the metal they would need far more heat to do that, and most of them would leave the pipe as they were. The metal holds them for a moment in a way that gives them an easier path, and then it lets them go. At the end it is still there, and it can do the same again. It is called a catalyst.
 
 **Figure 23: A Shallower Crossing**
 
@@ -91,9 +87,9 @@ Some crossings become easy without any flame. In the exhaust of a car there is a
 
 *Figure 23: The two hills stay where they are. When the way between them is less deep, ordinary steps are enough.*
 
-A catalyst does not make the higher hill any higher. It makes the way there less deep, so that the small pushes which are always there are enough.
+A catalyst makes the way across less deep, so that the small pushes which are always there are enough.
 
-Helen did not think of car exhausts. In May there was a parents’ evening, and she was tired.
+In May there was a parents’ evening, and Helen was tired.
 
 At these evenings every father and mother sits down and asks the same thing. They ask what number the child is. The teacher tells them, and they nod, and the next one comes. It takes four minutes.
 
@@ -143,11 +139,11 @@ Whatever we do feeds something. Both of them did, and the letter cost her far mo
 
 The opposite is something that eats well and leaves less. It takes in strength, and nothing can stand on it afterwards. Anger can be like that, and so can a firm, or a habit, or a victory. From inside it often feels like strength.
 
-There are things that this does not say. It does not say that a good action is always small. When a house is on fire, a question is not enough. It does not say that Helen knew. When she asked her question, she could not see Owen in his clean shirt, and most such questions lead nowhere. And it does not say that it was good for everyone. There are families in the valley who miss the reading. There is a girl whose name was the first in the year when the List was only pinned to the wall. For her it was a loss, and she was right to be sad.
+Helen could not know what would come of it. When she asked her question, Owen in his clean shirt was six years away, and most such questions lead nowhere. And some people lost something by it. There are families in the valley who miss the reading. There is a girl whose name was the first in the year when the List was only pinned to the wall. For her it was a loss, and she was right to be sad.
 
 What can be known at the time is not very much. It is which “us” is hungry, what this will feed, and whether someone else could take a step from there. It is usually enough for one evening.
 
-Nothing had to fall for any of this. The school is still the tall tree of the valley. It takes in most of the light, as it always has. On Saturdays now there is a noise from the old gymnasium. Owen comes over with two engines, and there are eleven children, and some of them read slowly.
+The school is still the tall tree of the valley. It takes in most of the light, as it always has. On Saturdays now there is a noise from the old gymnasium. Owen comes over with two engines, and there are eleven children, and some of them read slowly.
 
 ## Friday
 
@@ -164,7 +160,7 @@ He thinks about it for so long that they almost miss the bus.
 ## Key Takeaways
 
 - There is more than one “us” in a person: a body, a family, a place of work, a place to live. We feed several of them on the same day, and what changes is which of them is hungry.
-- What we feed stands on us. What feeds us, we stand on. With most things both are true.
+- What we feed stands on us. What feeds us, we stand on.
 - What people keep standing together is a part of what they mean. This is why attacking it seldom works, and why respect is a way of seeing.
 - What comes after a system grows from the same ground. The same people can still be arranged in more than one way.
 - A small change in ordinary meetings can make a large crossing less deep for everyone.

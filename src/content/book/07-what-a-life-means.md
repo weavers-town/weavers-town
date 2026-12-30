@@ -162,7 +162,7 @@ People do this without noticing. Ask who someone is, and the answer is a baker, 
 
 It holds for our own bodies as well. Heart, lungs, and legs hold, and because they hold, there is someone who can walk to the market and laugh at a joke. We are what our bodies make possible. So each of us is in the middle, with something under us and something above.
 
-None of this requires being impossible to replace. The town had bread the next morning. That is how a town outlasts its people. And much of what Nora opened will fade. In fifty years nobody will know her name.
+The town had bread the next morning. That is how a town outlasts its people. And much of what Nora opened will fade. In fifty years nobody will know her name.
 
 Some of it goes on. The woman from the school kitchen scolds the new girl for wasting dough, and hears Nora’s voice in her own. The new girl will take that voice to another kitchen, and she will not know whose it was.
 

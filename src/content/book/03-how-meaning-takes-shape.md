@@ -27,7 +27,7 @@ What saves us is that the world repeats itself. No two calls are the same, but t
 
 ## A Very Old Answer
 
-None of this began with telephones, or with us. A single cell can already do a little of it. It can sense food in the water and swim toward it. But it keeps almost nothing. When the moment has passed, there is hardly anything left in it of what it met.
+This is much older than telephones, and older than we are. A single cell can already do a little of it. It can sense food in the water and swim toward it. But it keeps almost nothing. When the moment has passed, there is hardly anything left in it of what it met.
 
 A tiny worm called *C. elegans* can do more. It has a few hundred nerve cells, and it can learn that a certain smell comes before food, and remember it for a while (Ardiel and Rankin 2010). That is Maya’s rule on a very small scale. Something returned, it was kept, and the next time the animal acted differently because of it.
 
