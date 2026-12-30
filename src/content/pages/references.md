@@ -101,12 +101,6 @@ Clark, Andy. 2013. “Whatever Next? Predictive Brains, Situated Agents, and the
 
 </div>
 
-<div id="ref-clegg2026" class="csl-entry">
-
-Clegg, Andrew J., James E. Hill, Donncha S. Mullin, Catherine Harris, Chris J. Smith, C. Elizabeth Lightbody, Kerry Dwan, Gary M. Cooney, Gillian E. Mead, and Caroline L. Watkins. 2026. “Exercise for Depression.” *Cochrane Database of Systematic Reviews*. <https://doi.org/10.1002/14651858.CD004366.pub7>.
-
-</div>
-
 <div id="ref-conantAshby1970" class="csl-entry">
 
 Conant, Roger C., and W. Ross Ashby. 1970. “Every Good Regulator of a System Must Be a Model of That System.” *International Journal of Systems Science* 1 (2): 89–97. <https://doi.org/10.1080/00207727008920220>.
@@ -158,12 +152,6 @@ Feynman, Richard. 1965. *The Character of Physical Law*. MIT Press.
 <div id="ref-feynman1963" class="csl-entry">
 
 Feynman, Richard P., Robert B. Leighton, and Matthew Sands. 1963. *The Feynman Lectures on Physics*. Addison-Wesley.
-
-</div>
-
-<div id="ref-fitzroy2021" class="csl-entry">
-
-FitzRoy, Felix R., and Michael A. Nolan. 2021. “Income Status and Life Satisfaction.” *Journal of Happiness Studies*. <https://doi.org/10.1007/s10902-021-00397-y>.
 
 </div>
 
@@ -437,12 +425,6 @@ Schrödinger, Erwin. 1944. *What Is Life? The Physical Aspect of the Living Cell
 
 </div>
 
-<div id="ref-scott2021" class="csl-entry">
-
-Scott, Alexander J., Thomas L. Webb, Marrissa Martyn-St James, Georgina Rowse, and Scott Weich. 2021. “Improving Sleep Quality Leads to Better Mental Health: A Meta-Analysis of Randomised Controlled Trials.” *Sleep Medicine Reviews* 60: 101556. <https://doi.org/10.1016/j.smrv.2021.101556>.
-
-</div>
-
 <div id="ref-scott2014" class="csl-entry">
 
 Scott, W. Richard. 2014. *Institutions and Organizations: Ideas, Interests, and Identities*. 4th ed. SAGE Publications.
@@ -518,12 +500,6 @@ Thelen, Esther, Gregor Schoener, Christian Scheier, and Linda B. Smith. 2001. �
 <div id="ref-tomasello2014" class="csl-entry">
 
 Tomasello, Michael. 2014. *A Natural History of Human Thinking*. Harvard University Press.
-
-</div>
-
-<div id="ref-uphoff2020" class="csl-entry">
-
-Uphoff, Eleonora, David Ekers, Lindsay Robertson, Sarah Dawson, Emily Sanger, Emily South, Zainab Samaan, David Richards, Nicholas Meader, and Rachel Churchill. 2020. “Behavioural Activation Therapy for Depression in Adults.” *Cochrane Database of Systematic Reviews*, no. 7: CD013305. <https://doi.org/10.1002/14651858.CD013305.pub2>.
 
 </div>
 
