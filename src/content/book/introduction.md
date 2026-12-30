@@ -101,7 +101,7 @@ It is also for those who wonder what a machine would need in order to have meani
 
 Chapter 1 shows how people first learned to keep regularities going together. Chapter 2 gives the model of the book, which stands on four pillars: regularity, stability, interaction capability, and feeding. Chapter 3 shows how a brain learns what returns, and Chapter 4 shows what happens when many people share what they have learned.
 
-Chapter 5 teaches how to read an ordinary thing with The Thread, and how to find out what rests on what. Chapter 6 is the **Weaver’s Way**, where the same reading is put to work, one week on one stack. Chapter 7 follows one family of bakers to ask what one person can make possible, and what a life means. Chapter 8 reads a good action in the same vocabulary: the field of beings one sits in, and how limited capacity can reorganise that field so it holds. Chapter 9 takes that spending floor by floor: which connections to feed, which loops to starve, and what it costs when an act opens a lower floor.
+Chapter 5 teaches how to read an ordinary thing with The Thread, and how to find out what rests on what. Chapter 6 is the **Weaver’s Way**, where the same reading is put to work, one week on one stack. Chapter 7 follows one family of bakers to ask what one person can make possible, and what a life means. Chapter 8 follows a teacher in a small valley to ask what a good action is, when everything we do feeds something. Chapter 9 takes that spending floor by floor: which connections to feed, which loops to starve, and what it costs when an act opens a lower floor.
 
 ## An Invitation
 

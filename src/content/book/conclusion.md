@@ -1,6 +1,6 @@
 ---
 title: "The Work Continues"
-chapter: 10
+chapter: 11
 label: "Conclusion"
 summary: "Meaning grows from regularities, and regularities last only while the interactions that sustain them continue within real limits of capacity."
 ---
@@ -13,6 +13,6 @@ What began as an ancient human intuition about dawn, seasons, rituals, and stori
 
 In the end, meaning is something we participate in — moment by moment, choice by choice, rhythm by rhythm. Every habit we sustain, every relationship we feed with attention, every tradition we renew or redesign becomes another thread in the larger regularity. Regularities that steady us are already there — in the turning of the Earth, the beating of the heart, the quiet practices that shape the days. The work is to build more consciously, sustain what matters, and add our own strand within the limits under which all building happens.
 
-Each regularity we sustain can become a higher-level part with new interaction capabilities — ready to enter larger regularities of meaning. As Weavers, we participate consciously in this upward work: sustaining what still feeds life, upgrading what no longer serves, and allocating capacity with care. Pick one stack from Chapter 6, from the life-scale reading in Chapter 7, from the field named in Chapter 8, or from a floor in Chapter 9. Read under, up, and feeding. Protect capacity. Move with a path.
+Each regularity we sustain can become a higher-level part with new interaction capabilities — ready to enter larger regularities of meaning. As Weavers, we participate consciously in this upward work: sustaining what still feeds life, upgrading what no longer serves, and allocating capacity with care. Pick one stack from Chapter 6, from the life-scale reading in Chapter 7, from the school in Chapter 8, or from a floor in Chapter 9. Read under, up, and feeding. Protect capacity. Move with a path.
 
 The regularities are already running — earth, heart, the quiet practices of the week. You inherit maps, you have a body, and other people carry the other end of the thread. Pick one stack. Begin there.

@@ -24,10 +24,10 @@ ENTRIES = [
     ("frontmatter/04-preface.md", "preface", "Preface"),
     ("chapters/introduction.md", "introduction", "Introduction"),
 ] + [
-    # Chapters 8-9 are unfinished drafts kept in the manuscript repo; they stay unpublished.
+    # Chapter 9 is an unfinished draft kept in the manuscript repo; it stays unpublished.
     (f"chapters/{p.name}", re.sub(r"^chapter-(\d)-", lambda m: m.group(1).zfill(2) + "-", p.stem), f"Chapter {re.match(r'chapter-(\d)', p.name).group(1)}")
     for p in sorted((M / "chapters").glob("chapter-*.md"), key=lambda p: int(re.match(r"chapter-(\d+)", p.name).group(1)))
-    if not re.match(r"chapter-[89]-", p.name)
+    if not re.match(r"chapter-9-", p.name)
 ] + [
     ("backmatter/86-conclusion.md", "conclusion", "Conclusion"),
     ("backmatter/89-glossary.md", "glossary", "Glossary"),

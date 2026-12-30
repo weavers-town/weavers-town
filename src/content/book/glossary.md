@@ -1,6 +1,6 @@
 ---
 title: "Glossary of Core Terms"
-chapter: 11
+chapter: 12
 label: "Glossary"
 summary: "This short glossary is designed for reading flow, not technical completeness."
 ---
@@ -51,13 +51,7 @@ This short glossary is designed for reading flow, not technical completeness. Th
 
 **Weavers**: People who use The Thread consciously — noticing regularities, what lower regularities feed them, where capacity is overcommitted, and how to strengthen, redesign, or release them with care for finite limits.
 
-**Being**: A regularity that lasts only while it is fed — a person, household, team, city, country, or firm. Chapter 8 uses them as the units a good action moves.
-
-**Field (of beings)**: The set of beings one depends on and that depend on one. Chapter 8 begins by naming this field.
-
-**Alliance**: Leftover capacity spent among beings so a higher-level part can hold. A good connection leaves the beings involved more organised and more prepared.
-
-**Good action**: Capacity spent so the field stays more answerable — especially hubs and carrying layers — without starving the floor those beings still need.
+**Good action**: An action that feeds the “us” that needs it, and leaves something standing on which others can take their own next step.
 
 **Floor**: A band of the stack — chemistry and arrivals, living repair, shared “we,” public envelope. Chapter 9: a lower break takes more of the field; an act can open a lower floor than the wound requires.
 
