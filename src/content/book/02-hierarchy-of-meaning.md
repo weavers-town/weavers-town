@@ -37,7 +37,7 @@ This is why a regularity returns. Disturbances never stop, so an unstable thing 
 
 **Interaction capability.** Take two people who have never met. One runs a small company that keeps losing track of its orders. The other has spent years putting such things in order. They get talking at a friend’s table, and by the end of the evening there is a plan. The possibility was there before they met. The meeting brought it to light. What a regularity can connect with is its *interaction capability*. It is a potential, and much of it stays unknown until a meeting shows it. The possible connections are many. The ones that can be held at the same time are few, as a person has two hands. That limit is *capacity*.
 
-**Feeding.** Many regularities last only while something keeps arriving from outside. A flame lasts while wood and air arrive. A family lasts while its people keep giving it time and care. Taking in what one needs to go on is *feeding*, and what is taken in is *food*. Some regularities need none: a proton holds by itself.
+**Feeding.** Many regularities last only while something keeps arriving from outside. A flame lasts while wood and air arrive. A family lasts while its people keep giving it time and care. Such things wear as they go on, and they renew themselves with what arrives. Taking in what one needs to go on is *feeding*, and what is taken in is *food*. Some regularities need none. A proton, as far as anyone knows, does not wear, and it holds by itself.
 
 ## Food
 
@@ -58,6 +58,8 @@ Food also has to be there in quantity, and this is where stable regularities mat
 Something similar happened on Earth. Tiny living things fed on sunlight, died, sank, and were buried. Over a very long time they turned into oil, and now our machines feed on that.
 
 Stars stand on hydrogen, and engines stand on oil. When one thing stands on another in this way, this book calls the one underneath *lower*. Lower means what holds a thing up now. An engine runs only while oil arrives, so oil is lower than the running engine. Oil stands on its molecules, on the bonds inside them, and on surroundings that leave it in peace. Take these away and the oil is gone.
+
+There are two ways of standing on something. A house stands on its beams, and the beams stay where they are. A flame stands on its wood, and the wood passes through it. Take out a beam, and what stood on it comes down at once. Bring no more wood, and the flame goes on until the last piece has burned. The beams belong to how a thing is built. The wood is its food.
 
 How a thing came to be is another question. The oil came from living things, and they lived on sunlight. Sunlight was lower for them while they lived. It is not lower for the oil, which lasts without it. For the oil, sunlight and living things are steps *behind* it.
 
@@ -83,7 +85,7 @@ When feeding falls, the sides sink slowly. For a while the ball lies where it al
 
 *Figure 7: Feeding holds up the sides of the bowl. As it falls, recovery slows, and then stops.*
 
-Feeding can fail in two ways. The food can stop arriving, or it can arrive and no longer be digested. A company with plenty of money can fail in the second way, and so can a couple who spend every evening in the same room.
+Feeding can fail in three ways. The food can stop arriving. It can arrive and no longer be digested. A company with plenty of money can fail in this way, and so can a couple who spend every evening in the same room. And what has been used up can fail to leave. A fire can be smothered by its own ash, with dry wood lying beside it. A company can be smothered by rules that nobody ever throws away.
 
 ## Hills and Higher Hills
 
@@ -120,6 +122,8 @@ A company can stand on a hill too. Suppose one old system runs every order. Peop
 Sometimes a whole country has to cross. Until 1967 Sweden drove on the left. Everyone knew the rule, and most people wanted to keep it. But the neighbouring countries drove on the right, and most Swedish cars had the driver’s seat on the left, as cars do in those countries, which made overtaking dangerous. The change could not be made gradually, because a road with half the cars on each side is worse than either rule. So the country prepared for years, replaced hundreds of thousands of road signs, spent more than six hundred million kronor, and changed over on one Sunday morning in September.
 
 In each case the old state was stable, someone saw its limit, and the middle was worse than both ends. That is how to recognise a crossing. Where each small step still helps, the top has not been reached yet, and small steps are enough.
+
+In each case there was also a reason to leave. A colleague typed twice as fast, the repairs had stopped helping, and the neighbours drove on the other side. A good hill can be lived on for a very long time, and while it is good there is no reason to go down. It changes when somebody nearby stands higher, or when the hill no longer feeds those who live on it. **What is possible in one place becomes necessary in the next.** Before people follow, it is worth their while to look at what the others live on. A hill that is high because its stores are being burned will not be high for long.
 
 A crossing can also fail. The other peak may turn out lower than it looked, or the money, strength, or patience may run out before the climb begins. So it needs a path, and enough to live on along the way.
 
@@ -163,9 +167,9 @@ Leave aside for a moment what things are made of, and imagine parts.
 
 Each part can take hold of others, and it can hold only so many at a time. When a few of them spend this capacity on one another, something new can appear. The parts are still there. They have become the inside of a thing that acts as one.
 
-The new thing has hands of its own. How many depends on its inside. What it can still do for others, after its parts have done what they need for each other, is its **leftover capacity**. If almost nothing is left, it holds firmly and joins little. A proton is like that. If a good deal is left, it can join with others and become part of something larger still. It also has more places where it can be pulled apart.
+The new thing has hands of its own. How many depends on its inside. What it can still do for others, after its parts have done what they need for each other, is its **leftover capacity**. If nothing is left, it holds firmly and stays alone. If a little is left, it can hold firmly and still join. A proton is like that. If a good deal is left, it can join with many others and become part of something larger still. It also has more places where it can be pulled apart.
 
-So holding firmly and joining with others pull in different directions. There are two ways to last. A proton lasts by being closed: it needs nothing and gives almost nothing. Life lasts by being renewed: its parts are replaced, the pattern goes on, and it has to be fed. The more closed a thing is, the less it needs, and the less it can take part in. What is open can grow, learn, and give, and feeding is the price of that.
+So holding firmly and joining with others pull in different directions. There are two ways to last. A proton lasts by being closed: it needs nothing, and nothing in it has to be replaced. Life lasts by being renewed: its parts are replaced, the pattern goes on, and it has to be fed. The more closed a thing is, the less it needs, and the less it can take part in. What is open can grow, learn, and give, and feeding is the price of that.
 
 **Figure 11: How Parts Become a Whole**
 
@@ -173,7 +177,7 @@ So holding firmly and joining with others pull in different directions. There ar
 
 *Figure 11: The open hands are leftover capacity. The parts spend it on one another, and what appears acts as one, sometimes with free hands of its own.*
 
-That is the whole model. Parts spend what they have on each other, something new appears, and it has something to spend in its turn. The rest of the chapter shows it happening on one floor after another. When particles are said to “take hold” or “spend”, this is a way of speaking. Particles do not choose. The picture is the same all the way up.
+That is the whole model. Parts spend what they have on each other, something new appears, and it has something to spend in its turn. The rest of the chapter shows it happening again and again, each time on top of what came before, like the floors of a house. When particles are said to “take hold” or “spend”, this is a way of speaking. Particles do not choose. The picture is the same all the way up.
 
 ## A Glass of Water
 
@@ -201,7 +205,7 @@ And the proton? In Japan, scientists have watched a huge tank of water for more 
 
 *Figure 12: Nearly the same parts, arranged in three ways. Only one of them could become the ground for everything else.*
 
-So the parts are nearly the same, and the arrangement makes the difference. In a proton the three hold each other so firmly that almost nothing is left over. That is why it lasts. It is the first clear step upward, and Richard Feynman’s lectures are still among the best places to read about it (R. P. Feynman, Leighton, and Sands 1963; R. Feynman 1965).
+So the parts are nearly the same, and the arrangement makes the difference. In a proton the three hold each other so firmly that little is left over. That is why it lasts. What is left is, above all, one positive charge. The neutron has none. It does not look like much, but with that charge the proton can later take hold of an electron, and by way of the electron of nearly everything else. It is closed enough to last, and it has one hand free. It is the first clear step upward, and Richard Feynman’s lectures are still among the best places to read about it (R. P. Feynman, Leighton, and Sands 1963; R. Feynman 1965).
 
 ### The Ones That Never Met
 
@@ -330,11 +334,11 @@ In the Introduction, a meaning was a regularity that someone has learned to meet
 - The model rests on four pillars: regularity, stability, interaction capability, and feeding.
 - Lower means what holds a thing up now. How the thing came to be is a separate question.
 - Food is a regularity that something else can break down and fit into its own structure. Food with few steps behind it is usually more plentiful and harder to gather. Food with many steps behind it is easier to use and scarcer.
-- From a settled place, the way to a better one usually begins by going down.
+- From a settled place, the way to a better one usually begins by going down. While a hill is good, there is no reason to leave it.
 - Interaction capability is a potential that a meeting brings to light. Connections that last take four forms: eat, use, share, and fuse. A connection that keeps being repeated is a bond.
 - To hold makes it possible to join. There has to be a meeting as well, and most protons never had one that lasted.
 - Parts with limited capacity spend it on one another and become something new. What is left over decides how much the new thing can join.
-- There are two ways to last: by being closed, or by being renewed. What is renewed has to be fed.
+- There are two ways to last: by being closed, or by being renewed. What is renewed has to be fed, and what it has used up has to be able to leave.
 - Each floor, from the proton to the shared table, rests on the one below it and can do something that the lower one could not.
 - People feed culture, and culture gives them a way of living and a place in it.
 - The Grand Search is the endless meeting and testing of arrangements. Few answers hold, and each one that holds becomes ground for the next.

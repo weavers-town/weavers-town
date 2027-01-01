@@ -89,6 +89,12 @@ Carroll, Lewis. 1871. *Through the Looking-Glass, and What Alice Found There*. L
 
 </div>
 
+<div id="ref-chandler2011" class="csl-entry">
+
+Chandler, David L. 2011. “Vast Amounts of Solar Energy Radiate to the Earth, but Tapping It Cost-Effectively Remains a Challenge.” Phys.org. <https://phys.org/news/2011-10-vast-amounts-solar-energy-earth.pdf>.
+
+</div>
+
 <div id="ref-choi2007" class="csl-entry">
 
 Choi, Jung-Kyoo, and Samuel Bowles. 2007. “The Coevolution of Parochial Altruism and War.” *Science* 318 (5850): 636–40. <https://doi.org/10.1126/science.1144237>.
@@ -140,6 +146,12 @@ England, Jeremy L. 2013. “Statistical Physics of Self-Replication.” *The Jou
 <div id="ref-epstein2015" class="csl-entry">
 
 Epstein, Brian. 2015. *The Ant Trap: Rebuilding the Foundations of the Social Sciences*. Oxford University Press.
+
+</div>
+
+<div id="ref-erisman2008" class="csl-entry">
+
+Erisman, Jan Willem, Mark A. Sutton, James Galloway, Zbigniew Klimont, and Wilfried Winiwarter. 2008. “How a Century of Ammonia Synthesis Changed the World.” *Nature Geoscience* 1: 636–39. <https://doi.org/10.1038/ngeo325>.
 
 </div>
 
@@ -248,6 +260,12 @@ Katz, Richard. 1982. *Boiling Energy: Community Healing Among the Kalahari Kung*
 <div id="ref-kauffman1993" class="csl-entry">
 
 Kauffman, Stuart A. 1993. *The Origins of Order: Self-Organization and Selection in Evolution*. Oxford University Press.
+
+</div>
+
+<div id="ref-kauffman2000" class="csl-entry">
+
+———. 2000. *Investigations*. New York: Oxford University Press.
 
 </div>
 
@@ -443,6 +461,12 @@ Searle, John R. 1995. *The Construction of Social Reality*. Free Press.
 
 </div>
 
+<div id="ref-sen1981" class="csl-entry">
+
+Sen, Amartya. 1981. *Poverty and Famines: An Essay on Entitlement and Deprivation*. Oxford University Press.
+
+</div>
+
 <div id="ref-simon1962" class="csl-entry">
 
 Simon, Herbert A. 1962. “The Architecture of Complexity.” *Proceedings of the American Philosophical Society* 106 (6): 467–82.
@@ -503,6 +527,12 @@ Tomasello, Michael. 2014. *A Natural History of Human Thinking*. Harvard Univers
 
 </div>
 
+<div id="ref-fao2022soil" class="csl-entry">
+
+United Nations News. 2022. “FAO Warns 90 Per Cent of Earth’s Topsoil at Risk by 2050.” <https://news.un.org/en/story/2022/07/1123462>.
+
+</div>
+
 <div id="ref-volkowKoobMcLellan2016" class="csl-entry">
 
 Volkow, Nora D., George F. Koob, and A. Thomas McLellan. 2016. “Neurobiologic Advances from the Brain Disease Model of Addiction.” *The New England Journal of Medicine* 374 (4): 363–71. <https://doi.org/10.1056/NEJMra1511480>.
@@ -518,6 +548,12 @@ Wang, Fan, Yu Gao, Zhen Han, Yue Yu, Zhiping Long, Xianchen Jiang, Yi Wu, et al.
 <div id="ref-wiessner2014" class="csl-entry">
 
 Wiessner, Polly W. 2014. “Embers of Society: Firelight Talk Among the Ju/’Hoansi Bushmen.” *Proceedings of the National Academy of Sciences* 111 (39): 14027–35. <https://doi.org/10.1073/pnas.1404212111>.
+
+</div>
+
+<div id="ref-wiessner2022" class="csl-entry">
+
+Wiessner, Polly W., and Cindy Hsin-yee Huang. 2022. “A 44-y Perspective on the Influence of Cash on <span class="nocase">Ju/’hoansi</span> Bushman Networks of Sharing and Gifting.” *Proceedings of the National Academy of Sciences* 119 (41): e2213214119. <https://doi.org/10.1073/pnas.2213214119>.
 
 </div>
 

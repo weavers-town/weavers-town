@@ -31,7 +31,7 @@ Martin’s three questions have names in this book.
 
 **Under** asks what a thing rests on, including what its name leaves out.  
 **Up** asks what is possible only while it holds.  
-**Feeding** asks whether time, attention, care, and money are still arriving, or whether the name is all that is left.
+**Feeding** asks whether time, attention, and care are still arriving, or whether the name is all that is left.
 
 They work on anything that people keep going together. We can follow Martin home and try them there.
 
@@ -97,7 +97,7 @@ He is often called to old houses with damp walls. Many of them have the same sto
 
 Cement keeps rain out, and it also keeps in the water that rises from the ground. So the walls stayed wet. For forty years nobody on the street thought that anything was wrong. Every house had been done in the same way, and every house was damp. That was how houses were.
 
-Then someone came back from another village and did her wall with lime, as it was done there. The next winter it was dry. Now there were two walls, and for the first time people could compare.
+Then someone came back from another village and did her wall with lime, as it was done there. The next winter it was dry, because lime lets the water out again. Now there were two walls, and for the first time people could compare.
 
 The man with the cement had used the best drawing there was. With only one drawing, a person can feel that something is not right. It is very hard to see that it is the drawing.
 
@@ -111,6 +111,8 @@ When something has carried people for a long time, this book asks three things a
 
 Most of the time very little has to go. On that street they kept the walls. They took off the cement, one side at a time, and the houses stood through all of it.
 
+Water gets into every wall sooner or later. What decides how long a wall lasts is whether the water can get out again. In the house of the couple it was only leaves in a gutter. Martin has come to look for the same thing in other places. In a family it is often a quarrel that nobody has finished. In a firm it is a mistake that everyone knows about and nobody mentions. It came in, as such things do, and it has found no way out, and it goes on working inside the wall.
+
 ## What Holds Up What
 
 Of the three questions, the first two sound the easiest: what is under, and what is above. In a house they are easy. Take away the bedroom, and the wall still stands. Take away the wall, and the bedroom comes down.
@@ -123,7 +125,7 @@ In a life it is easy to get them the wrong way round, because what is on top mak
 
 One week in Simon’s life shows how it goes wrong. After he left the faith, he lost his job as well. For a week he had no money for food. He lives in a city, and on his way home he passed three shops full of bread.
 
-It looks as if the shops and the wages were what held him up, and as if he fell because they were taken away. For him, that week, it was so. But follow it down. The wage rests on a firm, and the firm rests on people who get up in the morning. The bread in the window rests on a baker, a driver, a field, and rain. Law and money rest on all of them together, for as long as enough people go on trusting each other. **People feed culture.** They feed it with their bodies, their attention, what they can spare, and their trust. What culture gives back is a way of living that none of them could have alone, and it gives each of them a place in it, a language, a name, a trade. When it thins, that way of living goes first, and then bodies begin to feel it.
+It looks as if the shops and the wages were what held him up, and as if he fell because they were taken away. For him, that week, it was so. The bread was there. What he had lost was the right to ask for it. It has happened to whole provinces. In several great famines there was hardly less food than in the years before, and people starved because they had lost their claim to it (Sen 1981). But follow it down. The wage rests on a firm, and the firm rests on people who get up in the morning. The bread in the window rests on a baker, a driver, a field, and rain. Law and money rest on all of them together, for as long as enough people go on trusting each other. **People feed culture.** They feed it with their bodies, their attention, what they can spare, and their trust. What culture gives back is a way of living that none of them could have alone, and it gives each of them a place in it, a language, a name, a trade. When it thins, that way of living goes first, and then bodies begin to feel it.
 
 The same holds inside one person. Simon used to know exactly who he was. He could have told you in one sentence. When the faith went, the sentence went with it, and then the job, and with the job the rest of the story he told about himself. What was left was a body that had to sleep, and a brother who stood at the door with a pot of soup and did not ask anything.
 
@@ -133,7 +135,7 @@ Our story about ourselves feels like the foundation. It is closer to the roof. I
 
 People feed culture, and once they could have lived without most of it.
 
-For a very long time people lived in small groups and found their food where it grew. They had no wages to lose. Then some of them learned to follow the seasons closely, and to plant. That gave them more food than they needed on the day. With the rest they could feed someone who made tools, and someone who kept accounts, and in time a town, a market, a court, and a school. Each of these stands on the ones before it.
+For a very long time people lived in small groups and found their food where it grew. They had no wages to lose. Then some of them learned to follow the seasons closely, and to plant. That gave them more food than they needed on the day. With the rest they could feed someone who made tools, and someone who kept accounts, and in time a town, a market, a court, and a school. By then there were too many people for anyone to remember what each of them had given. So it was written down, and later much of it was carried in coins. Each of these stands on the ones before it.
 
 People and culture can look like a circle, each holding up the other. Followed through time, they are a staircase. The first people made simple customs. Children who grew up with those customs could do more than their parents could, and they made richer ones. Each step stands on the step before it.
 
@@ -142,6 +144,8 @@ People and culture can look like a circle, each holding up the other. Followed t
 ![The Staircase of People and Culture](/images/book/figure-the-staircase-of-people-and-culture.jpg)
 
 *Figure 19: Culture forms people, and those people build the next culture. Each step rests on the one before it.*
+
+One person climbs in the same way. A man whose days are in order has an hour left over, and he uses it to walk. After a year he is stronger, and his days can carry more. The body that he began with was under him. The one that he has now is a step that he has built.
 
 Something happens to people on the way up. The first of them could leave their customs behind and live much as before. Later ones cannot. Few people in a city could grow their own food or make their own tools, and there are too many of them to live without farms, roads, and power. The body went through this long ago. Single cells lived on their own for billions of years. A liver cell cannot. It was formed inside the body, and it gave up what it would need to live alone.
 
@@ -189,6 +193,7 @@ To see what a thing stands on is one skill. To change it while people are living
 - An old way of living was usually the best drawing people had. It can hold up a great deal and still be inaccurate in places, and this can be seen only when there is something to compare it with.
 - The **keep-test** asks what a thing still holds up, where it no longer fits, and whether people are free to compare and to leave.
 - Lower things hold up higher ones. People feed culture, and culture gives them a way of living and a place in it. Followed through time, people and culture form a staircase.
+- Trouble comes into every house. It does the most harm where it cannot get out again.
 - The story we tell about ourselves is nearer the roof than the foundation.
 - What is promised above cannot last longer than what keeps arriving below.
 - A better map can be taken in while an older one still carries the week.

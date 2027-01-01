@@ -36,7 +36,7 @@ It worked on her as well. After ten years she could tell from the sound of a cru
 
 ------------------------------------------------------------------------
 
-In Chapter 2, atoms held, and then chemistry became possible. No chemistry had been waiting for them. It is the same on every floor. **The lower makes the higher possible. The higher does not call it into being.**
+In Chapter 2, atoms held, and then chemistry became possible. No chemistry had been waiting for them. It is the same everywhere. **The lower makes the higher possible. The higher does not call it into being.**
 
 A **possibility** is something that can happen now and could not happen before. It rests on something that already holds. Before it is opened nobody can point to it, because nothing is missing yet. After it is opened, others can take it up by eating, using, sharing, or fusing, and what they make of it opens more.
 
@@ -86,7 +86,7 @@ So a possibility that has been opened can go three ways. **It can be kept open b
 
 What one pair of hands has begun can grow far beyond them.
 
-Nora’s daughter, Lena, grows up in the shop. When she takes it over, she sees something her mother never had time to look at. Most of the night goes into work that a machine could do. She buys a mixer, and then a larger oven. She opens a second shop, and a third. In the end she builds a small factory outside the town, and trucks bring its bread to a good part of the valley before dawn. Villages that never had a baker have fresh bread at seven. It costs less, and it is never late. It is a fine piece of work, and it makes a great deal possible.
+Nora’s daughter, Lena, grows up in the shop. When she takes it over, she sees something her mother never had time to look at. Most of the night goes into work that a machine could do. She buys a mixer, and then a larger oven. She opens a second shop, and a third. In the end she builds a small factory outside the town, and trucks bring its bread to a good part of the valley before dawn. Villages that never had a baker have fresh bread at seven. It costs less, and it is never late. The coin that had bought one loaf from Nora now buys two. It is a fine piece of work, and it makes a great deal possible.
 
 There are still other bakers in the valley. Most of them do well enough. But Lena’s second shop stands across the street from Tomas, who has baked for thirty years, and one spring he closes. He is not left hungry. He has a pension, and Lena’s bread is good. The town has all the bread it had before. But people who came to Tomas for bread also told him things, and he told them things back. At six in the morning nobody is at his door.
 
@@ -124,7 +124,7 @@ Religions are among the oldest and strongest practices of this kind. Those who l
 
 Someone who leaves such a practice loses the weight as well, and for a while it feels like floating. A new one can take its place: a class twice a week, a garden, an hour each evening with the same friends in the same game. It seldom lasts on one person’s decision alone. It lasts when somebody asks where you were. A harness can also be pulled too tight. Chapter 5 gave a test for this: whether a person could leave without being ruined.
 
-Daniel’s question can also have another source. In a depression, *what is it all for* can become the only sound in the room. It is then a sign that something lower is failing: sleep, the body, the company of others. What answers it at such a time is repair on those floors, by the people and the care that can reach them. An argument about meaning seldom does.
+Daniel’s question can also have another source. In a depression, *what is it all for* can become the only sound in the room. It is then a sign that something under it has given way: sleep, the body, the company of others. What helps at such a time is people and care, and with them a next step so small that even such a day can carry it. An argument about meaning seldom does.
 
 ------------------------------------------------------------------------
 

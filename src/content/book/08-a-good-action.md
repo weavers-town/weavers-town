@@ -129,7 +129,7 @@ In Chapter 5 a whole street had damp walls, and nobody could see it until one wa
 
 By then people knew so much about the children that it seemed odd to hear only numbers. One year Mrs Hart said that each child would first come to the front with one thing that they had made, or found out, or looked after. It was a great success, and it took three hours. At the end people were hungry, and there was no time left for reading. So the List was pinned to the wall by the coats.
 
-There had been no decision against it. It still hangs there every June. Some parents stop and look at it, and then they look for their child’s jacket.
+There had been no decision against it. Nobody had broken the List. Something had grown up beside it, and it had been outgrown. It still hangs there every June. Some parents stop and look at it, and then they look for their child’s jacket.
 
 ## What Made It Good
 
@@ -165,4 +165,5 @@ He thinks about it for so long that they almost miss the bus.
 - What comes after a system grows from the same ground. The same people can still be arranged in more than one way.
 - A small change in ordinary meetings can make a large crossing less deep for everyone.
 - Doing well inside something is counted for it. Someone who does well outside it gives people something to compare.
+- What people stand on is hard to break, and breaking it costs a great deal. It can be outgrown, when something better has come to stand beside it.
 - A good action feeds the “us” that needs it, and leaves something on which others can take their own next step.

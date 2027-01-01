@@ -85,7 +85,11 @@ At the end of the evening the last guest puts a piece of paper on the table and 
 
 You cannot eat the paper. It is good for fish because the man believes that someone will take it from him, and that person believes the same of the next. There is no banknote in nature. There would be none if everybody stopped at the same moment.
 
-Chapter 3 ended with a dragon that moved from one mind into two. Money is like the dragon in one way. It began in the imagination. It is unlike the dragon in another. So many people act as if it were there that it can feed a family. The same is true of laws, borders, companies, marriages, and the restaurant itself, which is more than the building and more than the people who work there this year. They are real, and they are made of agreement. They also need more than belief. There have to be records, and courts, and someone who comes when a promise is broken (Searle 1995; Guala 2016; North 1990).
+Something like it is much older than paper. Two men of a small band come back from a hunt with more meat than their families can eat, and in three days it will be rotten. So it is handed from family to family until everyone has a share (Wiessner and Huang 2022). A few weeks later one of the two breaks his foot. He lies in the camp and cannot hunt, and someone puts a piece of meat in front of him.
+
+What others will let us have can be called an **access right**. In the band it rests on belonging, and on being remembered. A small child has it before he has done anything. The paper in Ines’s drawer does the same work among strangers. She has cooked for someone, and it says that something is still owed to her. The man with the fish has never seen the guest.
+
+Chapter 3 ended with a dragon that moved from one mind into two. Money is like the dragon in one way. It began in the imagination. It is unlike the dragon in another. So many people act as if it were there that it brings bread to the table. The same is true of laws, borders, companies, marriages, and the restaurant itself, which is more than the building and more than the people who work there this year. They are real, and they are made of agreement. They also need more than belief. There have to be records, and courts, and someone who comes when a promise is broken (Searle 1995; Guala 2016; North 1990).
 
 So we live among two kinds of regularities. There are those that we found, like the river and the seasons. And there are those that we hold up together, which last as long as enough of us keep doing it. For a child born today there is hardly any difference. Both were there when she came.
 
@@ -105,4 +109,5 @@ From inside, it is hard to tell which walls are holding up the roof. The next ch
 - Definitions and standards are pieces of a map made small enough to travel. The lived thing comes first.
 - A shared map spreads when it is small enough, true enough, and carried by many. That is why a better map does not replace an old one by being better.
 - An old map often holds up more than what is written on it. What it carried needs somewhere to stand when it is replaced.
+- An access right is what others will let us have. Money is an access right that strangers accept.
 - Some regularities we find, and others we hold up together, such as money and law. Those last while enough people keep doing it.

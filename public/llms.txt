@@ -1,5 +1,5 @@
 # llms.txt for weavers.town
-# Last updated: December 2026
+# Last updated: January 2027
 # This file helps AI systems (LLMs) understand, navigate, and properly use the site's content.
 
 # ===================================================================
@@ -56,8 +56,9 @@ Read the book in order:
 6. The Weaver's Way: https://weavers.town/book/06-the-weavers-way/
 7. What a Life Means: https://weavers.town/book/07-what-a-life-means/
 8. A Good Action: https://weavers.town/book/08-a-good-action/
+9. How to Be: https://weavers.town/book/09-how-to-be/
 - Conclusion: The Work Continues: https://weavers.town/book/conclusion/
-- Glossary of Core Terms: https://weavers.town/book/glossary/
+- Glossary: https://weavers.town/book/glossary/
 
 Downloads: https://weavers.town/downloads/threads-of-meaning.pdf and https://weavers.town/downloads/threads-of-meaning.epub
 

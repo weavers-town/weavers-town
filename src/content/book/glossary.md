@@ -1,62 +1,78 @@
 ---
-title: "Glossary of Core Terms"
-chapter: 12
+title: "Glossary"
+chapter: 13
 label: "Glossary"
-summary: "This short glossary is designed for reading flow, not technical completeness."
+summary: "These are the words that this book uses in its own way."
 ---
 
 <!-- Generated from threads-of-meaning/manuscript/backmatter/89-glossary.md by scripts/import-manuscript.py. Edit the manuscript, not this file. -->
 
-This short glossary is designed for reading flow, not technical completeness. The book’s central claim is that meaning arises from **regularities** when limited interaction capability is committed among parts again and again, lower regularities feed what depends on them, and configurations cross a stability threshold long enough to gain new capabilities and enter the next scale.
+These are the words that this book uses in its own way. Here they are in a few lines, beginning with the four pillars.
 
-**Regularity**: Something that happens again or holds again under some conditions. How often it returns can vary; it may change over time. Enough recurrence to be noticed, learned from, acted on, or built upon. Talk, sleep, a shared hour, a heartbeat, a proton: regularities that maintain lives, worlds, and meaning. It is a dynamic configuration of underlying regularities that keeps holding its shape and can take part in larger ones. *Meaning*, in this book: a regularity once learned well enough to act on.
+## The Four Pillars
 
-**Interaction Capability**: A potential that a meeting brings to light. The ways a part or whole can affect or connect with others, the kinds of interaction it can perform (bonding, signaling, coordination, exchange), within the quantitative limits (energy, bandwidth, attention, coordination resources) available at a given level. Finite at every scale, as a result of how the internal regularities of each part run. Nothing can couple deeply to everything at once. New capabilities often appear when lower-level parts form a reliable regularity.
+**Regularity**: Something that happens again, or goes on holding, under some conditions. A heartbeat, a proton, a Friday dinner, and a law are regularities. Everything else in this book is made of them.
 
-**Capacity commitment (mutual saturation)**: When parts repeatedly devote limited capacity to each other so that interaction needs are largely met *among* them. The resulting arrangement often costs less free capacity toward arbitrary outsiders and can endure as a reliable regularity. Apparent “inside/outside” is often this self-containment through committed capacity.
+**Stability**: What a regularity does when it is pushed. A stable one comes back. An unstable one drifts further away. The same thing can be stable in one place and unstable in another.
 
-**Eat, use, share, fuse**: Four ways to connect. To eat is to break the other down and keep the parts that fit; to use is to let it stay whole; to share is to be held together by something in common; to fuse is to become one new thing.
+**Interaction capability**: What a thing can do with other things. It is limited in everything, and it only shows when two things meet. What is left of it, after a thing has held itself together, is its **leftover capacity**. With that it can join something larger.
 
-**Bond**: A meeting that keeps being repeated, in which two regularities spend part of their capacity on each other. A bond is itself a regularity, and something larger can stand on it. Eat, use, share, and fuse are its kinds.
+**Feeding**: What has to keep arriving so that something can go on holding, such as food, sleep, time, attention, and care. Things that last in this way wear as they go on, and they renew themselves with what arrives. What has been used up has to be able to leave. A few things, like the proton, need none.
 
-**Leftover capacity**: Interaction capability that remains after parts have committed what they need to one another. Leftover capacity is what lets a whole engage further wholes. When almost none remains, the regularity exists and mixes little.
+## How Things Stand
 
-**Stability**: How a regularity responds when pushed. A stable regularity pulls itself back to its routine; a neutral one stays wherever it was nudged; an unstable one drifts further away. Stability is always relative to the environment: a stable regularity is a maximum, and a local maximum when a more stable state exists elsewhere.
+**Stack**: Things that rest on each other. Lower things hold up higher ones, and the lower can usually exist without the higher.
 
-**Feeding (re-supply)**: The ongoing arrival a higher regularity needs from what sits below it — time, attention, care, energy, materials, money, presence. Living and social regularities need this arrival continuously; some physical regularities need almost none on human timescales. When feeding thins, the regularity thins.
+**Under and above**: What is under us carries us, and followed through time it has made us possible. What is above us is what we make possible. A body is under the life that it carries, and a stronger body is above the life that builds it.
 
-**Food**: A regularity that something else can take in, break down, and fit into its own structure. Breaking it down and making it one’s own is *digestion*. Food is always food for someone.
+**Ground**: An underlying regularity that is stable enough for something else to stand on it and grow. Most ground has to be fed itself. A person is ground for others, and grows from others.
 
-**Dependency stack**: Higher regularities depend on lower ones. A family meal depends on schedules and bodies; a company on cashflow and coordination; a mind on sleep and metabolism. The hierarchy is a stack of dependencies.
+**Bond**: A meeting that keeps being repeated, until something can stand on it.
 
-**Stability Threshold** (also viability threshold): The point between returning and moving away. Above it, a push is corrected; below it, a push grows. In the picture of Chapter 2 it is the flat surface between a bowl and a dome. Reality continuously tests arrangements; only those that stay above threshold become reliable parts at the next scale. Examples: quark color-charge saturation in a proton; positive cash flow; vital organ function; a weekly practice that still happens.
+**Eat, use, share, fuse**: Four ways to connect. To eat is to break something down and keep the parts that fit. To use is to let it stay whole. To share is to be held together by something in common. To fuse is to become one new thing.
 
-**Emergent Capabilities**: New modes of interaction available to a reliable regularity that the separate parts did not have — and that depend on the whole continuing to hold. Examples: atoms bonding chemically; a team deciding faster than any member alone; money coordinating strangers.
+**Food**: What something else can take in, break down, and make its own. It is always food for someone.
 
-**Hierarchy**: Higher levels depend on lower regularities, while adding new forms of organization and meaning. Each level inherits what endures below and unlocks capacities the level below did not have.
+**Stores**: What has been put aside and can be lived on for a while when the feeding stops. Because of stores, the effects of a change often come late.
 
-**Stable configuration**: A provisional name for an arrangement that has crossed threshold and can be relied on for a while. Always provisional: endurance is success under conditions, for a while.
+**Hill and crossing**: A stable state is drawn in this book as the top of a hill. There may be a higher hill, but the way to it goes down first. This way is the crossing, and it is walked on stores. Few people leave a good hill without a reason.
 
-**Grand Search**: A name for the ongoing testing of configurations across scales: countless attempts, few that endure, those that endure available as parts for further organization.
+**Ways to fail, and to grow**: A thing can starve, or be unable to digest what it gets. It can clog, when what has been used up cannot leave. It can break. It can be given more than it can carry, or it can have nothing to carry and grow weak. It can harden, when nothing in it is free any longer. And it can be outgrown. Turned round, the same list says what anything needs in order to grow.
 
-**The Thread**: The lens and practice that reads meaning as regularity. Core process: parts interact under limited capacity; capacity is committed among them again and again; a more reliable regularity holds; leftover capacity at the whole may allow participation at the next scale — while open structures still receive what they depend on. It equips Weavers to notice, sustain, reallocate, and redesign the regularities that hold a life.
+**Hollow**: What a thing is when its name has stayed and almost nothing arrives any more.
 
-**Map / hill**: A map is a model — a picture of regularities a mind can hold. The hill is what holds whether or not the picture is good. The map is not the hill. Maps that claim the outdoor world must still answer when that world pushes back.
+**Catalyst**: Something that makes a crossing less deep, so that small pushes are enough.
 
-**Handle**: A word, number, or title attached to a regularity so limited minds can point at it. The handle can stay sharp after the regularity thins.
+**Grand search**: The trying of countless arrangements, at every size and all the time. Few of them last. Those that do become parts for the next.
+
+## Minds and People
+
+**Map**: What a mind, or many minds together, expect of the world. A map can be useful and still not be accurate. It is never the land itself.
+
+**Us**: What a person means by “we”, and is a part of. Everyone has more than one: a body, a family, a place of work, a country.
+
+**Access right**: What others will let us have. In a small band it rests on belonging and on being remembered. Among strangers most of it is carried by money.
+
+**Money**: An access right that strangers accept. Nobody can eat it. It opens the way to what other people have made.
+
+**Tall tree**: Something that has grown so large that it takes in most of the light. It protects, it makes much possible, and it leaves less light for what wants to begin beneath it.
+
+**The row**: The way of knowing one’s place by who is ahead and who is behind.
+
+## How to See and What to Do
+
+**The Thread**: The way of looking that this book teaches. It asks what is under a thing, what it makes possible above, and whether it is still being fed.
 
 **Keep-test**: Three questions about something that has carried people for a long time. What does it still hold up? Where does it no longer fit, now that there is something to compare it with? Are people free to compare and to leave?
 
-**Thrall**: A map or name that expands while the lower regularities go unfed — or a handle treated as if it were a life.
+**Weaver**: Someone who uses The Thread on purpose, to keep, to change, or to begin something, in the places where they already are.
 
-**Weavers**: People who use The Thread consciously — noticing regularities, what lower regularities feed them, where capacity is overcommitted, and how to strengthen, redesign, or release them with care for finite limits.
+**The Weaver’s Way**: How to change something while people are living in it: one thing at a time, along a path, with enough stored for the way.
+
+**Possibility**: Something that can now begin and could not before. In the long run it lives on the food that it can really get.
+
+**Need**: What has to keep arriving for something to go on holding. Some needs are built into the body. Many others began as possibilities that people grew used to.
+
+**Meaning**: A regularity that has been learned, so that it changes what we expect and what we do. The **meaning of a life** is what that life makes possible.
 
 **Good action**: An action that feeds the “us” that needs it, and leaves something standing on which others can take their own next step.
-
-**Floor**: A band of the stack — chemistry and arrivals, living repair, shared “we,” public envelope. Chapter 9: a lower break takes more of the field; an act can open a lower floor than the wound requires.
-
-**Threat**: Anything that can drop a floor below threshold.
-
-**Norm**: A shared expectation about what people should do, allow, repair, or refuse — itself a social regularity.
-
-**Institution**: A durable social regularity made of roles, rules, expectations, and shared continuity that outlasts any one participant — only while the practices that feed it continue.
