@@ -1,7 +1,10 @@
 ---
 import Chat from "../components/Chat.astro";
-interface Props { to: string }
-const { to } = Astro.props;
+interface Props { to: string; chat?: boolean }
+const { to, chat } = Astro.props;
+const pathname = Astro.url.pathname;
+const isBookPage = pathname === "/book" || pathname.startsWith("/book/");
+const showChat = chat ?? !isBookPage;
 ---
 
 <!doctype html>
@@ -15,6 +18,6 @@ const { to } = Astro.props;
   </head>
   <body>
     <p>This page now lives at <a href={to}>{to}</a>.</p>
-    <Chat />
+    {showChat && <Chat />}
   </body>
 </html>
