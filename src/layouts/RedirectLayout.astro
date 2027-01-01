@@ -1,4 +1,5 @@
 ---
+import Chat from "../components/Chat.astro";
 interface Props { to: string }
 const { to } = Astro.props;
 ---
@@ -14,5 +15,6 @@ const { to } = Astro.props;
   </head>
   <body>
     <p>This page now lives at <a href={to}>{to}</a>.</p>
+    <Chat />
   </body>
 </html>
